@@ -1,1 +1,0 @@
-• Ustawienia są teraz odczytywane i zapisywane wydajniej

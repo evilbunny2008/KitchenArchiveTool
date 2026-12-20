@@ -1,1 +1,0 @@
-• Ištaisyti trumpi užstrigimai atidarant programą, keičiant sinchronizavimo nustatymus ar importuojant receptą iš nuorodos

@@ -1,1 +1,0 @@
-• Pataisytas receptų importavimas iš svetainių, kurios blokavo importavimo serverį
