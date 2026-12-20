@@ -10,13 +10,13 @@ AutoName: Kitchen Archive Tool
 
 RepoType: git
 Repo: https://github.com/evilbunny2008/KitchenArchiveTool.git
-Binaries:
+Binaries: 
   https://github.com/evilbunny2008/KitchenArchiveTool/releases/download/v%v/kat-v%v.apk
 
 Builds:
   - versionName: 0.0.12
     versionCode: 12
-    commit:
+    commit: 1f29f8f47dd5c5bcf33eb9d3be1ea959793fa9db
     subdir: app
     gradle:
       - yes
