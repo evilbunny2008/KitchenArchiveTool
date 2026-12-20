@@ -73,7 +73,7 @@ class EditRecipeDialogFragment : DialogFragment() {
       /** ISO 8601 duration as Cookbook stores it (e.g. "PT1H30M0S") -> whole minutes. */
       private fun durationToMinutes(value: String): Int? {
          val match = DURATION_REGEX.find(value.trim()) ?: return null
-         val (days, hours, minutes, seconds) = match.destructured
+         val [days, hours, minutes, seconds] = match.destructured
          return (days.toIntOrNull() ?: 0) * 24 * 60 +
             (hours.toIntOrNull() ?: 0) * 60 +
             (minutes.toIntOrNull() ?: 0) +
