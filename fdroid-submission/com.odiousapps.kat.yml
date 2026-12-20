@@ -10,7 +10,7 @@ AutoName: Kitchen Archive Tool
 
 RepoType: git
 Repo: https://github.com/evilbunny2008/KitchenArchiveTool.git
-Binaries: 
+Binaries:
   https://github.com/evilbunny2008/KitchenArchiveTool/releases/download/v%v/kat-v%v.apk
 
 Builds:
