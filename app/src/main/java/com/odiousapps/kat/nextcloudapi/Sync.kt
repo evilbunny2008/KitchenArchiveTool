@@ -37,6 +37,21 @@ class Sync(mContext: Context) {
       // was misattributed to an "upstream API inconsistency" (see the old
       // comment below, now corrected) -- it was a client-side parsing bug.
       private val DATE_MODIFIED_FORMATTER = DateTimeFormatter.ofPattern("yyyy-MM-dd'T'HH:mm:ssZ")
+
+      /**
+       * The local folder name for a recipe called [name]. Recipe names are
+       * used as folder names, so a '/' (e.g. "Half/Half Pizza") would
+       * otherwise turn into a sub-folder, and the recipe would sync but
+       * never be found. Slashes become U+2215 (division slash), which looks
+       * the same; names without one keep their existing folder unchanged.
+       */
+      fun folderNameFor(name: String): String {
+         val safe = name.replace('/', '\u2215').replace('\u0000', ' ')
+         return when (safe) {
+            "", ".", ".." -> "_$safe"
+            else -> safe
+         }
+      }
    }
 
    /**
@@ -240,17 +255,18 @@ class Sync(mContext: Context) {
 
       val recipe = mCookbookAPI.getRecipe(recipeId)
       val username = mAccounts.getCurrentAccount()!!.name
+      val folder = folderNameFor(name)
 
       // use known name, recipe.json, to find recipe again when changes have been made.
-      mFilesystem.writeDataToInternal("recipes/$username/$name/", RECIPE, recipe.toByteArray())
-      mFilesystem.writeDataToInternal("recipes/$username/$name/", METADATA, recipeMetadata.toString().toByteArray())
+      mFilesystem.writeDataToInternal("recipes/$username/$folder/", RECIPE, recipe.toByteArray())
+      mFilesystem.writeDataToInternal("recipes/$username/$folder/", METADATA, recipeMetadata.toString().toByteArray())
 
       val sizes = arrayOf("thumb", "thumb16", "full")
       for (size in sizes) {
          try {
             val bytes = mCookbookAPI.getImage(recipeId, size)
             if (bytes != null) {
-               mFilesystem.writeDataToInternal("recipes/$username/$name/", "$size.jpg", bytes)
+               mFilesystem.writeDataToInternal("recipes/$username/$folder/", "$size.jpg", bytes)
             }
          } catch (e: Exception) {
             Log.e(TAG, "Error pulling image - $size: ${e.message}")
@@ -270,7 +286,7 @@ class Sync(mContext: Context) {
    private fun readMetadata(name: String): JSONObject {
       val username = mAccounts.getCurrentAccount()!!.name
       val externalDir = mFilesystem.getInternalStoragePath()
-      val file = File(externalDir, "recipes/$username/$name/$METADATA")
+      val file = File(externalDir, "recipes/$username/${folderNameFor(name)}/$METADATA")
       val json = mFilesystem.readInternalFile(file)
       if (json == "") {
          return JSONObject()

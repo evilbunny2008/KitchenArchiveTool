@@ -14,7 +14,6 @@ import androidx.datastore.preferences.preferencesDataStore
 import androidx.lifecycle.ViewModelStore
 import androidx.lifecycle.ViewModelStoreOwner
 import com.odiousapps.kat.notifications.SyncNotificationHelper
-import com.odiousapps.kat.services.RemainReceiver
 
 /**
  * Application of the app.
@@ -55,11 +54,9 @@ class MainApplication : Application(), ViewModelStoreOwner {
       }
 
       // Safe to call unconditionally on every app start -- idempotent if
-      // the channel already exists with the same settings. The cook
-      // timer's own channel is instead created lazily inside
-      // CooktimerService, since that's specific to starting a timer;
-      // this one is created here since sync can happen in the background
-      // without any particular screen or service having been opened first.
+      // the channel already exists with the same settings. Created here
+      // since sync can happen in the background without any particular
+      // screen having been opened first.
       SyncNotificationHelper.createSyncNotificationChannel(this)
    }
 
@@ -67,7 +64,5 @@ class MainApplication : Application(), ViewModelStoreOwner {
       private const val TAG = "MainApplication"
       lateinit var AppContext: MainApplication
    }
-
-   var receiver: RemainReceiver? = null
 
 }

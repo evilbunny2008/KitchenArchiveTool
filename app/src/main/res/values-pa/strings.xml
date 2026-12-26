@@ -7,8 +7,6 @@
 	<string name="add_account">ਖਾਤਾ ਸ਼ਾਮਲ ਕਰੋ</string>
 	<string name="app_logo_desc">KAT ਐਪ ਦਾ ਪ੍ਰਤੀਕ</string>
 	<string name="cancel_btn">ਟਾਈਮਰ ਰੱਦ ਕਰੋ (ਅਦਿੱਖ)</string>
-	<string name="channel_description">ਟਾਈਮਰ ਸੂਚਨਾਵਾਂ ਲਈ ਚੈਨਲ</string>
-	<string name="channel_name">ਟਾਈਮਰ</string>
 	<string name="cooktime_pause_btn">ਟਾਈਮਰ ਨੂੰ ਰੋਕਦਾ ਹੈ</string>
 	<string name="cooktime_reset_btn">ਟਾਈਮਰ ਨੂੰ ਬੰਦ ਕਰਕੇ ਰੀਸੈੱਟ ਕਰਦਾ ਹੈ</string>
 	<string name="cooktime_start_btn">ਟਾਈਮਰ ਸ਼ੁਰੂ ਕਰਦਾ ਹੈ</string>
@@ -87,8 +85,10 @@
 	<string name="no_information">ਕੋਈ ਜਾਣਕਾਰੀ ਨਹੀਂ</string>
 	<string name="no_ingredients">ਕੋਈ ਸਮੱਗਰੀ ਨਹੀਂ</string>
 	<string name="no_instructions">ਕੋਈ ਹਦਾਇਤਾਂ ਨਹੀਂ</string>
-	<string name="notification_text">ਬਾਕੀ ਸਮਾਂ: %1$s</string>
-	<string name="notification_title">Kitchen Archive Tool – ਟਾਈਮਰ</string>
+	<string name="notification_rationale_message">KAT ਬੈਕਗ੍ਰਾਊਂਡ ਵਿੱਚ ਤੁਹਾਡੀਆਂ ਰੈਸਿਪੀਆਂ ਸਿੰਕ ਕਰਦੇ ਸਮੇਂ ਸੂਚਨਾ ਦਿਖਾ ਸਕਦਾ ਹੈ। ਜਾਰੀ ਰੱਖਣ ’ਤੇ Android ਪੁੱਛੇਗਾ ਕਿ ਸੂਚਨਾਵਾਂ ਦੀ ਇਜਾਜ਼ਤ ਦੇਣੀ ਹੈ ਜਾਂ ਨਹੀਂ।</string>
+	<string name="notification_rationale_negative">ਹੁਣ ਨਹੀਂ</string>
+	<string name="notification_rationale_positive">ਜਾਰੀ ਰੱਖੋ</string>
+	<string name="notification_rationale_title">ਸਿੰਕ ਦੀ ਪ੍ਰਗਤੀ ਦਿਖਾਈਏ?</string>
 	<string name="nutrition_calories">ਕੈਲੋਰੀਆਂ: %1$s</string>
 	<string name="nutrition_carbohydrate_content">ਕਾਰਬੋਹਾਈਡ੍ਰੇਟ: %1$s</string>
 	<string name="nutrition_cholesterol_content">ਕੋਲੈਸਟ੍ਰੋਲ: %1$s</string>
@@ -103,7 +103,6 @@
 	<string name="nutrition_unsaturated_fat_content">ਅਸੰਤ੍ਰਿਪਤ ਚਰਬੀ: %1$s</string>
 	<string name="permanently_denied_permissions">ਪੱਕੇ ਤੌਰ ’ਤੇ ਅਸਵੀਕਾਰ: %1$s</string>
 	<string name="permission_canceled">ਵਰਤੋਂਕਾਰ ਨੇ ਰੱਦ ਕੀਤਾ</string>
-	<string name="permission_notification_required">ਖਾਣਾ ਪਕਾਉਣ ਦੇ ਟਾਈਮਰ ਲਈ ਸੂਚਨਾਵਾਂ ਦਿਖਾਉਣ ਦੀ ਇਜਾਜ਼ਤ ਲੋੜੀਂਦੀ ਹੈ</string>
 	<string name="permission_ok_message">%1$s ਲਈ ਸਟੋਰੇਜ ਪਹੁੰਚ ਦਿੱਤੀ ਗਈ</string>
 	<string name="permission_please_grant">ਕਿਰਪਾ ਕਰਕੇ ਸਟੋਰੇਜ ਦੀਆਂ ਇਜਾਜ਼ਤਾਂ ਦਿਓ</string>
 	<string name="permission_select_root">ਕਿਰਪਾ ਕਰਕੇ %1$s ਚੁਣੋ</string>

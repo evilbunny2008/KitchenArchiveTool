@@ -93,7 +93,8 @@ class RecipeListFragment : Fragment(), SwipeRefreshLayout.OnRefreshListener, Rec
       childFragmentManager.setFragmentResultListener(EditRecipeDialogFragment.REQUEST_KEY, viewLifecycleOwner) { _, result ->
          onRecipeEdited(
             result.getString(EditRecipeDialogFragment.RESULT_OLD_NAME).orEmpty(),
-            result.getString(EditRecipeDialogFragment.RESULT_NEW_NAME).orEmpty()
+            result.getString(EditRecipeDialogFragment.RESULT_NEW_NAME).orEmpty(),
+            result.getString(EditRecipeDialogFragment.RESULT_OLD_PATH).orEmpty()
          )
       }
       val recipeListViewModelFactory = RecipeListViewModelFactory(requireActivity().application)
@@ -570,9 +571,9 @@ class RecipeListFragment : Fragment(), SwipeRefreshLayout.OnRefreshListener, Rec
     * name. The sync afterwards just picks up the server's new
     * dateModified/METADATA.
     */
-   private fun onRecipeEdited(oldName: String, newName: String) {
-      if (oldName != newName) {
-         DbRecipeRepository.getInstance(requireActivity().application).deleteRecipe(oldName)
+   private fun onRecipeEdited(oldName: String, newName: String, oldPath: String) {
+      if (oldName != newName && oldPath.isNotEmpty() && !File(oldPath).exists()) {
+         DbRecipeRepository.getInstance(requireActivity().application).deleteRecipeByFilePath(oldPath)
       }
       recipesViewModel.initRecipes(hidden = true)
       context?.let { SyncScheduler.syncNow(it) }
@@ -626,7 +627,7 @@ class RecipeListFragment : Fragment(), SwipeRefreshLayout.OnRefreshListener, Rec
             } else {
                RecipeDeleter(requireContext().applicationContext).deleteRecipe(recipeFolder).also { result ->
                   if (result is RecipeDeleter.Result.Success) {
-                     repository.deleteRecipe(fullRecipe.recipeCore.name)
+                     repository.deleteRecipeById(fullRecipe.recipeCore.id)
                   }
                }
             }

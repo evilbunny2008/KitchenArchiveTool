@@ -7,8 +7,6 @@
 	<string name="add_account">खाता थप्नुहोस्</string>
 	<string name="app_logo_desc">KAT एपको आइकन</string>
 	<string name="cancel_btn">टाइमर रद्द गर्नुहोस् (अदृश्य)</string>
-	<string name="channel_description">टाइमर सूचनाहरूको च्यानल</string>
-	<string name="channel_name">टाइमर</string>
 	<string name="cooktime_pause_btn">टाइमर रोक्छ</string>
 	<string name="cooktime_reset_btn">टाइमर बन्द गरेर रिसेट गर्छ</string>
 	<string name="cooktime_start_btn">टाइमर सुरु गर्छ</string>
@@ -87,8 +85,10 @@
 	<string name="no_information">कुनै जानकारी छैन</string>
 	<string name="no_ingredients">कुनै सामग्री छैन</string>
 	<string name="no_instructions">कुनै निर्देशन छैन</string>
-	<string name="notification_text">बाँकी समय: %1$s</string>
-	<string name="notification_title">Kitchen Archive Tool – टाइमर</string>
+	<string name="notification_rationale_message">KAT ले पृष्ठभूमिमा तपाईंका परिकारहरू सिंक गर्दा सूचना देखाउन सक्छ। तपाईं जारी राख्नुभयो भने Android ले सूचनाहरूलाई अनुमति दिने कि नदिने भनेर सोध्नेछ।</string>
+	<string name="notification_rationale_negative">अहिले होइन</string>
+	<string name="notification_rationale_positive">जारी राख्नुहोस्</string>
+	<string name="notification_rationale_title">सिंकको प्रगति देखाउने?</string>
 	<string name="nutrition_calories">क्यालोरी: %1$s</string>
 	<string name="nutrition_carbohydrate_content">कार्बोहाइड्रेट: %1$s</string>
 	<string name="nutrition_cholesterol_content">कोलेस्ट्रोल: %1$s</string>
@@ -103,7 +103,6 @@
 	<string name="nutrition_unsaturated_fat_content">असंतृप्त बोसो: %1$s</string>
 	<string name="permanently_denied_permissions">स्थायी रूपमा अस्वीकृत: %1$s</string>
 	<string name="permission_canceled">प्रयोगकर्ताले रद्द गर्नुभयो</string>
-	<string name="permission_notification_required">खाना पकाउने टाइमरलाई सूचनाहरू देखाउने अनुमति चाहिन्छ</string>
 	<string name="permission_ok_message">%1$s का लागि भण्डारण पहुँच दिइयो</string>
 	<string name="permission_please_grant">कृपया भण्डारण अनुमतिहरू दिनुहोस्</string>
 	<string name="permission_select_root">कृपया %1$s छान्नुहोस्</string>

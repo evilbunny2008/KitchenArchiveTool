@@ -50,21 +50,6 @@
          android:name=".ui.MainActivity"
          android:exported="false" />
 
-      <service
-         android:name=".services.CooktimerService"
-         android:foregroundServiceType="specialUse">
-         <property
-            android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
-            android:value="This is a service for a timer for count down the cooking time in background." />
-      </service>
-
-      <receiver
-         android:name=".services.RemainReceiver"
-         android:exported="false">
-         <intent-filter>
-            <action android:name="com.odiousapps.kat.services.RemainReceiver.REMAIN_ACTION" />
-         </intent-filter>
-      </receiver>
    </application>
 
 </manifest>

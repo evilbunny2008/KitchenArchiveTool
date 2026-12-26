@@ -26,11 +26,13 @@ You also can choose the theme in the settings.
   then removes the local copy — never the other way around, so a failed server-side delete can't leave the
   local copy gone while the server still has it.
 - **Import a recipe from a URL.** Paste in a link from (almost) any recipe site, and it's added straight to
-  Cookbook — most sites don't embed the structured data Cookbook itself can read directly, so this sends the
-  URL to a small companion service that scrapes the page and returns it in the right format, then the app
-  uploads it using the account you're already signed in with. That service never sees, stores, or needs any
-  Nextcloud credential — its only job is turning a URL into recipe data; uploading it is entirely the app's
-  own doing.
+  Cookbook — most sites don't embed the structured data Cookbook itself can read directly, so the app
+  downloads the page on the device and sends its URL and HTML to a small companion service
+  (recipes.odiousapps.com) that extracts the recipe and returns it in the right format, then the app uploads
+  it using the account you're already signed in with. The page is downloaded on the device because many
+  recipe sites block requests from servers: the service used to be sent only the URL, and was often blocked
+  from fetching the page itself (if the on-device download fails, it still falls back to that). The service
+  never sees, stores, or needs any Nextcloud credential, and nothing is sent unless you import a recipe.
 - **New app icon and branding**, including a themed/monochrome adaptive icon variant.
 
 ### Fixes
@@ -89,6 +91,23 @@ You also can choose the theme in the settings.
   keyword/category data at once. Fixed by making that update atomic.
 - **Content could render underneath the navigation bar in landscape**, where it commonly sits at a side edge
   rather than the bottom.
+- **The cooking timer crashed the app when you left it** (Home or screen off) on Android 14+, because its
+  foreground service lacked the newer foreground-service permissions. Rather than add those (and the extra
+  Google Play declaration they need), the timer service was removed: the timer now runs only while the recipe
+  is open, pauses when you leave and resumes from where it was, and keeps running through a screen rotation
+  (which used to reset it).
+- **Notification permission is now asked for before the first sync**, with a short explanation first; declining
+  that skips Android's own prompt entirely. It used to be requested only when starting the cooking timer, so
+  background sync progress silently never showed for anyone who hadn't used the timer.
+- **Recipes with a slash in their name** (e.g. "Half/Half Pizza") synced but never appeared, because the name is
+  used as the local folder name. Slashes are now replaced with a look-alike character in the folder name.
+- **Editing a recipe could overwrite newer changes made on the server** since the last sync. Saving now applies
+  only the fields you actually changed, on top of the server's current copy.
+- **Deleting a recipe that also exists in another account could remove the other account's copy** from the
+  list instead, since rows were looked up by name alone. Rows are now removed by their own id or file path.
+- **The photo on a recipe's page was cropped** to the shape of the screen; it's now shown whole.
+- **"Copy ingredients" copied the original amounts**; it now copies the amounts for the chosen yield.
+- **The drawer header (logo and "KAT") was white on white** in the light theme.
 
 ## Dependencies
 

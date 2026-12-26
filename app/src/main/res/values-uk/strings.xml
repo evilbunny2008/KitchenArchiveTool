@@ -7,8 +7,6 @@
 	<string name="add_account">Додати обліковий запис</string>
 	<string name="app_logo_desc">Значок застосунку KAT</string>
 	<string name="cancel_btn">Скасувати таймер (невидима кнопка)</string>
-	<string name="channel_description">Канал для сповіщень таймера</string>
-	<string name="channel_name">Таймер</string>
 	<string name="cooktime_pause_btn">Призупиняє таймер</string>
 	<string name="cooktime_reset_btn">Зупиняє та скидає таймер</string>
 	<string name="cooktime_start_btn">Запускає таймер</string>
@@ -87,8 +85,10 @@
 	<string name="no_information">Немає інформації</string>
 	<string name="no_ingredients">Немає інгредієнтів</string>
 	<string name="no_instructions">Немає інструкцій</string>
-	<string name="notification_text">Залишилося: %1$s</string>
-	<string name="notification_title">Kitchen Archive Tool — Таймер</string>
+	<string name="notification_rationale_message">KAT може показувати сповіщення, поки синхронізує ваші рецепти у фоні. Якщо ви продовжите, Android запитає, чи дозволити сповіщення.</string>
+	<string name="notification_rationale_negative">Не зараз</string>
+	<string name="notification_rationale_positive">Продовжити</string>
+	<string name="notification_rationale_title">Показувати перебіг синхронізації?</string>
 	<string name="nutrition_calories">Калорійність: %1$s</string>
 	<string name="nutrition_carbohydrate_content">Вуглеводи: %1$s</string>
 	<string name="nutrition_cholesterol_content">Холестерин: %1$s</string>
@@ -103,7 +103,6 @@
 	<string name="nutrition_unsaturated_fat_content">Ненасичені жири: %1$s</string>
 	<string name="permanently_denied_permissions">Відхилено назавжди: %1$s</string>
 	<string name="permission_canceled">Скасовано користувачем</string>
-	<string name="permission_notification_required">Для кухонного таймера потрібен дозвіл на показ сповіщень</string>
 	<string name="permission_ok_message">Доступ до сховища надано для %1$s</string>
 	<string name="permission_please_grant">Надайте дозволи на доступ до сховища</string>
 	<string name="permission_select_root">Виберіть %1$s</string>

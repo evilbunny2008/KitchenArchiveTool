@@ -15,6 +15,6 @@ Prasības
 • Nextcloud Android lietotne, kurā esi pierakstījies šajā serverī
 
 Recepšu importēšana
-Daudzās recepšu vietnēs nav datu, ko Cookbook pats spēj nolasīt. Lai importētu no tām, KAT nosūta tikai receptes tīmekļa adresi palīgpakalpojumam recipes.odiousapps.com, kas nolasa lapu un atgriež recepti. Pēc tam KAT to augšupielādē Cookbook ar tavu kontu. Pakalpojums nekad nesaņem tavus Nextcloud pieteikšanās datus vai citus datus, un nekas netiek sūtīts, ja tu neimportē recepti.
+Daudzās recepšu vietnēs nav datu, ko Cookbook pats spēj nolasīt. Lai importētu no tām, KAT tavā ierīcē lejupielādē receptes lapu un nosūta tās tīmekļa adresi kopā ar lapas HTML palīgpakalpojumam recipes.odiousapps.com, kas izgūst recepti un atgriež to. Lapa tiek lejupielādēta tavā ierīcē, jo daudzas recepšu vietnes bloķē pieprasījumus no serveriem, tāpēc pakalpojums bieži nevarēja to iegūt pats. Pēc tam KAT augšupielādē recepti Cookbook ar tavu kontu. Pakalpojums nekad nesaņem tavus Nextcloud pieteikšanās datus vai citus datus, un nekas netiek sūtīts, ja tu neimportē recepti.
 
 KAT ir MicMun izstrādātā Nextcloud Cookbook atzars un brīva programmatūra ar GNU GPL v3 vai jaunāku licenci.

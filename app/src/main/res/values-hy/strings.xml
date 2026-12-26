@@ -7,8 +7,6 @@
 	<string name="add_account">Ավելացնել հաշիվ</string>
 	<string name="app_logo_desc">KAT հավելվածի պատկերակը</string>
 	<string name="cancel_btn">Չեղարկել ժամաչափը (անտեսանելի)</string>
-	<string name="channel_description">Ժամաչափի ծանուցումների ալիք</string>
-	<string name="channel_name">Ժամաչափ</string>
 	<string name="cooktime_pause_btn">Դադարեցնում է ժամաչափը</string>
 	<string name="cooktime_reset_btn">Կանգնեցնում և զրոյացնում է ժամաչափը</string>
 	<string name="cooktime_start_btn">Գործարկում է ժամաչափը</string>
@@ -87,8 +85,10 @@
 	<string name="no_information">Տեղեկություններ չկան</string>
 	<string name="no_ingredients">Բաղադրիչներ չկան</string>
 	<string name="no_instructions">Հրահանգներ չկան</string>
-	<string name="notification_text">Մնացած ժամանակը՝ %1$s</string>
-	<string name="notification_title">Kitchen Archive Tool – Ժամաչափ</string>
+	<string name="notification_rationale_message">KAT-ը կարող է ծանուցում ցույց տալ, երբ ֆոնում համաժամացնում է քո բաղադրատոմսերը։ Եթե շարունակես, Android-ը կհարցնի՝ թույլատրե՞լ ծանուցումները։</string>
+	<string name="notification_rationale_negative">Ոչ հիմա</string>
+	<string name="notification_rationale_positive">Շարունակել</string>
+	<string name="notification_rationale_title">Ցուցադրե՞լ համաժամացման ընթացքը</string>
 	<string name="nutrition_calories">Կալորիաներ՝ %1$s</string>
 	<string name="nutrition_carbohydrate_content">Ածխաջրեր՝ %1$s</string>
 	<string name="nutrition_cholesterol_content">Խոլեստերին՝ %1$s</string>
@@ -103,7 +103,6 @@
 	<string name="nutrition_unsaturated_fat_content">Չհագեցած ճարպեր՝ %1$s</string>
 	<string name="permanently_denied_permissions">Ընդմիշտ մերժված՝ %1$s</string>
 	<string name="permission_canceled">Չեղարկվեց օգտատիրոջ կողմից</string>
-	<string name="permission_notification_required">Խոհանոցային ժամաչափին անհրաժեշտ է ծանուցումներ ցուցադրելու թույլտվություն</string>
 	<string name="permission_ok_message">Պահոցի հասանելիությունը տրամադրվեց %1$s-ին</string>
 	<string name="permission_please_grant">Տրամադրեք պահոցի թույլտվությունները</string>
 	<string name="permission_select_root">Ընտրեք %1$s</string>

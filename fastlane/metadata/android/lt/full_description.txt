@@ -15,6 +15,6 @@ Reikalavimai
 • Nextcloud Android programėlė, prisijungusi prie to serverio
 
 Receptų importavimas
-Daugelyje receptų svetainių nėra duomenų, kuriuos Cookbook galėtų perskaityti pats. Norėdama importuoti iš jų, KAT siunčia tik recepto žiniatinklio adresą pagalbinei paslaugai recipes.odiousapps.com, kuri perskaito puslapį ir grąžina receptą. Tada KAT įkelia jį į Cookbook jūsų paskyra. Paslauga niekada negauna jūsų Nextcloud prisijungimo ar kitų duomenų, ir niekas nesiunčiama, jei neimportuojate recepto.
+Daugelyje receptų svetainių nėra duomenų, kuriuos Cookbook galėtų perskaityti pats. Norėdama importuoti iš jų, KAT jūsų įrenginyje atsisiunčia recepto puslapį ir siunčia jo žiniatinklio adresą kartu su puslapio HTML pagalbinei paslaugai recipes.odiousapps.com, kuri ištraukia receptą ir jį grąžina. Puslapis atsisiunčiamas jūsų įrenginyje, nes daugelis receptų svetainių blokuoja užklausas iš serverių, todėl paslauga dažnai negalėdavo jo gauti pati. Tada KAT įkelia receptą į Cookbook jūsų paskyra. Paslauga niekada negauna jūsų Nextcloud prisijungimo ar kitų duomenų, ir niekas nesiunčiama, jei neimportuojate recepto.
 
 KAT yra MicMun sukurto Nextcloud Cookbook atšaka ir laisva programinė įranga pagal GNU GPL v3 ar naujesnę licenciją.

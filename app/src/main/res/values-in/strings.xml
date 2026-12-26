@@ -7,8 +7,6 @@
 	<string name="add_account">Tambahkan akun</string>
 	<string name="app_logo_desc">Ikon aplikasi KAT</string>
 	<string name="cancel_btn">Batalkan timer (tidak terlihat)</string>
-	<string name="channel_description">Saluran untuk notifikasi timer</string>
-	<string name="channel_name">Timer</string>
 	<string name="cooktime_pause_btn">Menjeda timer</string>
 	<string name="cooktime_reset_btn">Menghentikan dan mereset timer</string>
 	<string name="cooktime_start_btn">Memulai timer</string>
@@ -87,8 +85,10 @@
 	<string name="no_information">Tidak ada informasi</string>
 	<string name="no_ingredients">Tidak ada bahan</string>
 	<string name="no_instructions">Tidak ada petunjuk</string>
-	<string name="notification_text">Sisa waktu: %1$s</string>
-	<string name="notification_title">Kitchen Archive Tool – Timer</string>
+	<string name="notification_rationale_message">KAT bisa menampilkan notifikasi saat menyinkronkan resepmu di latar belakang. Jika kamu melanjutkan, Android akan menanyakan apakah notifikasi diizinkan.</string>
+	<string name="notification_rationale_negative">Jangan sekarang</string>
+	<string name="notification_rationale_positive">Lanjutkan</string>
+	<string name="notification_rationale_title">Tampilkan progres sinkronisasi?</string>
 	<string name="nutrition_calories">Kalori: %1$s</string>
 	<string name="nutrition_carbohydrate_content">Karbohidrat: %1$s</string>
 	<string name="nutrition_cholesterol_content">Kolesterol: %1$s</string>
@@ -103,7 +103,6 @@
 	<string name="nutrition_unsaturated_fat_content">Lemak tak jenuh: %1$s</string>
 	<string name="permanently_denied_permissions">Ditolak secara permanen: %1$s</string>
 	<string name="permission_canceled">Dibatalkan oleh pengguna</string>
-	<string name="permission_notification_required">Timer memasak memerlukan izin untuk menampilkan notifikasi</string>
 	<string name="permission_ok_message">Akses penyimpanan telah diberikan untuk %1$s</string>
 	<string name="permission_please_grant">Berikan izin penyimpanan</string>
 	<string name="permission_select_root">Pilih %1$s</string>

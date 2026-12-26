@@ -1,9 +1,5 @@
 package com.odiousapps.kat.ui.recipedetail
 
-import android.Manifest
-import android.content.Intent
-import android.content.IntentFilter
-import android.os.Build
 import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
@@ -22,18 +18,13 @@ import androidx.core.view.updatePadding
 import androidx.databinding.DataBindingUtil
 import androidx.fragment.app.Fragment
 import androidx.lifecycle.ViewModelProvider
-import androidx.localbroadcastmanager.content.LocalBroadcastManager
 import androidx.viewpager2.widget.ViewPager2
 import com.fondesa.kpermissions.*
-import com.fondesa.kpermissions.extension.permissionsBuilder
-import com.fondesa.kpermissions.request.PermissionRequest
 import com.google.android.material.tabs.TabLayoutMediator
 import com.odiousapps.kat.MainApplication
 import com.odiousapps.kat.R
 import com.odiousapps.kat.databinding.FragmentDetailBinding
 import com.odiousapps.kat.db.model.DbRecipe
-import com.odiousapps.kat.services.CooktimerService
-import com.odiousapps.kat.services.RemainReceiver
 import com.odiousapps.kat.settings.PreferenceData
 import com.odiousapps.kat.ui.*
 import com.odiousapps.kat.ui.widget.BlinkAnimation
@@ -69,7 +60,6 @@ class RecipeDetailFragment : Fragment(), CookTimeClickListener, TimerClickListen
    private val animation = BlinkAnimation()
    private lateinit var alarmPlayer: ManagedAlarmPlayer
    private lateinit var vibrator: ManagedVibrator
-   private var request: PermissionRequest? = null
 
    companion object {
       private const val KEY_CURRENT_PAGE = "current_page"
@@ -102,17 +92,6 @@ class RecipeDetailFragment : Fragment(), CookTimeClickListener, TimerClickListen
       binding.lifecycleOwner = viewLifecycleOwner
 
       val parent = (activity as MainActivity?)!!
-
-      // request for notification permission (since Android P = API 28)
-      request = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
-         permissionsBuilder(
-              Manifest.permission.FOREGROUND_SERVICE,
-              Manifest.permission.POST_NOTIFICATIONS
-         ).build()
-      } else
-         permissionsBuilder(
-              Manifest.permission.FOREGROUND_SERVICE
-         ).build()
 
       parent.showToolbar(false)
 
@@ -198,8 +177,14 @@ class RecipeDetailFragment : Fragment(), CookTimeClickListener, TimerClickListen
    override fun onPause() {
       super.onPause()
       allowScreenSleep()
-      if (viewModel.state.value == RecipeViewModel.CooktimeState.RUNNING) {
-         startService(viewModel.currentMillis.value!!)
+      // The timer only runs while this screen is open: leaving it (Home,
+      // screen off, another app) pauses it, so nothing keeps running in
+      // the background. On a rotation the ViewModel, and the timer in it,
+      // survives, so it keeps running.
+      if (viewModel.state.value == RecipeViewModel.CooktimeState.RUNNING &&
+         !requireActivity().isChangingConfigurations
+      ) {
+         pauseTimer()
       }
    }
 
@@ -224,20 +209,9 @@ class RecipeDetailFragment : Fragment(), CookTimeClickListener, TimerClickListen
             setTitle(it.recipeCore.name)
             currentRecipe = recipe
 
-            // if service started, take value and stop service
-            if (MainApplication.AppContext.receiver != null) {
-               currentRemains = MainApplication.AppContext.receiver!!.remains ?: -1
-               stopService()
-
-               // cook timer
-               viewModel.total = DurationUtils.durationInSeconds(recipe.recipeCore.cookTime) * 1000
-               viewModel.setCurrentMillis(currentRemains)
-
-               if (currentRemains > 0L) {
-                  startTimer()
-               } else {
-                  stopTimer()
-               }
+            if (viewModel.total != null && binding.cookTimerLayout.isGone) {
+               // Recreated (e.g. after a rotation) with the timer open:
+               // show it again with the ViewModel's state.
                showCooktimer()
                handleState()
             }
@@ -399,6 +373,7 @@ class RecipeDetailFragment : Fragment(), CookTimeClickListener, TimerClickListen
       ) {
          stopTimer()
       }
+      viewModel.total = null
       hideCooktimer()
    }
 
@@ -425,68 +400,5 @@ class RecipeDetailFragment : Fragment(), CookTimeClickListener, TimerClickListen
       val vibratorPattern = longArrayOf(0, 100, 100, 200, 500)
       vibrator.vibrate(vibratorPattern)
       Executors.newSingleThreadScheduledExecutor().schedule({ vibrator.stop() }, 10, TimeUnit.SECONDS)
-   }
-
-   private fun startService(remains: Long) {
-      if (checkServicePermission()) {
-         Log.d("RecipeDetailFragment", "startService: remains = $remains")
-         MainApplication.AppContext.receiver = RemainReceiver()
-         LocalBroadcastManager.getInstance(requireContext())
-            .registerReceiver(MainApplication.AppContext.receiver!!, IntentFilter(RemainReceiver.REMAIN_ACTION))
-         val intent = cooktimeService()
-         intent.putExtra("RECIPE_ID", currentRecipe!!.recipeCore.id)
-         intent.putExtra("COOK_TIME", remains)
-         requireActivity().startService(intent)
-      }
-   }
-
-   private fun stopService() {
-      Log.d("RecipeDetailFragment", "stopService: remains = $currentRemains")
-      requireActivity().stopService(cooktimeService())
-      MainApplication.AppContext.receiver?.let {
-         LocalBroadcastManager.getInstance(requireContext()).unregisterReceiver(it)
-         MainApplication.AppContext.receiver = null
-         Log.d("RecipeDetailFragment", "stopService: receiver = ${MainApplication.AppContext.receiver}")
-      }
-   }
-
-   /**
-    * Returns the intent for the countdown service.
-    *
-    * @return the intent for the countdown service.
-    */
-   private fun cooktimeService() = Intent(activity, CooktimerService::class.java)
-
-   /**
-    * Returns <code>true</code>, if the app has the permission to start a foreground service.
-    *
-    * @return <code>true</code>, if the app has the permission to start a foreground service.
-    */
-   private fun checkServicePermission(): Boolean {
-      var result = true
-
-      if (request != null) { // api >= 28
-         val permissions = request!!.checkStatus()
-         if (permissions.allGranted()) // if permission is already granted
-            result = true
-         else {
-            result = false
-            val context = requireContext()
-            request!!.addListener { perms ->
-               when {
-                  perms.anyPermanentlyDenied() ->
-                     context.showPermanentlyDeniedDialog(getString(R.string.permission_notification_required))
-                  perms.anyShouldShowRationale() -> context.showRationaleDialog(perms, request!!)
-                  perms.allGranted() -> {
-                     context.showGrantedToast(perms)
-                     result = true
-                  }
-               }
-            }
-            request!!.send()
-         }
-      }
-
-      return result
    }
 }

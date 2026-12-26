@@ -32,7 +32,7 @@
                android:paddingStart="100dp"
                android:paddingTop="20dp"
                android:paddingEnd="80dp"
-               android:scaleType="centerCrop"
+               android:scaleType="fitCenter"
                app:layout_constraintEnd_toEndOf="parent"
                app:layout_constraintStart_toStartOf="parent"
                app:layout_constraintTop_toTopOf="parent"

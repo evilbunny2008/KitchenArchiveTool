@@ -15,6 +15,6 @@ Vaatimukset
 • Nextcloudin Android-sovellus kirjautuneena kyseiselle palvelimelle
 
 Reseptien tuonti
-Monet reseptisivustot eivät sisällä tietoja, joita Cookbook osaa lukea itse. Niiltä tuodessaan KAT lähettää vain reseptin verkko-osoitteen apupalveluun osoitteessa recipes.odiousapps.com. Palvelu lukee sivun ja palauttaa reseptin, minkä jälkeen KAT lähettää sen Cookbookiin omalla tililläsi. Palvelu ei koskaan saa Nextcloud-kirjautumistietojasi tai muita tietoja, eikä mitään lähetetä, ellet tuo reseptiä.
+Monet reseptisivustot eivät sisällä tietoja, joita Cookbook osaa lukea itse. Niiltä tuodessaan KAT lataa reseptisivun laitteellesi ja lähettää sen verkko-osoitteen yhdessä sivun HTML-koodin kanssa apupalveluun osoitteessa recipes.odiousapps.com. Palvelu poimii reseptin ja palauttaa sen, minkä jälkeen KAT lähettää sen Cookbookiin omalla tililläsi. Sivu ladataan laitteellesi, koska monet reseptisivustot estävät palvelimilta tulevat pyynnöt, joten palvelu ei usein pystynyt hakemaan sitä itse. Palvelu ei koskaan saa Nextcloud-kirjautumistietojasi tai muita tietoja, eikä mitään lähetetä, ellet tuo reseptiä.
 
 KAT on MicMunin Nextcloud Cookbookin haara ja vapaa ohjelmisto GNU GPL v3 -lisenssin tai uudemman alaisena.

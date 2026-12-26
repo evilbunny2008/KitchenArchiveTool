@@ -41,9 +41,15 @@ class RecipeEditor(private val context: Context) {
     * @param recipeJsonFile the local recipe.json being edited
     *   (DbRecipe.recipeCore.fileSystem.filePath); its sibling METADATA file
     *   is read for the recipe's server-side id
-    * @param edited the full recipe JSON to store
+    * @param localBase the recipe as it was loaded into the editor, used
+    *   only if the server's current copy can't be fetched
+    * @param applyEdits applies the fields that were actually changed onto
+    *   a copy of the given recipe JSON. It is run on the server's current
+    *   copy, fetched just before saving, so changes made on the server
+    *   since the last sync (to fields not edited here) are kept instead of
+    *   being overwritten with the older local copy.
     */
-   fun saveRecipe(recipeJsonFile: File, edited: JSONObject): Result {
+   fun saveRecipe(recipeJsonFile: File, localBase: JSONObject, applyEdits: (JSONObject) -> JSONObject): Result {
       val oldFolder = recipeJsonFile.parentFile
          ?: return Result.Failure("Could not find this recipe locally")
 
@@ -61,8 +67,18 @@ class RecipeEditor(private val context: Context) {
       // own payload: Cookbook normalises fields (and may tweak the name)
       // on save, and the local copy should match what the next sync would
       // download anyway.
+      var edited = applyEdits(localBase)
       val stored = api.use { api ->
          val cookbook = CookbookAPI(api)
+         val current = try {
+            JSONObject(cookbook.getRecipe(recipeId)).takeIf { it.has("name") }
+         } catch (e: Exception) {
+            Log.w(TAG, "Could not fetch the server's copy before saving: ${e.message}")
+            null
+         }
+         if (current != null) {
+            edited = applyEdits(current)
+         }
          if (!cookbook.updateRecipe(recipeId, edited)) {
             return Result.Failure("The server rejected the changes (another recipe may already have this name)")
          }
@@ -80,9 +96,10 @@ class RecipeEditor(private val context: Context) {
       val newName = storedJson.optString("name").ifEmpty { edited.optString("name") }
 
       var folder = oldFolder
-      val renamed = newName != oldFolder.name
+      val newFolderName = Sync.folderNameFor(newName)
+      val renamed = newFolderName != oldFolder.name
       if (renamed) {
-         val newFolder = File(oldFolder.parentFile, newName)
+         val newFolder = File(oldFolder.parentFile, newFolderName)
          if (!newFolder.exists() && oldFolder.renameTo(newFolder)) {
             folder = newFolder
          } else {

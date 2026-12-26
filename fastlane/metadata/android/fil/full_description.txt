@@ -15,6 +15,6 @@ Mga kailangan
 • Ang Nextcloud app para sa Android, naka-sign in sa server na iyon
 
 Pag-import ng recipe
-Maraming recipe website ang walang data na kayang basahin ng Cookbook nang mag-isa. Para mag-import mula sa mga ito, ipinapadala lang ng KAT ang web address ng recipe sa isang katuwang na serbisyo sa recipes.odiousapps.com, na nagbabasa ng page at nagbabalik ng recipe. Pagkatapos ay ina-upload ito ng KAT sa Cookbook gamit ang sarili mong account. Hindi kailanman natatanggap ng serbisyo ang iyong Nextcloud login o anumang ibang data, at walang ipinapadala maliban kung mag-import ka ng recipe.
+Maraming recipe website ang walang data na kayang basahin ng Cookbook nang mag-isa. Para mag-import mula sa mga ito, dina-download ng KAT ang page ng recipe sa iyong device at ipinapadala ang web address nito kasama ang HTML ng page sa isang katuwang na serbisyo sa recipes.odiousapps.com, na kumukuha ng recipe at ibinabalik ito. Dina-download ang page sa iyong device dahil maraming recipe website ang humaharang sa mga request mula sa mga server, kaya madalas hindi ito makuha ng serbisyo nang mag-isa. Pagkatapos ay ina-upload ng KAT ang recipe sa Cookbook gamit ang sarili mong account. Hindi kailanman natatanggap ng serbisyo ang iyong Nextcloud login o anumang ibang data, at walang ipinapadala maliban kung mag-import ka ng recipe.
 
 Ang KAT ay isang fork ng Nextcloud Cookbook ni MicMun at isang libreng software sa ilalim ng GNU GPL v3 o mas bago.

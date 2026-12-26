@@ -1,0 +1,8 @@
+• Fixed a crash when leaving a running cooking timer. It now pauses when you leave the recipe and keeps going on rotation
+• Asks before showing sync progress notifications
+• Recipes with a slash in the name now show up
+• Edits no longer overwrite newer changes made on the server
+• Deleting a recipe no longer affects its copy in another account
+• Recipe photos are no longer cropped
+• Copy ingredients uses the chosen yield
+• Readable drawer header in the light theme

@@ -7,8 +7,6 @@
 	<string name="add_account">เพิ่มบัญชี</string>
 	<string name="app_logo_desc">ไอคอนของแอป KAT</string>
 	<string name="cancel_btn">ยกเลิกตัวจับเวลา (มองไม่เห็น)</string>
-	<string name="channel_description">ช่องสำหรับการแจ้งเตือนของตัวจับเวลา</string>
-	<string name="channel_name">ตัวจับเวลา</string>
 	<string name="cooktime_pause_btn">หยุดตัวจับเวลาชั่วคราว</string>
 	<string name="cooktime_reset_btn">หยุดและรีเซ็ตตัวจับเวลา</string>
 	<string name="cooktime_start_btn">เริ่มตัวจับเวลา</string>
@@ -87,8 +85,10 @@
 	<string name="no_information">ไม่มีข้อมูล</string>
 	<string name="no_ingredients">ไม่มีวัตถุดิบ</string>
 	<string name="no_instructions">ไม่มีวิธีทำ</string>
-	<string name="notification_text">เวลาที่เหลือ: %1$s</string>
-	<string name="notification_title">Kitchen Archive Tool – ตัวจับเวลา</string>
+	<string name="notification_rationale_message">KAT สามารถแสดงการแจ้งเตือนขณะซิงค์สูตรอาหารของคุณในเบื้องหลัง หากดำเนินการต่อ Android จะถามว่าจะอนุญาตการแจ้งเตือนหรือไม่</string>
+	<string name="notification_rationale_negative">ไว้ทีหลัง</string>
+	<string name="notification_rationale_positive">ดำเนินการต่อ</string>
+	<string name="notification_rationale_title">แสดงความคืบหน้าการซิงค์ไหม</string>
 	<string name="nutrition_calories">พลังงาน: %1$s</string>
 	<string name="nutrition_carbohydrate_content">คาร์โบไฮเดรต: %1$s</string>
 	<string name="nutrition_cholesterol_content">คอเลสเตอรอล: %1$s</string>
@@ -103,7 +103,6 @@
 	<string name="nutrition_unsaturated_fat_content">ไขมันไม่อิ่มตัว: %1$s</string>
 	<string name="permanently_denied_permissions">ถูกปฏิเสธถาวร: %1$s</string>
 	<string name="permission_canceled">ผู้ใช้ยกเลิก</string>
-	<string name="permission_notification_required">ตัวจับเวลาทำอาหารต้องได้รับสิทธิ์ในการแสดงการแจ้งเตือน</string>
 	<string name="permission_ok_message">ให้สิทธิ์เข้าถึงพื้นที่เก็บข้อมูลแก่ %1$s แล้ว</string>
 	<string name="permission_please_grant">โปรดให้สิทธิ์เข้าถึงพื้นที่เก็บข้อมูล</string>
 	<string name="permission_select_root">โปรดเลือก %1$s</string>

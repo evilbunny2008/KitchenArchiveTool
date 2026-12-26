@@ -15,6 +15,6 @@ Krav
 • Nextcloud-appen til Android, logget ind på den server
 
 Import af opskrifter
-Mange opskriftssider indeholder ikke data, som Cookbook selv kan læse. For at importere fra dem sender KAT kun opskriftens webadresse til en hjælpetjeneste på recipes.odiousapps.com, som læser siden og returnerer opskriften. KAT uploader den derefter til Cookbook med din egen konto. Tjenesten modtager aldrig dit Nextcloud-login eller andre data, og intet sendes, medmindre du importerer en opskrift.
+Mange opskriftssider indeholder ikke data, som Cookbook selv kan læse. For at importere fra dem henter KAT opskriftssiden på din enhed og sender dens webadresse sammen med sidens HTML til en hjælpetjeneste på recipes.odiousapps.com, som trækker opskriften ud og returnerer den. Siden hentes på din enhed, fordi mange opskriftssider blokerer forespørgsler fra servere, så tjenesten ofte ikke kunne hente den selv. KAT uploader derefter opskriften til Cookbook med din egen konto. Tjenesten modtager aldrig dit Nextcloud-login eller andre data, og intet sendes, medmindre du importerer en opskrift.
 
 KAT er en fork af Nextcloud Cookbook af MicMun og er fri software under GNU GPL v3 eller nyere.

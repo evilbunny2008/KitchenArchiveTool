@@ -7,8 +7,6 @@
 	<string name="add_account">கணக்கைச் சேர்</string>
 	<string name="app_logo_desc">KAT ஆப்ஸின் ஐகான்</string>
 	<string name="cancel_btn">டைமரை ரத்துசெய் (கண்ணுக்குத் தெரியாதது)</string>
-	<string name="channel_description">டைமர் அறிவிப்புகளுக்கான சேனல்</string>
-	<string name="channel_name">டைமர்</string>
 	<string name="cooktime_pause_btn">டைமரை இடைநிறுத்தும்</string>
 	<string name="cooktime_reset_btn">டைமரை நிறுத்தி மீட்டமைக்கும்</string>
 	<string name="cooktime_start_btn">டைமரைத் தொடங்கும்</string>
@@ -87,8 +85,10 @@
 	<string name="no_information">தகவல் இல்லை</string>
 	<string name="no_ingredients">பொருட்கள் இல்லை</string>
 	<string name="no_instructions">வழிமுறைகள் இல்லை</string>
-	<string name="notification_text">மீதமுள்ள நேரம்: %1$s</string>
-	<string name="notification_title">Kitchen Archive Tool – டைமர்</string>
+	<string name="notification_rationale_message">பின்னணியில் உங்கள் சமையல் குறிப்புகளை ஒத்திசைக்கும்போது KAT ஓர் அறிவிப்பைக் காட்டலாம். தொடர்ந்தால், அறிவிப்புகளை அனுமதிக்கவா என Android கேட்கும்.</string>
+	<string name="notification_rationale_negative">இப்போது வேண்டாம்</string>
+	<string name="notification_rationale_positive">தொடர்க</string>
+	<string name="notification_rationale_title">ஒத்திசைவு முன்னேற்றத்தைக் காட்டவா?</string>
 	<string name="nutrition_calories">கலோரிகள்: %1$s</string>
 	<string name="nutrition_carbohydrate_content">கார்போஹைட்ரேட்: %1$s</string>
 	<string name="nutrition_cholesterol_content">கொலஸ்ட்ரால்: %1$s</string>
@@ -103,7 +103,6 @@
 	<string name="nutrition_unsaturated_fat_content">நிறைவுறா கொழுப்பு: %1$s</string>
 	<string name="permanently_denied_permissions">நிரந்தரமாக மறுக்கப்பட்டவை: %1$s</string>
 	<string name="permission_canceled">பயனர் ரத்துசெய்தார்</string>
-	<string name="permission_notification_required">சமையல் டைமருக்கு அறிவிப்புகளைக் காட்ட அனுமதி தேவை</string>
 	<string name="permission_ok_message">%1$s க்குச் சேமிப்பக அணுகல் வழங்கப்பட்டது</string>
 	<string name="permission_please_grant">சேமிப்பக அனுமதிகளை வழங்கவும்</string>
 	<string name="permission_select_root">%1$s ஐத் தேர்ந்தெடுக்கவும்</string>

@@ -7,8 +7,6 @@
 	<string name="add_account">खाता जोड़ें</string>
 	<string name="app_logo_desc">KAT ऐप का आइकन</string>
 	<string name="cancel_btn">टाइमर रद्द करें (अदृश्य)</string>
-	<string name="channel_description">टाइमर सूचनाओं का चैनल</string>
-	<string name="channel_name">टाइमर</string>
 	<string name="cooktime_pause_btn">टाइमर रोकता है</string>
 	<string name="cooktime_reset_btn">टाइमर बंद करके रीसेट करता है</string>
 	<string name="cooktime_start_btn">टाइमर शुरू करता है</string>
@@ -87,8 +85,10 @@
 	<string name="no_information">कोई जानकारी नहीं</string>
 	<string name="no_ingredients">कोई सामग्री नहीं</string>
 	<string name="no_instructions">कोई निर्देश नहीं</string>
-	<string name="notification_text">बचा हुआ समय: %1$s</string>
-	<string name="notification_title">Kitchen Archive Tool – टाइमर</string>
+	<string name="notification_rationale_message">KAT बैकग्राउंड में आपकी रेसिपी सिंक करते समय एक सूचना दिखा सकता है। जारी रखने पर Android पूछेगा कि सूचनाओं की अनुमति देनी है या नहीं।</string>
+	<string name="notification_rationale_negative">अभी नहीं</string>
+	<string name="notification_rationale_positive">जारी रखें</string>
+	<string name="notification_rationale_title">सिंक की प्रगति दिखाएँ?</string>
 	<string name="nutrition_calories">कैलोरी: %1$s</string>
 	<string name="nutrition_carbohydrate_content">कार्बोहाइड्रेट: %1$s</string>
 	<string name="nutrition_cholesterol_content">कोलेस्ट्रॉल: %1$s</string>
@@ -103,7 +103,6 @@
 	<string name="nutrition_unsaturated_fat_content">असंतृप्त वसा: %1$s</string>
 	<string name="permanently_denied_permissions">हमेशा के लिए अस्वीकृत: %1$s</string>
 	<string name="permission_canceled">उपयोगकर्ता ने रद्द किया</string>
-	<string name="permission_notification_required">कुकिंग टाइमर के लिए सूचनाएँ दिखाने की अनुमति ज़रूरी है</string>
 	<string name="permission_ok_message">%1$s के लिए स्टोरेज ऐक्सेस दिया गया</string>
 	<string name="permission_please_grant">कृपया स्टोरेज की अनुमतियाँ दें</string>
 	<string name="permission_select_root">कृपया %1$s चुनें</string>

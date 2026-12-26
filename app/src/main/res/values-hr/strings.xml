@@ -7,8 +7,6 @@
 	<string name="add_account">Dodaj račun</string>
 	<string name="app_logo_desc">Ikona aplikacije KAT</string>
 	<string name="cancel_btn">Otkaži mjerač vremena (nevidljivo)</string>
-	<string name="channel_description">Kanal za obavijesti mjerača vremena</string>
-	<string name="channel_name">Mjerač vremena</string>
 	<string name="cooktime_pause_btn">Pauzira mjerač vremena</string>
 	<string name="cooktime_reset_btn">Zaustavlja i poništava mjerač vremena</string>
 	<string name="cooktime_start_btn">Pokreće mjerač vremena</string>
@@ -87,8 +85,10 @@
 	<string name="no_information">Nema podataka</string>
 	<string name="no_ingredients">Nema sastojaka</string>
 	<string name="no_instructions">Nema uputa</string>
-	<string name="notification_text">Preostalo vrijeme: %1$s</string>
-	<string name="notification_title">Kitchen Archive Tool – Mjerač vremena</string>
+	<string name="notification_rationale_message">KAT može prikazati obavijest dok u pozadini sinkronizira tvoje recepte. Ako nastaviš, Android će pitati želiš li dopustiti obavijesti.</string>
+	<string name="notification_rationale_negative">Ne sada</string>
+	<string name="notification_rationale_positive">Nastavi</string>
+	<string name="notification_rationale_title">Prikazati napredak sinkronizacije?</string>
 	<string name="nutrition_calories">Kalorije: %1$s</string>
 	<string name="nutrition_carbohydrate_content">Ugljikohidrati: %1$s</string>
 	<string name="nutrition_cholesterol_content">Kolesterol: %1$s</string>
@@ -103,7 +103,6 @@
 	<string name="nutrition_unsaturated_fat_content">Nezasićene masti: %1$s</string>
 	<string name="permanently_denied_permissions">Trajno odbijeno: %1$s</string>
 	<string name="permission_canceled">Otkazao korisnik</string>
-	<string name="permission_notification_required">Kuhinjski mjerač vremena treba dopuštenje za prikazivanje obavijesti</string>
 	<string name="permission_ok_message">Pristup pohrani odobren je za %1$s</string>
 	<string name="permission_please_grant">Odobrite dopuštenja za pohranu</string>
 	<string name="permission_select_root">Odaberite %1$s</string>

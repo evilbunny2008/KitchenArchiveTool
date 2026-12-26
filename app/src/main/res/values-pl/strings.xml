@@ -7,8 +7,6 @@
 	<string name="add_account">Dodaj konto</string>
 	<string name="app_logo_desc">Ikona aplikacji KAT</string>
 	<string name="cancel_btn">Anuluj minutnik (niewidoczny)</string>
-	<string name="channel_description">Kanał powiadomień minutnika</string>
-	<string name="channel_name">Minutnik</string>
 	<string name="cooktime_pause_btn">Wstrzymuje minutnik</string>
 	<string name="cooktime_reset_btn">Zatrzymuje i resetuje minutnik</string>
 	<string name="cooktime_start_btn">Uruchamia minutnik</string>
@@ -87,8 +85,10 @@
 	<string name="no_information">Brak informacji</string>
 	<string name="no_ingredients">Brak składników</string>
 	<string name="no_instructions">Brak instrukcji</string>
-	<string name="notification_text">Pozostały czas: %1$s</string>
-	<string name="notification_title">Kitchen Archive Tool – Minutnik</string>
+	<string name="notification_rationale_message">KAT może wyświetlać powiadomienie podczas synchronizowania Twoich przepisów w tle. Jeśli przejdziesz dalej, Android zapyta, czy zezwolić na powiadomienia.</string>
+	<string name="notification_rationale_negative">Nie teraz</string>
+	<string name="notification_rationale_positive">Dalej</string>
+	<string name="notification_rationale_title">Pokazywać postęp synchronizacji?</string>
 	<string name="nutrition_calories">Kalorie: %1$s</string>
 	<string name="nutrition_carbohydrate_content">Węglowodany: %1$s</string>
 	<string name="nutrition_cholesterol_content">Cholesterol: %1$s</string>
@@ -103,7 +103,6 @@
 	<string name="nutrition_unsaturated_fat_content">Tłuszcze nienasycone: %1$s</string>
 	<string name="permanently_denied_permissions">Trwale odrzucone: %1$s</string>
 	<string name="permission_canceled">Anulowane przez użytkownika</string>
-	<string name="permission_notification_required">Minutnik kuchenny wymaga uprawnienia do wyświetlania powiadomień</string>
 	<string name="permission_ok_message">Przyznano dostęp do pamięci dla %1$s</string>
 	<string name="permission_please_grant">Przyznaj uprawnienia do pamięci</string>
 	<string name="permission_select_root">Wybierz %1$s</string>

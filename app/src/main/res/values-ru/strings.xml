@@ -7,8 +7,6 @@
 	<string name="add_account">Добавить аккаунт</string>
 	<string name="app_logo_desc">Значок приложения KAT</string>
 	<string name="cancel_btn">Отменить таймер (невидимая кнопка)</string>
-	<string name="channel_description">Канал для уведомлений таймера</string>
-	<string name="channel_name">Таймер</string>
 	<string name="cooktime_pause_btn">Приостанавливает таймер</string>
 	<string name="cooktime_reset_btn">Останавливает и сбрасывает таймер</string>
 	<string name="cooktime_start_btn">Запускает таймер</string>
@@ -87,8 +85,10 @@
 	<string name="no_information">Нет информации</string>
 	<string name="no_ingredients">Нет ингредиентов</string>
 	<string name="no_instructions">Нет инструкций</string>
-	<string name="notification_text">Осталось: %1$s</string>
-	<string name="notification_title">Kitchen Archive Tool — Таймер</string>
+	<string name="notification_rationale_message">KAT может показывать уведомление, пока синхронизирует ваши рецепты в фоне. Если вы продолжите, Android спросит, разрешить ли уведомления.</string>
+	<string name="notification_rationale_negative">Не сейчас</string>
+	<string name="notification_rationale_positive">Продолжить</string>
+	<string name="notification_rationale_title">Показывать ход синхронизации?</string>
 	<string name="nutrition_calories">Калорийность: %1$s</string>
 	<string name="nutrition_carbohydrate_content">Углеводы: %1$s</string>
 	<string name="nutrition_cholesterol_content">Холестерин: %1$s</string>
@@ -103,7 +103,6 @@
 	<string name="nutrition_unsaturated_fat_content">Ненасыщенные жиры: %1$s</string>
 	<string name="permanently_denied_permissions">Отклонено навсегда: %1$s</string>
 	<string name="permission_canceled">Отменено пользователем</string>
-	<string name="permission_notification_required">Для кухонного таймера требуется разрешение на показ уведомлений</string>
 	<string name="permission_ok_message">Доступ к хранилищу предоставлен для %1$s</string>
 	<string name="permission_please_grant">Предоставьте разрешения на доступ к хранилищу</string>
 	<string name="permission_select_root">Выберите %1$s</string>

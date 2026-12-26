@@ -7,8 +7,6 @@
 	<string name="add_account">Tambah akaun</string>
 	<string name="app_logo_desc">Ikon apl KAT</string>
 	<string name="cancel_btn">Batalkan pemasa (tidak kelihatan)</string>
-	<string name="channel_description">Saluran untuk pemberitahuan pemasa</string>
-	<string name="channel_name">Pemasa</string>
 	<string name="cooktime_pause_btn">Menjeda pemasa</string>
 	<string name="cooktime_reset_btn">Menghentikan dan menetapkan semula pemasa</string>
 	<string name="cooktime_start_btn">Memulakan pemasa</string>
@@ -87,8 +85,10 @@
 	<string name="no_information">Tiada maklumat</string>
 	<string name="no_ingredients">Tiada bahan</string>
 	<string name="no_instructions">Tiada arahan</string>
-	<string name="notification_text">Masa berbaki: %1$s</string>
-	<string name="notification_title">Kitchen Archive Tool – Pemasa</string>
+	<string name="notification_rationale_message">KAT boleh menunjukkan pemberitahuan semasa menyegerakkan resipi anda di latar belakang. Jika anda teruskan, Android akan bertanya sama ada mahu membenarkan pemberitahuan.</string>
+	<string name="notification_rationale_negative">Bukan sekarang</string>
+	<string name="notification_rationale_positive">Teruskan</string>
+	<string name="notification_rationale_title">Tunjukkan kemajuan penyegerakan?</string>
 	<string name="nutrition_calories">Kalori: %1$s</string>
 	<string name="nutrition_carbohydrate_content">Karbohidrat: %1$s</string>
 	<string name="nutrition_cholesterol_content">Kolesterol: %1$s</string>
@@ -103,7 +103,6 @@
 	<string name="nutrition_unsaturated_fat_content">Lemak tak tepu: %1$s</string>
 	<string name="permanently_denied_permissions">Ditolak secara kekal: %1$s</string>
 	<string name="permission_canceled">Dibatalkan oleh pengguna</string>
-	<string name="permission_notification_required">Pemasa memasak memerlukan kebenaran untuk memaparkan pemberitahuan</string>
 	<string name="permission_ok_message">Akses storan telah diberikan untuk %1$s</string>
 	<string name="permission_please_grant">Sila berikan kebenaran storan</string>
 	<string name="permission_select_root">Sila pilih %1$s</string>

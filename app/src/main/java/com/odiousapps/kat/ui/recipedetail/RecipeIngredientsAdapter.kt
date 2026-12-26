@@ -56,16 +56,25 @@ class RecipeIngredientsAdapter(
    override fun getItemCount() = ingredients.size
 
    override fun onBindViewHolder(holder: IngredientsViewHolder, position: Int) {
-      var ingredient = ingredients[position].ingredient.trim()
+      holder.bind(scaledIngredient(ingredients[position].ingredient, highlight = true))
+   }
+
+   /**
+    * The ingredient line with its amount scaled to the chosen yield. With
+    * [highlight], scaled amounts are wrapped in <b> for the list; without,
+    * it is plain text (for the clipboard).
+    */
+   private fun scaledIngredient(raw: String, highlight: Boolean): String {
+      var ingredient = raw.trim()
       val factor = getYieldInput() / baseYield
       if (factor != 1f) {
          // Replaces the first decimal found with a scaled value. This is usually the amount,
          // but there may be exceptions. We highlight it in bold print to make the user aware.
-         ingredient = scaleIngredientAmount(amountRegexString, ingredient, factor)
+         ingredient = scaleIngredientAmount(amountRegexString, ingredient, factor, highlight)
          // Replace the decimal after a '-' with a scaled value, if there is a range of amounts.
-         ingredient = scaleIngredientAmount("-\\s?$amountRegexString", ingredient, factor)
+         ingredient = scaleIngredientAmount("-\\s?$amountRegexString", ingredient, factor, highlight)
       }
-      holder.bind(ingredient)
+      return ingredient
    }
 
    private fun calculateYield(increase: Boolean) {
@@ -160,7 +169,7 @@ class RecipeIngredientsAdapter(
       return if (tmp.toInt().toFloat() == tmp) tmp.toInt().toString() else tmp.toString()
    }
 
-   private fun scaleIngredientAmount(regexStr: String, ingredient: String, factor: Float): String {
+   private fun scaleIngredientAmount(regexStr: String, ingredient: String, factor: Float, highlight: Boolean): String {
       return regexStr.toRegex().find(ingredient)?.let {
          val amount = it.groups[1]!! // don't include the "-\s?" on the second replace
          val fraction = it.groups[4]?.value // Unicode fraction
@@ -172,12 +181,14 @@ class RecipeIngredientsAdapter(
                         } else { // e.g. "4.5", "2,7"
                            amount.value.replace(',', '.')
                         }.toFloat()
-         ingredient.replaceRange(amount.range, "<b>${prettyString(newValue)}</b>")
+         val scaled = prettyString(newValue)
+         ingredient.replaceRange(amount.range, if (highlight) "<b>$scaled</b>" else scaled)
       } ?: ingredient
    }
 
    private fun copy() {
-      val ingredientStr = ingredients.joinToString(separator = "\n") { it.ingredient }
+      // Copy what's shown: the amounts for the chosen yield, not the originals.
+      val ingredientStr = ingredients.joinToString(separator = "\n") { scaledIngredient(it.ingredient, highlight = false) }
       val app = MainApplication.AppContext
       val clipBoardManager = app.getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
       val clipData = ClipData.newPlainText(app.getString(R.string.tab_ingredients_title), ingredientStr)

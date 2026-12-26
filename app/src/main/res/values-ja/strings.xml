@@ -7,8 +7,6 @@
 	<string name="add_account">アカウントを追加</string>
 	<string name="app_logo_desc">KAT アプリのアイコン</string>
 	<string name="cancel_btn">タイマーをキャンセル（非表示）</string>
-	<string name="channel_description">タイマー通知のチャンネル</string>
-	<string name="channel_name">タイマー</string>
 	<string name="cooktime_pause_btn">タイマーを一時停止します</string>
 	<string name="cooktime_reset_btn">タイマーを停止してリセットします</string>
 	<string name="cooktime_start_btn">タイマーを開始します</string>
@@ -87,8 +85,10 @@
 	<string name="no_information">情報がありません</string>
 	<string name="no_ingredients">材料がありません</string>
 	<string name="no_instructions">作り方がありません</string>
-	<string name="notification_text">残り時間: %1$s</string>
-	<string name="notification_title">Kitchen Archive Tool – タイマー</string>
+	<string name="notification_rationale_message">KATはバックグラウンドでレシピを同期している間、通知を表示できます。続行すると、Androidから通知を許可するかどうか確認されます。</string>
+	<string name="notification_rationale_negative">今はしない</string>
+	<string name="notification_rationale_positive">続行</string>
+	<string name="notification_rationale_title">同期の進行状況を表示しますか？</string>
 	<string name="nutrition_calories">エネルギー: %1$s</string>
 	<string name="nutrition_carbohydrate_content">炭水化物: %1$s</string>
 	<string name="nutrition_cholesterol_content">コレステロール: %1$s</string>
@@ -103,7 +103,6 @@
 	<string name="nutrition_unsaturated_fat_content">不飽和脂肪酸: %1$s</string>
 	<string name="permanently_denied_permissions">完全に拒否: %1$s</string>
 	<string name="permission_canceled">ユーザーがキャンセルしました</string>
-	<string name="permission_notification_required">調理タイマーには通知を表示する権限が必要です</string>
 	<string name="permission_ok_message">%1$s へのストレージアクセスを許可しました</string>
 	<string name="permission_please_grant">ストレージの権限を許可してください</string>
 	<string name="permission_select_root">%1$s を選択してください</string>

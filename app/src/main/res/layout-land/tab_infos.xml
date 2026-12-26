@@ -45,7 +45,7 @@
                   android:paddingStart="100dp"
                   android:paddingTop="20dp"
                   android:paddingEnd="80dp"
-                  android:scaleType="centerCrop"
+                  android:scaleType="fitCenter"
                   app:recipeHeaderImage="@{recipe}"
                   app:srcCompat="@drawable/kettle_steam"
                   tools:ignore="HardcodedText" />

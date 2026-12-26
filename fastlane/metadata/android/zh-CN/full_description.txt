@@ -15,6 +15,6 @@ Kitchen Archive Tool（KAT）让您浏览、搜索 Nextcloud Cookbook 中的食�
 • 已登录该服务器的 Android 版 Nextcloud 应用
 
 食谱导入
-许多食谱网站并不包含 Cookbook 能自行读取的数据。为了从这些网站导入，KAT 只会将食谱的网址发送到位于 recipes.odiousapps.com 的辅助服务，由它读取网页并返回食谱，然后 KAT 再用您自己的账户将其上传到 Cookbook。该服务绝不会获取您的 Nextcloud 登录凭据或任何其他数据，而且除非您导入食谱，否则不会发送任何内容。
+许多食谱网站并不包含 Cookbook 能自行读取的数据。为了从这些网站导入，KAT 会在您的设备上下载食谱网页，并将其网址连同网页的 HTML 一起发送到位于 recipes.odiousapps.com 的辅助服务，由它提取食谱并返回。之所以在您的设备上下载网页，是因为许多食谱网站会屏蔽来自服务器的请求，导致该服务经常无法自行获取网页。然后 KAT 再用您自己的账户将食谱上传到 Cookbook。该服务绝不会获取您的 Nextcloud 登录凭据或任何其他数据，而且除非您导入食谱，否则不会发送任何内容。
 
 KAT 是 MicMun 开发的 Nextcloud Cookbook 的分支，也是以 GNU GPL v3 或更高版本授权的自由软件。

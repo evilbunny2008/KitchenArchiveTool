@@ -7,8 +7,6 @@
 	<string name="add_account">Añadir cuenta</string>
 	<string name="app_logo_desc">Icono de la aplicación KAT</string>
 	<string name="cancel_btn">Cancelar el temporizador (invisible)</string>
-	<string name="channel_description">Canal para las notificaciones del temporizador</string>
-	<string name="channel_name">Temporizador</string>
 	<string name="cooktime_pause_btn">Pausa el temporizador</string>
 	<string name="cooktime_reset_btn">Detiene y reinicia el temporizador</string>
 	<string name="cooktime_start_btn">Inicia el temporizador</string>
@@ -87,8 +85,10 @@
 	<string name="no_information">Sin información</string>
 	<string name="no_ingredients">Sin ingredientes</string>
 	<string name="no_instructions">Sin instrucciones</string>
-	<string name="notification_text">Tiempo restante: %1$s</string>
-	<string name="notification_title">Kitchen Archive Tool – Temporizador</string>
+	<string name="notification_rationale_message">KAT puede mostrar una notificación mientras sincroniza tus recetas en segundo plano. Si continúas, Android te preguntará si quieres permitir las notificaciones.</string>
+	<string name="notification_rationale_negative">Ahora no</string>
+	<string name="notification_rationale_positive">Continuar</string>
+	<string name="notification_rationale_title">¿Mostrar el progreso de la sincronización?</string>
 	<string name="nutrition_calories">Calorías: %1$s</string>
 	<string name="nutrition_carbohydrate_content">Hidratos de carbono: %1$s</string>
 	<string name="nutrition_cholesterol_content">Colesterol: %1$s</string>
@@ -103,7 +103,6 @@
 	<string name="nutrition_unsaturated_fat_content">Grasas insaturadas: %1$s</string>
 	<string name="permanently_denied_permissions">Denegados permanentemente: %1$s</string>
 	<string name="permission_canceled">Cancelado por el usuario</string>
-	<string name="permission_notification_required">El temporizador de cocina necesita permiso para mostrar notificaciones</string>
 	<string name="permission_ok_message">Se ha concedido acceso al almacenamiento para %1$s</string>
 	<string name="permission_please_grant">Concede los permisos de almacenamiento</string>
 	<string name="permission_select_root">Selecciona %1$s</string>

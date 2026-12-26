@@ -7,8 +7,6 @@
 	<string name="add_account">መለያ አክል</string>
 	<string name="app_logo_desc">የKAT መተግበሪያ አዶ</string>
 	<string name="cancel_btn">ሰዓት ቆጣሪውን ሰርዝ (የማይታይ)</string>
-	<string name="channel_description">የሰዓት ቆጣሪ ማሳወቂያዎች ሰርጥ</string>
-	<string name="channel_name">ሰዓት ቆጣሪ</string>
 	<string name="cooktime_pause_btn">ሰዓት ቆጣሪውን ለአፍታ ያቆማል</string>
 	<string name="cooktime_reset_btn">ሰዓት ቆጣሪውን ያቆማል እና ዳግም ያስጀምራል</string>
 	<string name="cooktime_start_btn">ሰዓት ቆጣሪውን ያስጀምራል</string>
@@ -87,8 +85,10 @@
 	<string name="no_information">ምንም መረጃ የለም</string>
 	<string name="no_ingredients">ምንም ግብዓት የለም</string>
 	<string name="no_instructions">ምንም መመሪያ የለም</string>
-	<string name="notification_text">የቀረው ጊዜ፦ %1$s</string>
-	<string name="notification_title">Kitchen Archive Tool – ሰዓት ቆጣሪ</string>
+	<string name="notification_rationale_message">KAT የምግብ አሰራሮችዎን ከበስተጀርባ ሲያመሳስል ማሳወቂያ ማሳየት ይችላል። ከቀጠሉ Android ማሳወቂያዎችን ለመፍቀድ ይጠይቅዎታል።</string>
+	<string name="notification_rationale_negative">አሁን አይደለም</string>
+	<string name="notification_rationale_positive">ቀጥል</string>
+	<string name="notification_rationale_title">የማመሳሰል ሂደትን ላሳይ?</string>
 	<string name="nutrition_calories">ካሎሪ፦ %1$s</string>
 	<string name="nutrition_carbohydrate_content">ካርቦሃይድሬት፦ %1$s</string>
 	<string name="nutrition_cholesterol_content">ኮሌስትሮል፦ %1$s</string>
@@ -103,7 +103,6 @@
 	<string name="nutrition_unsaturated_fat_content">ያልረጋ ቅባት፦ %1$s</string>
 	<string name="permanently_denied_permissions">እስከመጨረሻው የተከለከሉ፦ %1$s</string>
 	<string name="permission_canceled">በተጠቃሚው ተሰርዟል</string>
-	<string name="permission_notification_required">የማብሰያ ሰዓት ቆጣሪው ማሳወቂያዎችን ለማሳየት ፈቃድ ያስፈልገዋል</string>
 	<string name="permission_ok_message">ለ%1$s የማከማቻ መዳረሻ ተሰጥቷል</string>
 	<string name="permission_please_grant">እባክዎ የማከማቻ ፈቃዶችን ይስጡ</string>
 	<string name="permission_select_root">እባክዎ %1$s ይምረጡ</string>

@@ -7,8 +7,6 @@
 	<string name="add_account">افزودن حساب</string>
 	<string name="app_logo_desc">نماد برنامهٔ KAT</string>
 	<string name="cancel_btn">لغو زمان‌سنج (نامرئی)</string>
-	<string name="channel_description">کانال اعلان‌های زمان‌سنج</string>
-	<string name="channel_name">زمان‌سنج</string>
 	<string name="cooktime_pause_btn">زمان‌سنج را متوقف موقت می‌کند</string>
 	<string name="cooktime_reset_btn">زمان‌سنج را متوقف و بازنشانی می‌کند</string>
 	<string name="cooktime_start_btn">زمان‌سنج را شروع می‌کند</string>
@@ -87,8 +85,10 @@
 	<string name="no_information">اطلاعاتی وجود ندارد</string>
 	<string name="no_ingredients">مواد لازمی وجود ندارد</string>
 	<string name="no_instructions">دستورالعملی وجود ندارد</string>
-	<string name="notification_text">زمان باقی‌مانده: %1$s</string>
-	<string name="notification_title">Kitchen Archive Tool – زمان‌سنج</string>
+	<string name="notification_rationale_message">KAT می‌تواند هنگام همگام‌سازی دستورهای شما در پس‌زمینه، یک اعلان نشان دهد. اگر ادامه دهید، Android می‌پرسد که آیا اعلان‌ها مجاز باشند.</string>
+	<string name="notification_rationale_negative">اکنون نه</string>
+	<string name="notification_rationale_positive">ادامه</string>
+	<string name="notification_rationale_title">پیشرفت همگام‌سازی نمایش داده شود؟</string>
 	<string name="nutrition_calories">کالری: %1$s</string>
 	<string name="nutrition_carbohydrate_content">کربوهیدرات: %1$s</string>
 	<string name="nutrition_cholesterol_content">کلسترول: %1$s</string>
@@ -103,7 +103,6 @@
 	<string name="nutrition_unsaturated_fat_content">چربی غیراشباع: %1$s</string>
 	<string name="permanently_denied_permissions">برای همیشه ردشده: %1$s</string>
 	<string name="permission_canceled">کاربر لغو کرد</string>
-	<string name="permission_notification_required">زمان‌سنج آشپزی به اجازهٔ نمایش اعلان نیاز دارد</string>
 	<string name="permission_ok_message">دسترسی به فضای ذخیره‌سازی برای %1$s اعطا شد</string>
 	<string name="permission_please_grant">لطفاً مجوزهای فضای ذخیره‌سازی را اعطا کنید</string>
 	<string name="permission_select_root">لطفاً %1$s را انتخاب کنید</string>

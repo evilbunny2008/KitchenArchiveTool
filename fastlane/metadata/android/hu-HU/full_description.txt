@@ -15,6 +15,6 @@ Követelmények
 • A Nextcloud Android-alkalmazás, bejelentkezve erre a szerverre
 
 Receptek importálása
-Sok receptoldal nem tartalmaz olyan adatokat, amelyeket a Cookbook magától be tud olvasni. Az ilyen oldalakról való importáláshoz a KAT csak a recept webcímét küldi el a recipes.odiousapps.com segédszolgáltatásnak, amely beolvassa az oldalt és visszaadja a receptet. Ezután a KAT a saját fiókoddal feltölti a Cookbookba. A szolgáltatás soha nem kapja meg a Nextcloud-bejelentkezési adataidat vagy bármilyen más adatot, és semmi sem kerül elküldésre, amíg nem importálsz receptet.
+Sok receptoldal nem tartalmaz olyan adatokat, amelyeket a Cookbook magától be tud olvasni. Az ilyen oldalakról való importáláshoz a KAT letölti a receptoldalt az eszközödre, és a webcímét az oldal HTML-kódjával együtt elküldi a recipes.odiousapps.com segédszolgáltatásnak, amely kinyeri belőle a receptet és visszaadja. Az oldalt az eszközöd tölti le, mert sok receptoldal letiltja a szerverekről érkező kéréseket, így a szolgáltatás gyakran nem tudta maga letölteni. Ezután a KAT a saját fiókoddal feltölti a receptet a Cookbookba. A szolgáltatás soha nem kapja meg a Nextcloud-bejelentkezési adataidat vagy bármilyen más adatot, és semmi sem kerül elküldésre, amíg nem importálsz receptet.
 
 A KAT a MicMun által készített Nextcloud Cookbook forkja, és szabad szoftver a GNU GPL v3 vagy újabb licenc alatt.

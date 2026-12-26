@@ -7,8 +7,6 @@
 	<string name="add_account">Přidat účet</string>
 	<string name="app_logo_desc">Ikona aplikace KAT</string>
 	<string name="cancel_btn">Zrušit časovač (neviditelné)</string>
-	<string name="channel_description">Kanál pro oznámení časovače</string>
-	<string name="channel_name">Časovač</string>
 	<string name="cooktime_pause_btn">Pozastaví časovač</string>
 	<string name="cooktime_reset_btn">Zastaví a vynuluje časovač</string>
 	<string name="cooktime_start_btn">Spustí časovač</string>
@@ -87,8 +85,10 @@
 	<string name="no_information">Žádné informace</string>
 	<string name="no_ingredients">Žádné ingredience</string>
 	<string name="no_instructions">Žádný postup</string>
-	<string name="notification_text">Zbývající čas: %1$s</string>
-	<string name="notification_title">Kitchen Archive Tool – Časovač</string>
+	<string name="notification_rationale_message">KAT může zobrazovat oznámení, zatímco na pozadí synchronizuje vaše recepty. Pokud budete pokračovat, Android se zeptá, zda oznámení povolit.</string>
+	<string name="notification_rationale_negative">Teď ne</string>
+	<string name="notification_rationale_positive">Pokračovat</string>
+	<string name="notification_rationale_title">Zobrazovat průběh synchronizace?</string>
 	<string name="nutrition_calories">Kalorie: %1$s</string>
 	<string name="nutrition_carbohydrate_content">Sacharidy: %1$s</string>
 	<string name="nutrition_cholesterol_content">Cholesterol: %1$s</string>
@@ -103,7 +103,6 @@
 	<string name="nutrition_unsaturated_fat_content">Nenasycené tuky: %1$s</string>
 	<string name="permanently_denied_permissions">Trvale zamítnuto: %1$s</string>
 	<string name="permission_canceled">Zrušeno uživatelem</string>
-	<string name="permission_notification_required">Kuchyňský časovač vyžaduje oprávnění k zobrazování oznámení</string>
 	<string name="permission_ok_message">Přístup k úložišti byl udělen pro %1$s</string>
 	<string name="permission_please_grant">Udělte prosím oprávnění k úložišti</string>
 	<string name="permission_select_root">Vyberte prosím %1$s</string>

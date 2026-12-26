@@ -7,8 +7,6 @@
 	<string name="add_account">ಖಾತೆ ಸೇರಿಸಿ</string>
 	<string name="app_logo_desc">KAT ಆ್ಯಪ್‌ನ ಐಕಾನ್</string>
 	<string name="cancel_btn">ಟೈಮರ್ ರದ್ದುಮಾಡಿ (ಅದೃಶ್ಯ)</string>
-	<string name="channel_description">ಟೈಮರ್ ಅಧಿಸೂಚನೆಗಳ ಚಾನಲ್</string>
-	<string name="channel_name">ಟೈಮರ್</string>
 	<string name="cooktime_pause_btn">ಟೈಮರ್ ಅನ್ನು ವಿರಾಮಗೊಳಿಸುತ್ತದೆ</string>
 	<string name="cooktime_reset_btn">ಟೈಮರ್ ಅನ್ನು ನಿಲ್ಲಿಸಿ ಮರುಹೊಂದಿಸುತ್ತದೆ</string>
 	<string name="cooktime_start_btn">ಟೈಮರ್ ಅನ್ನು ಪ್ರಾರಂಭಿಸುತ್ತದೆ</string>
@@ -87,8 +85,10 @@
 	<string name="no_information">ಯಾವುದೇ ಮಾಹಿತಿ ಇಲ್ಲ</string>
 	<string name="no_ingredients">ಯಾವುದೇ ಪದಾರ್ಥಗಳಿಲ್ಲ</string>
 	<string name="no_instructions">ಯಾವುದೇ ಸೂಚನೆಗಳಿಲ್ಲ</string>
-	<string name="notification_text">ಉಳಿದ ಸಮಯ: %1$s</string>
-	<string name="notification_title">Kitchen Archive Tool – ಟೈಮರ್</string>
+	<string name="notification_rationale_message">KAT ಹಿನ್ನೆಲೆಯಲ್ಲಿ ನಿಮ್ಮ ಅಡುಗೆ ವಿಧಾನಗಳನ್ನು ಸಿಂಕ್ ಮಾಡುವಾಗ ಅಧಿಸೂಚನೆಯನ್ನು ತೋರಿಸಬಹುದು. ನೀವು ಮುಂದುವರಿದರೆ, ಅಧಿಸೂಚನೆಗಳನ್ನು ಅನುಮತಿಸಬೇಕೆ ಎಂದು Android ಕೇಳುತ್ತದೆ.</string>
+	<string name="notification_rationale_negative">ಈಗ ಬೇಡ</string>
+	<string name="notification_rationale_positive">ಮುಂದುವರಿಸಿ</string>
+	<string name="notification_rationale_title">ಸಿಂಕ್ ಪ್ರಗತಿಯನ್ನು ತೋರಿಸಬೇಕೆ?</string>
 	<string name="nutrition_calories">ಕ್ಯಾಲೊರಿಗಳು: %1$s</string>
 	<string name="nutrition_carbohydrate_content">ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳು: %1$s</string>
 	<string name="nutrition_cholesterol_content">ಕೊಲೆಸ್ಟ್ರಾಲ್: %1$s</string>
@@ -103,7 +103,6 @@
 	<string name="nutrition_unsaturated_fat_content">ಅನ್‌ಸ್ಯಾಚುರೇಟೆಡ್ ಕೊಬ್ಬು: %1$s</string>
 	<string name="permanently_denied_permissions">ಶಾಶ್ವತವಾಗಿ ನಿರಾಕರಿಸಲಾಗಿದೆ: %1$s</string>
 	<string name="permission_canceled">ಬಳಕೆದಾರರು ರದ್ದುಮಾಡಿದ್ದಾರೆ</string>
-	<string name="permission_notification_required">ಅಡುಗೆ ಟೈಮರ್‌ಗೆ ಅಧಿಸೂಚನೆಗಳನ್ನು ತೋರಿಸುವ ಅನುಮತಿ ಬೇಕು</string>
 	<string name="permission_ok_message">%1$s ಗೆ ಸಂಗ್ರಹಣೆ ಪ್ರವೇಶ ನೀಡಲಾಗಿದೆ</string>
 	<string name="permission_please_grant">ದಯವಿಟ್ಟು ಸಂಗ್ರಹಣೆ ಅನುಮತಿಗಳನ್ನು ನೀಡಿ</string>
 	<string name="permission_select_root">ದಯವಿಟ್ಟು %1$s ಆಯ್ಕೆಮಾಡಿ</string>

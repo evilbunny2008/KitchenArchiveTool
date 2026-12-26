@@ -15,6 +15,6 @@ Zahtjevi
 • Aplikacija Nextcloud za Android prijavljena na taj poslužitelj
 
 Uvoz recepata
-Mnoge stranice s receptima ne sadrže podatke koje Cookbook može sam pročitati. Za uvoz s njih KAT šalje samo web-adresu recepta pomoćnoj usluzi na recipes.odiousapps.com, koja pročita stranicu i vrati recept. KAT ga zatim tvojim računom prenese u Cookbook. Usluga nikad ne prima tvoje podatke za prijavu u Nextcloud ni bilo koje druge podatke, a ništa se ne šalje dok ne uvezeš recept.
+Mnoge stranice s receptima ne sadrže podatke koje Cookbook može sam pročitati. Za uvoz s njih KAT preuzme stranicu recepta na tvoj uređaj i pošalje njezinu web-adresu zajedno s HTML-om stranice pomoćnoj usluzi na recipes.odiousapps.com, koja iz nje izdvoji recept i vrati ga. Stranica se preuzima na tvoj uređaj jer mnoge stranice s receptima blokiraju zahtjeve s poslužitelja, pa ih usluga često nije mogla sama dohvatiti. KAT zatim recept tvojim računom prenese u Cookbook. Usluga nikad ne prima tvoje podatke za prijavu u Nextcloud ni bilo koje druge podatke, a ništa se ne šalje dok ne uvezeš recept.
 
 KAT je fork aplikacije Nextcloud Cookbook autora MicMun i slobodan je softver pod licencom GNU GPL v3 ili novijom.

@@ -7,8 +7,6 @@
 	<string name="add_account">Lisää tili</string>
 	<string name="app_logo_desc">KAT-sovelluksen kuvake</string>
 	<string name="cancel_btn">Peruuta ajastin (näkymätön)</string>
-	<string name="channel_description">Ajastinilmoitusten kanava</string>
-	<string name="channel_name">Ajastin</string>
 	<string name="cooktime_pause_btn">Keskeyttää ajastimen</string>
 	<string name="cooktime_reset_btn">Pysäyttää ja nollaa ajastimen</string>
 	<string name="cooktime_start_btn">Käynnistää ajastimen</string>
@@ -87,8 +85,10 @@
 	<string name="no_information">Ei tietoja</string>
 	<string name="no_ingredients">Ei ainesosia</string>
 	<string name="no_instructions">Ei ohjeita</string>
-	<string name="notification_text">Aikaa jäljellä: %1$s</string>
-	<string name="notification_title">Kitchen Archive Tool – Ajastin</string>
+	<string name="notification_rationale_message">KAT voi näyttää ilmoituksen, kun se synkronoi reseptejäsi taustalla. Jos jatkat, Android kysyy, sallitaanko ilmoitukset.</string>
+	<string name="notification_rationale_negative">Ei nyt</string>
+	<string name="notification_rationale_positive">Jatka</string>
+	<string name="notification_rationale_title">Näytetäänkö synkronoinnin edistyminen?</string>
 	<string name="nutrition_calories">Energia: %1$s</string>
 	<string name="nutrition_carbohydrate_content">Hiilihydraatit: %1$s</string>
 	<string name="nutrition_cholesterol_content">Kolesteroli: %1$s</string>
@@ -103,7 +103,6 @@
 	<string name="nutrition_unsaturated_fat_content">Tyydyttymätön rasva: %1$s</string>
 	<string name="permanently_denied_permissions">Pysyvästi evätty: %1$s</string>
 	<string name="permission_canceled">Käyttäjä peruutti</string>
-	<string name="permission_notification_required">Keittoajastin tarvitsee luvan näyttää ilmoituksia</string>
 	<string name="permission_ok_message">Tallennustilan käyttöoikeus myönnetty kohteelle %1$s</string>
 	<string name="permission_please_grant">Myönnä tallennustilan käyttöoikeudet</string>
 	<string name="permission_select_root">Valitse %1$s</string>

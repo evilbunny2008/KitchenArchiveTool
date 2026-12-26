@@ -15,6 +15,6 @@ Eskakizunak
 • Androiderako Nextcloud aplikazioa, zerbitzari horretan saioa hasita
 
 Errezeten inportazioa
-Errezeta-webgune askok ez dute Cookbook-ek berak irakur ditzakeen daturik. Haietatik inportatzeko, KATek errezetaren web helbidea soilik bidaltzen dio recipes.odiousapps.com helbideko zerbitzu laguntzaile bati; zerbitzuak orria irakurri eta errezeta itzultzen du. Ondoren, KATek zure kontuarekin igotzen du Cookbook-era. Zerbitzuak ez du inoiz jasotzen zure Nextcloud saio-hasierako daturik ez beste daturik, eta ez da ezer bidaltzen errezeta bat inportatzen ez baduzu.
+Errezeta-webgune askok ez dute Cookbook-ek berak irakur ditzakeen daturik. Haietatik inportatzeko, KATek errezetaren orria deskargatzen du zure gailuan, eta haren web helbidea orriaren HTMLarekin batera bidaltzen dio recipes.odiousapps.com helbideko zerbitzu laguntzaile bati; zerbitzuak errezeta atera eta itzultzen du. Orria zure gailuan deskargatzen da, errezeta-webgune askok zerbitzarietatik datozen eskaerak blokeatzen dituztelako, eta zerbitzuak askotan ezin zuen berak eskuratu. Ondoren, KATek zure kontuarekin igotzen du errezeta Cookbook-era. Zerbitzuak ez du inoiz jasotzen zure Nextcloud saio-hasierako daturik ez beste daturik, eta ez da ezer bidaltzen errezeta bat inportatzen ez baduzu.
 
 KAT MicMun-en Nextcloud Cookbook-en adarra (fork) da, eta software librea GNU GPL v3 edo berriagoaren pean.

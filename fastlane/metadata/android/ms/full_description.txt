@@ -15,6 +15,6 @@ Keperluan
 • Aplikasi Nextcloud untuk Android yang telah log masuk ke pelayan itu
 
 Import resipi
-Banyak laman resipi tidak mengandungi data yang boleh dibaca sendiri oleh Cookbook. Untuk mengimport daripadanya, KAT hanya menghantar alamat web resipi kepada perkhidmatan pembantu di recipes.odiousapps.com, yang membaca halaman itu dan mengembalikan resipi. KAT kemudian memuat naiknya ke Cookbook menggunakan akaun anda sendiri. Perkhidmatan ini tidak pernah menerima maklumat log masuk Nextcloud anda atau data lain, dan tiada apa-apa dihantar melainkan anda mengimport resipi.
+Banyak laman resipi tidak mengandungi data yang boleh dibaca sendiri oleh Cookbook. Untuk mengimport daripadanya, KAT memuat turun halaman resipi pada peranti anda dan menghantar alamat webnya bersama HTML halaman itu kepada perkhidmatan pembantu di recipes.odiousapps.com, yang mengekstrak resipi dan mengembalikannya. Halaman dimuat turun pada peranti anda kerana banyak laman resipi menyekat permintaan daripada pelayan, jadi perkhidmatan itu sering tidak dapat mendapatkannya sendiri. KAT kemudian memuat naik resipi ke Cookbook menggunakan akaun anda sendiri. Perkhidmatan ini tidak pernah menerima maklumat log masuk Nextcloud anda atau data lain, dan tiada apa-apa dihantar melainkan anda mengimport resipi.
 
 KAT ialah fork Nextcloud Cookbook oleh MicMun dan merupakan perisian bebas di bawah GNU GPL v3 atau lebih baharu.

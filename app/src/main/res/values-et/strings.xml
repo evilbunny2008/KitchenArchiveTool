@@ -7,8 +7,6 @@
 	<string name="add_account">Lisa konto</string>
 	<string name="app_logo_desc">KAT-i rakenduse ikoon</string>
 	<string name="cancel_btn">Tühista taimer (nähtamatu)</string>
-	<string name="channel_description">Taimeri teavituste kanal</string>
-	<string name="channel_name">Taimer</string>
 	<string name="cooktime_pause_btn">Peatab taimeri</string>
 	<string name="cooktime_reset_btn">Peatab ja lähtestab taimeri</string>
 	<string name="cooktime_start_btn">Käivitab taimeri</string>
@@ -87,8 +85,10 @@
 	<string name="no_information">Teave puudub</string>
 	<string name="no_ingredients">Koostisosi pole</string>
 	<string name="no_instructions">Juhiseid pole</string>
-	<string name="notification_text">Aega jäänud: %1$s</string>
-	<string name="notification_title">Kitchen Archive Tool – Taimer</string>
+	<string name="notification_rationale_message">KAT saab näidata teavitust, kui ta sinu retsepte taustal sünkroonib. Kui jätkad, küsib Android, kas teavitused lubada.</string>
+	<string name="notification_rationale_negative">Mitte praegu</string>
+	<string name="notification_rationale_positive">Jätka</string>
+	<string name="notification_rationale_title">Kas näidata sünkroonimise edenemist?</string>
 	<string name="nutrition_calories">Kalorid: %1$s</string>
 	<string name="nutrition_carbohydrate_content">Süsivesikud: %1$s</string>
 	<string name="nutrition_cholesterol_content">Kolesterool: %1$s</string>
@@ -103,7 +103,6 @@
 	<string name="nutrition_unsaturated_fat_content">Küllastumata rasvad: %1$s</string>
 	<string name="permanently_denied_permissions">Jäädavalt keelatud: %1$s</string>
 	<string name="permission_canceled">Kasutaja tühistas</string>
-	<string name="permission_notification_required">Köögitaimer vajab teavituste kuvamise luba</string>
 	<string name="permission_ok_message">Salvestusruumi juurdepääs anti rakendusele %1$s</string>
 	<string name="permission_please_grant">Anna salvestusruumi load</string>
 	<string name="permission_select_root">Vali %1$s</string>

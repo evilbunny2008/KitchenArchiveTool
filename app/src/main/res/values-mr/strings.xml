@@ -7,8 +7,6 @@
 	<string name="add_account">खाते जोडा</string>
 	<string name="app_logo_desc">KAT ॲपचे आयकन</string>
 	<string name="cancel_btn">टायमर रद्द करा (अदृश्य)</string>
-	<string name="channel_description">टायमर सूचनांसाठी चॅनेल</string>
-	<string name="channel_name">टायमर</string>
 	<string name="cooktime_pause_btn">टायमर थांबवते</string>
 	<string name="cooktime_reset_btn">टायमर बंद करून रीसेट करते</string>
 	<string name="cooktime_start_btn">टायमर सुरू करते</string>
@@ -87,8 +85,10 @@
 	<string name="no_information">माहिती नाही</string>
 	<string name="no_ingredients">साहित्य नाही</string>
 	<string name="no_instructions">सूचना नाहीत</string>
-	<string name="notification_text">उरलेला वेळ: %1$s</string>
-	<string name="notification_title">Kitchen Archive Tool – टायमर</string>
+	<string name="notification_rationale_message">KAT पार्श्वभूमीत तुमच्या पाककृती सिंक करत असताना सूचना दाखवू शकते. तुम्ही पुढे गेल्यास Android सूचनांना परवानगी द्यायची का ते विचारेल.</string>
+	<string name="notification_rationale_negative">आता नाही</string>
+	<string name="notification_rationale_positive">पुढे जा</string>
+	<string name="notification_rationale_title">सिंकची प्रगती दाखवायची?</string>
 	<string name="nutrition_calories">कॅलरी: %1$s</string>
 	<string name="nutrition_carbohydrate_content">कर्बोदके: %1$s</string>
 	<string name="nutrition_cholesterol_content">कोलेस्टेरॉल: %1$s</string>
@@ -103,7 +103,6 @@
 	<string name="nutrition_unsaturated_fat_content">असंपृक्त चरबी: %1$s</string>
 	<string name="permanently_denied_permissions">कायमच्या नाकारलेल्या: %1$s</string>
 	<string name="permission_canceled">वापरकर्त्याने रद्द केले</string>
-	<string name="permission_notification_required">स्वयंपाकाच्या टायमरसाठी सूचना दाखवण्याची परवानगी आवश्यक आहे</string>
 	<string name="permission_ok_message">%1$s साठी स्टोरेज ॲक्सेस दिला</string>
 	<string name="permission_please_grant">कृपया स्टोरेज परवानग्या द्या</string>
 	<string name="permission_select_root">कृपया %1$s निवडा</string>

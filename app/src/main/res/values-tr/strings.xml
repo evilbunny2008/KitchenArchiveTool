@@ -7,8 +7,6 @@
 	<string name="add_account">Hesap ekle</string>
 	<string name="app_logo_desc">KAT uygulamasının simgesi</string>
 	<string name="cancel_btn">Zamanlayıcıyı iptal et (görünmez)</string>
-	<string name="channel_description">Zamanlayıcı bildirimleri kanalı</string>
-	<string name="channel_name">Zamanlayıcı</string>
 	<string name="cooktime_pause_btn">Zamanlayıcıyı duraklatır</string>
 	<string name="cooktime_reset_btn">Zamanlayıcıyı durdurur ve sıfırlar</string>
 	<string name="cooktime_start_btn">Zamanlayıcıyı başlatır</string>
@@ -87,8 +85,10 @@
 	<string name="no_information">Bilgi yok</string>
 	<string name="no_ingredients">Malzeme yok</string>
 	<string name="no_instructions">Talimat yok</string>
-	<string name="notification_text">Kalan süre: %1$s</string>
-	<string name="notification_title">Kitchen Archive Tool – Zamanlayıcı</string>
+	<string name="notification_rationale_message">KAT, tariflerini arka planda eşitlerken bir bildirim gösterebilir. Devam edersen Android bildirimlere izin verip vermeyeceğini soracak.</string>
+	<string name="notification_rationale_negative">Şimdi değil</string>
+	<string name="notification_rationale_positive">Devam</string>
+	<string name="notification_rationale_title">Eşitleme ilerlemesi gösterilsin mi?</string>
 	<string name="nutrition_calories">Kalori: %1$s</string>
 	<string name="nutrition_carbohydrate_content">Karbonhidrat: %1$s</string>
 	<string name="nutrition_cholesterol_content">Kolesterol: %1$s</string>
@@ -103,7 +103,6 @@
 	<string name="nutrition_unsaturated_fat_content">Doymamış yağ: %1$s</string>
 	<string name="permanently_denied_permissions">Kalıcı olarak reddedilenler: %1$s</string>
 	<string name="permission_canceled">Kullanıcı tarafından iptal edildi</string>
-	<string name="permission_notification_required">Pişirme zamanlayıcısı için bildirim gösterme izni gerekiyor</string>
 	<string name="permission_ok_message">%1$s için depolama erişimi verildi</string>
 	<string name="permission_please_grant">Lütfen depolama izinlerini verin</string>
 	<string name="permission_select_root">Lütfen %1$s seçin</string>

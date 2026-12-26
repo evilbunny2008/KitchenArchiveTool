@@ -54,6 +54,7 @@ class EditRecipeDialogFragment : DialogFragment() {
       const val REQUEST_KEY = "editRecipe"
       const val RESULT_OLD_NAME = "oldName"
       const val RESULT_NEW_NAME = "newName"
+      const val RESULT_OLD_PATH = "oldPath"
 
       private val DURATION_REGEX =
          Regex("""^P(?:(\d+)D)?(?:T(?:(\d+)H)?(?:(\d+)M)?(?:(\d+(?:\.\d+)?)S)?)?$""")
@@ -219,23 +220,42 @@ class EditRecipeDialogFragment : DialogFragment() {
       stringList(json.opt("recipeInstructions")).joinToString("\n")
    )
 
-   private fun buildEditedJson(base: JSONObject): JSONObject {
+   /** One entry per field, in the same order as currentSnapshot()/snapshotFromJson(). */
+   private class FieldValues(
+      val name: String, val description: String, val category: String, val keywords: String,
+      val yield: Int?, val prepTime: String, val cookTime: String, val totalTime: String, val url: String,
+      val tools: List<String>, val ingredients: List<String>, val instructions: List<String>
+   )
+
+   private fun currentValues() = FieldValues(
+      text(binding.editName), text(binding.editDescription), text(binding.editCategory),
+      text(binding.editKeywords).split(',').map { it.trim() }.filter { it.isNotEmpty() }.joinToString(","),
+      text(binding.editYield).toIntOrNull(),
+      text(binding.editPrepTime), text(binding.editCookTime), text(binding.editTotalTime),
+      text(binding.editUrl),
+      lines(binding.editTools), lines(binding.editIngredients), lines(binding.editInstructions)
+   )
+
+   /**
+    * Applies only the fields in [changed] (indices into the snapshot) onto
+    * a copy of [base]. Called with the server's current copy of the
+    * recipe, so fields that weren't touched here keep whatever the server
+    * has now, even if they changed since the last sync.
+    */
+   private fun buildEditedJson(base: JSONObject, values: FieldValues, changed: Set<Int>): JSONObject {
       val json = JSONObject(base.toString())
-      json.put("name", text(binding.editName))
-      json.put("description", text(binding.editDescription))
-      json.put("recipeCategory", text(binding.editCategory))
-      json.put(
-         "keywords",
-         text(binding.editKeywords).split(',').map { it.trim() }.filter { it.isNotEmpty() }.joinToString(",")
-      )
-      text(binding.editYield).toIntOrNull()?.let { json.put("recipeYield", it) } ?: json.remove("recipeYield")
-      putDuration(json, "prepTime", text(binding.editPrepTime))
-      putDuration(json, "cookTime", text(binding.editCookTime))
-      putDuration(json, "totalTime", text(binding.editTotalTime))
-      json.put("url", text(binding.editUrl))
-      json.put("tool", JSONArray(lines(binding.editTools)))
-      json.put("recipeIngredient", JSONArray(lines(binding.editIngredients)))
-      json.put("recipeInstructions", JSONArray(lines(binding.editInstructions)))
+      if (0 in changed) json.put("name", values.name)
+      if (1 in changed) json.put("description", values.description)
+      if (2 in changed) json.put("recipeCategory", values.category)
+      if (3 in changed) json.put("keywords", values.keywords)
+      if (4 in changed) values.yield?.let { json.put("recipeYield", it) } ?: json.remove("recipeYield")
+      if (5 in changed) putDuration(json, "prepTime", values.prepTime)
+      if (6 in changed) putDuration(json, "cookTime", values.cookTime)
+      if (7 in changed) putDuration(json, "totalTime", values.totalTime)
+      if (8 in changed) json.put("url", values.url)
+      if (9 in changed) json.put("tool", JSONArray(values.tools))
+      if (10 in changed) json.put("recipeIngredient", JSONArray(values.ingredients))
+      if (11 in changed) json.put("recipeInstructions", JSONArray(values.instructions))
       return json
    }
 
@@ -275,12 +295,14 @@ class EditRecipeDialogFragment : DialogFragment() {
       }
 
       // Nothing changed -- no point round-tripping to the server.
-      if (currentSnapshot() == initialSnapshot) {
+      val current = currentSnapshot()
+      if (current == initialSnapshot) {
          dismiss()
          return
       }
+      val changed = current.indices.filter { current[it] != initialSnapshot.getOrNull(it) }.toSet()
+      val values = currentValues()
 
-      val edited = buildEditedJson(base)
       val oldName = base.optString("name")
       val appContext = requireContext().applicationContext
       val jsonFile = recipeJsonFile
@@ -288,7 +310,9 @@ class EditRecipeDialogFragment : DialogFragment() {
       saving = true
       setBusy(true)
       viewLifecycleOwner.lifecycleScope.launch {
-         val result = withContext(Dispatchers.IO) { RecipeEditor(appContext).saveRecipe(jsonFile, edited) }
+         val result = withContext(Dispatchers.IO) {
+            RecipeEditor(appContext).saveRecipe(jsonFile, base) { json -> buildEditedJson(json, values, changed) }
+         }
          saving = false
          when (result) {
             is RecipeEditor.Result.Success -> {
@@ -298,6 +322,7 @@ class EditRecipeDialogFragment : DialogFragment() {
                   Bundle().apply {
                      putString(RESULT_OLD_NAME, oldName)
                      putString(RESULT_NEW_NAME, result.newName)
+                     putString(RESULT_OLD_PATH, jsonFile.absolutePath)
                   }
                )
                dismiss()

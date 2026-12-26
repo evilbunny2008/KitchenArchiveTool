@@ -7,8 +7,6 @@
 	<string name="add_account">Аккаунт қосу</string>
 	<string name="app_logo_desc">KAT қолданбасының белгішесі</string>
 	<string name="cancel_btn">Таймерді болдырмау (көрінбейді)</string>
-	<string name="channel_description">Таймер хабарландыруларының арнасы</string>
-	<string name="channel_name">Таймер</string>
 	<string name="cooktime_pause_btn">Таймерді кідіртеді</string>
 	<string name="cooktime_reset_btn">Таймерді тоқтатып, қалпына келтіреді</string>
 	<string name="cooktime_start_btn">Таймерді іске қосады</string>
@@ -87,8 +85,10 @@
 	<string name="no_information">Ақпарат жоқ</string>
 	<string name="no_ingredients">Ингредиенттер жоқ</string>
 	<string name="no_instructions">Нұсқаулар жоқ</string>
-	<string name="notification_text">Қалған уақыт: %1$s</string>
-	<string name="notification_title">Kitchen Archive Tool – Таймер</string>
+	<string name="notification_rationale_message">KAT рецепттеріңізді фонда синхрондаған кезде хабарландыру көрсете алады. Жалғастырсаңыз, Android хабарландыруларға рұқсат беру-бермеуді сұрайды.</string>
+	<string name="notification_rationale_negative">Қазір емес</string>
+	<string name="notification_rationale_positive">Жалғастыру</string>
+	<string name="notification_rationale_title">Синхрондау барысы көрсетілсін бе?</string>
 	<string name="nutrition_calories">Калория: %1$s</string>
 	<string name="nutrition_carbohydrate_content">Көмірсулар: %1$s</string>
 	<string name="nutrition_cholesterol_content">Холестерин: %1$s</string>
@@ -103,7 +103,6 @@
 	<string name="nutrition_unsaturated_fat_content">Қанықпаған майлар: %1$s</string>
 	<string name="permanently_denied_permissions">Біржола қабылданбады: %1$s</string>
 	<string name="permission_canceled">Пайдаланушы болдырмады</string>
-	<string name="permission_notification_required">Ас үй таймеріне хабарландыруларды көрсетуге рұқсат қажет</string>
 	<string name="permission_ok_message">%1$s үшін жадқа кіруге рұқсат берілді</string>
 	<string name="permission_please_grant">Жадқа кіру рұқсаттарын беріңіз</string>
 	<string name="permission_select_root">%1$s таңдаңыз</string>

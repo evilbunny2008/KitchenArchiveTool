@@ -7,8 +7,6 @@
 	<string name="add_account">Hesab əlavə et</string>
 	<string name="app_logo_desc">KAT tətbiqinin nişanı</string>
 	<string name="cancel_btn">Taymeri ləğv et (görünməz)</string>
-	<string name="channel_description">Taymer bildirişləri kanalı</string>
-	<string name="channel_name">Taymer</string>
 	<string name="cooktime_pause_btn">Taymeri fasiləyə verir</string>
 	<string name="cooktime_reset_btn">Taymeri dayandırır və sıfırlayır</string>
 	<string name="cooktime_start_btn">Taymeri işə salır</string>
@@ -87,8 +85,10 @@
 	<string name="no_information">Məlumat yoxdur</string>
 	<string name="no_ingredients">İnqrediyent yoxdur</string>
 	<string name="no_instructions">Təlimat yoxdur</string>
-	<string name="notification_text">Qalan vaxt: %1$s</string>
-	<string name="notification_title">Kitchen Archive Tool – Taymer</string>
+	<string name="notification_rationale_message">KAT reseptlərini arxa planda sinxronlaşdırarkən bildiriş göstərə bilər. Davam etsən, Android bildirişlərə icazə verib-verməyəcəyini soruşacaq.</string>
+	<string name="notification_rationale_negative">İndi yox</string>
+	<string name="notification_rationale_positive">Davam et</string>
+	<string name="notification_rationale_title">Sinxronlaşma gedişatı göstərilsin?</string>
 	<string name="nutrition_calories">Kalori: %1$s</string>
 	<string name="nutrition_carbohydrate_content">Karbohidratlar: %1$s</string>
 	<string name="nutrition_cholesterol_content">Xolesterin: %1$s</string>
@@ -103,7 +103,6 @@
 	<string name="nutrition_unsaturated_fat_content">Doymamış yağlar: %1$s</string>
 	<string name="permanently_denied_permissions">Həmişəlik rədd edilib: %1$s</string>
 	<string name="permission_canceled">İstifadəçi tərəfindən ləğv edildi</string>
-	<string name="permission_notification_required">Mətbəx taymeri üçün bildiriş göstərmə icazəsi tələb olunur</string>
 	<string name="permission_ok_message">%1$s üçün yaddaşa giriş icazəsi verildi</string>
 	<string name="permission_please_grant">Yaddaş icazələrini verin</string>
 	<string name="permission_select_root">%1$s seçin</string>

@@ -7,8 +7,6 @@
 	<string name="add_account">Дадаць уліковы запіс</string>
 	<string name="app_logo_desc">Значок праграмы KAT</string>
 	<string name="cancel_btn">Скасаваць таймер (нябачная кнопка)</string>
-	<string name="channel_description">Канал для апавяшчэнняў таймера</string>
-	<string name="channel_name">Таймер</string>
 	<string name="cooktime_pause_btn">Прыпыняе таймер</string>
 	<string name="cooktime_reset_btn">Спыняе і скідае таймер</string>
 	<string name="cooktime_start_btn">Запускае таймер</string>
@@ -87,8 +85,10 @@
 	<string name="no_information">Няма звестак</string>
 	<string name="no_ingredients">Няма інгрэдыентаў</string>
 	<string name="no_instructions">Няма інструкцый</string>
-	<string name="notification_text">Засталося: %1$s</string>
-	<string name="notification_title">Kitchen Archive Tool — Таймер</string>
+	<string name="notification_rationale_message">KAT можа паказваць апавяшчэнне, пакуль сінхранізуе вашы рэцэпты ў фоне. Калі вы працягнеце, Android спытае, ці дазволіць апавяшчэнні.</string>
+	<string name="notification_rationale_negative">Не цяпер</string>
+	<string name="notification_rationale_positive">Працягнуць</string>
+	<string name="notification_rationale_title">Паказваць ход сінхранізацыі?</string>
 	<string name="nutrition_calories">Каларыйнасць: %1$s</string>
 	<string name="nutrition_carbohydrate_content">Вугляводы: %1$s</string>
 	<string name="nutrition_cholesterol_content">Халестэрын: %1$s</string>
@@ -103,7 +103,6 @@
 	<string name="nutrition_unsaturated_fat_content">Ненасычаныя тлушчы: %1$s</string>
 	<string name="permanently_denied_permissions">Адхілена назаўсёды: %1$s</string>
 	<string name="permission_canceled">Скасавана карыстальнікам</string>
-	<string name="permission_notification_required">Для кухоннага таймера патрэбны дазвол на паказ апавяшчэнняў</string>
 	<string name="permission_ok_message">Доступ да сховішча нададзены для %1$s</string>
 	<string name="permission_please_grant">Дайце дазволы на доступ да сховішча</string>
 	<string name="permission_select_root">Выберыце %1$s</string>

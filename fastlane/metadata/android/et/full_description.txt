@@ -15,6 +15,6 @@ Nõuded
 • Nextcloudi Androidi rakendus, mis on selle serveriga sisse logitud
 
 Retseptide importimine
-Paljud retseptisaidid ei sisalda andmeid, mida Cookbook ise lugeda oskab. Neilt importimiseks saadab KAT ainult retsepti veebiaadressi abiteenusele aadressil recipes.odiousapps.com, mis loeb lehe ja tagastab retsepti. Seejärel laadib KAT selle sinu enda kontoga Cookbooki üles. Teenus ei saa kunagi sinu Nextcloudi sisselogimisandmeid ega muid andmeid ning midagi ei saadeta, kui sa retsepti ei impordi.
+Paljud retseptisaidid ei sisalda andmeid, mida Cookbook ise lugeda oskab. Neilt importimiseks laadib KAT retseptilehe sinu seadmesse alla ja saadab selle veebiaadressi koos lehe HTML-iga abiteenusele aadressil recipes.odiousapps.com, mis eraldab retsepti ja tagastab selle. Leht laaditakse alla sinu seadmes, sest paljud retseptisaidid blokeerivad serveritelt tulevaid päringuid ja teenus ei saanud seda sageli ise kätte. Seejärel laadib KAT retsepti sinu enda kontoga Cookbooki üles. Teenus ei saa kunagi sinu Nextcloudi sisselogimisandmeid ega muid andmeid ning midagi ei saadeta, kui sa retsepti ei impordi.
 
 KAT on MicMuni Nextcloud Cookbooki haru ja vaba tarkvara litsentsi GNU GPL v3 või uuema all.

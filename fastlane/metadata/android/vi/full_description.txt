@@ -15,6 +15,6 @@ Yêu cầu
 • Ứng dụng Nextcloud cho Android đã đăng nhập vào máy chủ đó
 
 Nhập công thức
-Nhiều trang công thức không có dữ liệu mà Cookbook tự đọc được. Để nhập từ các trang đó, KAT chỉ gửi địa chỉ web của công thức đến một dịch vụ hỗ trợ tại recipes.odiousapps.com; dịch vụ này đọc trang và trả về công thức. Sau đó KAT tải công thức lên Cookbook bằng chính tài khoản của bạn. Dịch vụ không bao giờ nhận thông tin đăng nhập Nextcloud hay bất kỳ dữ liệu nào khác của bạn, và không có gì được gửi đi trừ khi bạn nhập công thức.
+Nhiều trang công thức không có dữ liệu mà Cookbook tự đọc được. Để nhập từ các trang đó, KAT tải trang công thức xuống thiết bị của bạn rồi gửi địa chỉ web cùng với mã HTML của trang đến một dịch vụ hỗ trợ tại recipes.odiousapps.com; dịch vụ này trích xuất công thức và trả về. Trang được tải xuống trên thiết bị của bạn vì nhiều trang công thức chặn các yêu cầu đến từ máy chủ, nên dịch vụ thường không tự lấy được trang. Sau đó KAT tải công thức lên Cookbook bằng chính tài khoản của bạn. Dịch vụ không bao giờ nhận thông tin đăng nhập Nextcloud hay bất kỳ dữ liệu nào khác của bạn, và không có gì được gửi đi trừ khi bạn nhập công thức.
 
 KAT là bản phái sinh (fork) của Nextcloud Cookbook do MicMun phát triển và là phần mềm tự do theo giấy phép GNU GPL v3 trở lên.

@@ -15,6 +15,6 @@ Gereksinimler
 • Bu sunucuda oturum açılmış Nextcloud Android uygulaması
 
 Tarif içe aktarma
-Pek çok tarif sitesi, Cookbook’un kendi başına okuyabileceği verileri içermez. Bu sitelerden içe aktarmak için KAT yalnızca tarifin web adresini recipes.odiousapps.com adresindeki yardımcı bir hizmete gönderir; hizmet sayfayı okur ve tarifi geri döndürür. Ardından KAT tarifi kendi hesabınla Cookbook’a yükler. Hizmet, Nextcloud giriş bilgilerini veya başka hiçbir veriyi asla almaz ve sen tarif içe aktarmadıkça hiçbir şey gönderilmez.
+Pek çok tarif sitesi, Cookbook’un kendi başına okuyabileceği verileri içermez. Bu sitelerden içe aktarmak için KAT tarif sayfasını cihazına indirir ve web adresini sayfanın HTML’siyle birlikte recipes.odiousapps.com adresindeki yardımcı bir hizmete gönderir; hizmet tarifi ayıklayıp geri döndürür. Sayfa cihazına indirilir, çünkü pek çok tarif sitesi sunuculardan gelen istekleri engeller ve hizmet sayfayı çoğu zaman kendisi alamıyordu. Ardından KAT tarifi kendi hesabınla Cookbook’a yükler. Hizmet, Nextcloud giriş bilgilerini veya başka hiçbir veriyi asla almaz ve sen tarif içe aktarmadıkça hiçbir şey gönderilmez.
 
 KAT, MicMun’un Nextcloud Cookbook uygulamasının bir çatalıdır ve GNU GPL v3 veya üzeri lisansla sunulan özgür bir yazılımdır.

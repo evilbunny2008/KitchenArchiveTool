@@ -7,8 +7,6 @@
 	<string name="add_account">Ongeza akaunti</string>
 	<string name="app_logo_desc">Aikoni ya programu ya KAT</string>
 	<string name="cancel_btn">Ghairi kipima muda (hakionekani)</string>
-	<string name="channel_description">Kituo cha arifa za kipima muda</string>
-	<string name="channel_name">Kipima muda</string>
 	<string name="cooktime_pause_btn">Husitisha kipima muda</string>
 	<string name="cooktime_reset_btn">Husimamisha na kuweka upya kipima muda</string>
 	<string name="cooktime_start_btn">Huanzisha kipima muda</string>
@@ -87,8 +85,10 @@
 	<string name="no_information">Hakuna taarifa</string>
 	<string name="no_ingredients">Hakuna viungo</string>
 	<string name="no_instructions">Hakuna maelekezo</string>
-	<string name="notification_text">Muda uliobaki: %1$s</string>
-	<string name="notification_title">Kitchen Archive Tool – Kipima muda</string>
+	<string name="notification_rationale_message">KAT inaweza kuonyesha arifa inaposawazisha mapishi yako chinichini. Ukiendelea, Android itauliza kama ungependa kuruhusu arifa.</string>
+	<string name="notification_rationale_negative">Si sasa</string>
+	<string name="notification_rationale_positive">Endelea</string>
+	<string name="notification_rationale_title">Onyesha maendeleo ya usawazishaji?</string>
 	<string name="nutrition_calories">Kalori: %1$s</string>
 	<string name="nutrition_carbohydrate_content">Wanga: %1$s</string>
 	<string name="nutrition_cholesterol_content">Kolesteroli: %1$s</string>
@@ -103,7 +103,6 @@
 	<string name="nutrition_unsaturated_fat_content">Mafuta yasiyoshiba: %1$s</string>
 	<string name="permanently_denied_permissions">Zimekataliwa kabisa: %1$s</string>
 	<string name="permission_canceled">Mtumiaji ameghairi</string>
-	<string name="permission_notification_required">Kipima muda cha kupikia kinahitaji ruhusa ya kuonyesha arifa</string>
 	<string name="permission_ok_message">Ruhusa ya kufikia hifadhi imetolewa kwa %1$s</string>
 	<string name="permission_please_grant">Tafadhali toa ruhusa za hifadhi</string>
 	<string name="permission_select_root">Tafadhali chagua %1$s</string>

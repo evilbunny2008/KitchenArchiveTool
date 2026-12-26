@@ -7,8 +7,6 @@
 	<string name="add_account">បញ្ចូលគណនី</string>
 	<string name="app_logo_desc">រូបតំណាងកម្មវិធី KAT</string>
 	<string name="cancel_btn">បោះបង់កម្មវិធីកំណត់ម៉ោង (មើលមិនឃើញ)</string>
-	<string name="channel_description">ប៉ុស្តិ៍សម្រាប់ការជូនដំណឹងពីកម្មវិធីកំណត់ម៉ោង</string>
-	<string name="channel_name">កម្មវិធីកំណត់ម៉ោង</string>
 	<string name="cooktime_pause_btn">ផ្អាកកម្មវិធីកំណត់ម៉ោង</string>
 	<string name="cooktime_reset_btn">បញ្ឈប់ និងកំណត់កម្មវិធីកំណត់ម៉ោងឡើងវិញ</string>
 	<string name="cooktime_start_btn">ចាប់ផ្ដើមកម្មវិធីកំណត់ម៉ោង</string>
@@ -87,8 +85,10 @@
 	<string name="no_information">គ្មានព័ត៌មានទេ</string>
 	<string name="no_ingredients">គ្មានគ្រឿងផ្សំទេ</string>
 	<string name="no_instructions">គ្មានការណែនាំទេ</string>
-	<string name="notification_text">ពេលវេលានៅសល់៖ %1$s</string>
-	<string name="notification_title">Kitchen Archive Tool – កម្មវិធីកំណត់ម៉ោង</string>
+	<string name="notification_rationale_message">KAT អាចបង្ហាញការជូនដំណឹង ខណៈពេលដែលវាកំពុងធ្វើសមកាលកម្មរូបមន្តរបស់អ្នកនៅផ្ទៃខាងក្រោយ។ ប្រសិនបើអ្នកបន្ត Android នឹងសួរថាតើត្រូវអនុញ្ញាតការជូនដំណឹងឬទេ។</string>
+	<string name="notification_rationale_negative">មិនមែនឥឡូវ</string>
+	<string name="notification_rationale_positive">បន្ត</string>
+	<string name="notification_rationale_title">បង្ហាញដំណើរការធ្វើសមកាលកម្ម?</string>
 	<string name="nutrition_calories">កាឡូរី៖ %1$s</string>
 	<string name="nutrition_carbohydrate_content">កាបូអ៊ីដ្រាត៖ %1$s</string>
 	<string name="nutrition_cholesterol_content">កូឡេស្តេរ៉ុល៖ %1$s</string>
@@ -103,7 +103,6 @@
 	<string name="nutrition_unsaturated_fat_content">ខ្លាញ់មិនឆ្អែត៖ %1$s</string>
 	<string name="permanently_denied_permissions">បានបដិសេធជាអចិន្ត្រៃយ៍៖ %1$s</string>
 	<string name="permission_canceled">អ្នកប្រើបានបោះបង់</string>
-	<string name="permission_notification_required">កម្មវិធីកំណត់ម៉ោងចម្អិនម្ហូបត្រូវការការអនុញ្ញាតដើម្បីបង្ហាញការជូនដំណឹង</string>
 	<string name="permission_ok_message">បានផ្ដល់សិទ្ធិចូលប្រើទំហំផ្ទុកសម្រាប់ %1$s</string>
 	<string name="permission_please_grant">សូមផ្ដល់ការអនុញ្ញាតទំហំផ្ទុក</string>
 	<string name="permission_select_root">សូមជ្រើសរើស %1$s</string>

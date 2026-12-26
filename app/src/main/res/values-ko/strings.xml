@@ -7,8 +7,6 @@
 	<string name="add_account">계정 추가</string>
 	<string name="app_logo_desc">KAT 앱 아이콘</string>
 	<string name="cancel_btn">타이머 취소(보이지 않음)</string>
-	<string name="channel_description">타이머 알림 채널</string>
-	<string name="channel_name">타이머</string>
 	<string name="cooktime_pause_btn">타이머를 일시중지합니다</string>
 	<string name="cooktime_reset_btn">타이머를 멈추고 초기화합니다</string>
 	<string name="cooktime_start_btn">타이머를 시작합니다</string>
@@ -87,8 +85,10 @@
 	<string name="no_information">정보 없음</string>
 	<string name="no_ingredients">재료 없음</string>
 	<string name="no_instructions">조리법 없음</string>
-	<string name="notification_text">남은 시간: %1$s</string>
-	<string name="notification_title">Kitchen Archive Tool – 타이머</string>
+	<string name="notification_rationale_message">KAT는 백그라운드에서 레시피를 동기화하는 동안 알림을 표시할 수 있습니다. 계속하면 Android에서 알림을 허용할지 묻습니다.</string>
+	<string name="notification_rationale_negative">나중에</string>
+	<string name="notification_rationale_positive">계속</string>
+	<string name="notification_rationale_title">동기화 진행 상황을 표시할까요?</string>
 	<string name="nutrition_calories">열량: %1$s</string>
 	<string name="nutrition_carbohydrate_content">탄수화물: %1$s</string>
 	<string name="nutrition_cholesterol_content">콜레스테롤: %1$s</string>
@@ -103,7 +103,6 @@
 	<string name="nutrition_unsaturated_fat_content">불포화지방: %1$s</string>
 	<string name="permanently_denied_permissions">영구적으로 거부됨: %1$s</string>
 	<string name="permission_canceled">사용자가 취소함</string>
-	<string name="permission_notification_required">요리 타이머를 사용하려면 알림 표시 권한이 필요합니다</string>
 	<string name="permission_ok_message">%1$s에 저장소 액세스 권한이 부여되었습니다</string>
 	<string name="permission_please_grant">저장소 권한을 허용해 주세요</string>
 	<string name="permission_select_root">%1$s을(를) 선택하세요</string>

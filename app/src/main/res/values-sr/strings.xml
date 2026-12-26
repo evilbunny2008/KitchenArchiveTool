@@ -7,8 +7,6 @@
 	<string name="add_account">Додај налог</string>
 	<string name="app_logo_desc">Икона апликације KAT</string>
 	<string name="cancel_btn">Откажи тајмер (невидљиво)</string>
-	<string name="channel_description">Канал за обавештења тајмера</string>
-	<string name="channel_name">Тајмер</string>
 	<string name="cooktime_pause_btn">Паузира тајмер</string>
 	<string name="cooktime_reset_btn">Зауставља и ресетује тајмер</string>
 	<string name="cooktime_start_btn">Покреће тајмер</string>
@@ -87,8 +85,10 @@
 	<string name="no_information">Нема података</string>
 	<string name="no_ingredients">Нема састојака</string>
 	<string name="no_instructions">Нема упутстава</string>
-	<string name="notification_text">Преостало време: %1$s</string>
-	<string name="notification_title">Kitchen Archive Tool – Тајмер</string>
+	<string name="notification_rationale_message">KAT може да приказује обавештење док у позадини синхронизује твоје рецепте. Ако наставиш, Android ће питати да ли желиш да дозволиш обавештења.</string>
+	<string name="notification_rationale_negative">Не сада</string>
+	<string name="notification_rationale_positive">Настави</string>
+	<string name="notification_rationale_title">Приказати напредак синхронизације?</string>
 	<string name="nutrition_calories">Калорије: %1$s</string>
 	<string name="nutrition_carbohydrate_content">Угљени хидрати: %1$s</string>
 	<string name="nutrition_cholesterol_content">Холестерол: %1$s</string>
@@ -103,7 +103,6 @@
 	<string name="nutrition_unsaturated_fat_content">Незасићене масти: %1$s</string>
 	<string name="permanently_denied_permissions">Трајно одбијено: %1$s</string>
 	<string name="permission_canceled">Отказао корисник</string>
-	<string name="permission_notification_required">Кухињском тајмеру је потребна дозвола за приказивање обавештења</string>
 	<string name="permission_ok_message">Приступ меморији је одобрен за %1$s</string>
 	<string name="permission_please_grant">Одобрите дозволе за меморију</string>
 	<string name="permission_select_root">Изаберите %1$s</string>

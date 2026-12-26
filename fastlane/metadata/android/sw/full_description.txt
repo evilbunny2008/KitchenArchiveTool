@@ -15,6 +15,6 @@ Mahitaji
 • Programu ya Nextcloud ya Android iliyoingia kwenye seva hiyo
 
 Kuleta mapishi
-Tovuti nyingi za mapishi hazina data ambayo Cookbook inaweza kusoma yenyewe. Ili kuleta kutoka kwazo, KAT hutuma anwani ya wavuti ya pishi pekee kwa huduma saidizi iliyo recipes.odiousapps.com, ambayo husoma ukurasa na kurudisha pishi. Kisha KAT hulipakia kwenye Cookbook kwa akaunti yako mwenyewe. Huduma hiyo haipokei kamwe maelezo yako ya kuingia Nextcloud wala data nyingine yoyote, na hakuna kinachotumwa usipoleta pishi.
+Tovuti nyingi za mapishi hazina data ambayo Cookbook inaweza kusoma yenyewe. Ili kuleta kutoka kwazo, KAT hupakua ukurasa wa pishi kwenye kifaa chako na kutuma anwani yake ya wavuti pamoja na HTML ya ukurasa kwa huduma saidizi iliyo recipes.odiousapps.com, ambayo hutoa pishi na kulirudisha. Ukurasa hupakuliwa kwenye kifaa chako kwa sababu tovuti nyingi za mapishi huzuia maombi kutoka kwa seva, kwa hivyo mara nyingi huduma haikuweza kuuchukua yenyewe. Kisha KAT hupakia pishi kwenye Cookbook kwa akaunti yako mwenyewe. Huduma hiyo haipokei kamwe maelezo yako ya kuingia Nextcloud wala data nyingine yoyote, na hakuna kinachotumwa usipoleta pishi.
 
 KAT ni tawi (fork) la Nextcloud Cookbook la MicMun na ni programu huria chini ya GNU GPL v3 au toleo jipya zaidi.

@@ -7,8 +7,6 @@
 	<string name="add_account">ເພີ່ມບັນຊີ</string>
 	<string name="app_logo_desc">ໄອຄອນຂອງແອັບ KAT</string>
 	<string name="cancel_btn">ຍົກເລີກໂຕຈັບເວລາ (ເບິ່ງບໍ່ເຫັນ)</string>
-	<string name="channel_description">ຊ່ອງສຳລັບການແຈ້ງເຕືອນໂຕຈັບເວລາ</string>
-	<string name="channel_name">ໂຕຈັບເວລາ</string>
 	<string name="cooktime_pause_btn">ຢຸດໂຕຈັບເວລາຊົ່ວຄາວ</string>
 	<string name="cooktime_reset_btn">ຢຸດ ແລະ ຣີເຊັດໂຕຈັບເວລາ</string>
 	<string name="cooktime_start_btn">ເລີ່ມໂຕຈັບເວລາ</string>
@@ -87,8 +85,10 @@
 	<string name="no_information">ບໍ່ມີຂໍ້ມູນ</string>
 	<string name="no_ingredients">ບໍ່ມີສ່ວນປະກອບ</string>
 	<string name="no_instructions">ບໍ່ມີວິທີເຮັດ</string>
-	<string name="notification_text">ເວລາທີ່ເຫຼືອ: %1$s</string>
-	<string name="notification_title">Kitchen Archive Tool – ໂຕຈັບເວລາ</string>
+	<string name="notification_rationale_message">KAT ສາມາດສະແດງການແຈ້ງເຕືອນໃນຂະນະທີ່ກຳລັງຊິງສູດອາຫານຂອງທ່ານຢູ່ເບື້ອງຫຼັງ. ຖ້າທ່ານສືບຕໍ່, Android ຈະຖາມວ່າຈະອະນຸຍາດການແຈ້ງເຕືອນຫຼືບໍ່.</string>
+	<string name="notification_rationale_negative">ບໍ່ແມ່ນຕອນນີ້</string>
+	<string name="notification_rationale_positive">ສືບຕໍ່</string>
+	<string name="notification_rationale_title">ສະແດງຄວາມຄືບໜ້າການຊິງຂໍ້ມູນບໍ?</string>
 	<string name="nutrition_calories">ພະລັງງານ: %1$s</string>
 	<string name="nutrition_carbohydrate_content">ຄາໂບໄຮເດຣດ: %1$s</string>
 	<string name="nutrition_cholesterol_content">ຄໍເລສເຕີຣອນ: %1$s</string>
@@ -103,7 +103,6 @@
 	<string name="nutrition_unsaturated_fat_content">ໄຂມັນບໍ່ອີ່ມຕົວ: %1$s</string>
 	<string name="permanently_denied_permissions">ຖືກປະຕິເສດຖາວອນ: %1$s</string>
 	<string name="permission_canceled">ຜູ້ໃຊ້ຍົກເລີກ</string>
-	<string name="permission_notification_required">ໂຕຈັບເວລາແຕ່ງອາຫານຕ້ອງການສິດໃນການສະແດງການແຈ້ງເຕືອນ</string>
 	<string name="permission_ok_message">ໃຫ້ສິດເຂົ້າເຖິງບ່ອນຈັດເກັບແກ່ %1$s ແລ້ວ</string>
 	<string name="permission_please_grant">ກະລຸນາໃຫ້ສິດເຂົ້າເຖິງບ່ອນຈັດເກັບ</string>
 	<string name="permission_select_root">ກະລຸນາເລືອກ %1$s</string>

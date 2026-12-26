@@ -37,9 +37,6 @@ object SyncNotificationHelper {
 
    private const val SYNC_CHANNEL = "nc_recipe_sync"
 
-   // Distinct from NotificationChannelManager.TIMER_NOTIFICATION_ID so
-   // showing sync progress can never clobber an active cook timer
-   // notification, or vice versa.
    private const val SYNC_NOTIFICATION_ID = 1478544
 
    /**
@@ -65,11 +62,8 @@ object SyncNotificationHelper {
     * has been revoked -- the sync itself doesn't depend on this
     * notification at all, so there's nothing to fail; the person just
     * won't see progress for this particular background run. This
-    * deliberately doesn't request the permission itself -- it's already
-    * requested elsewhere (see RecipeDetailFragment, for the cook timer
-    * feature) the first time a person actually needs a notification for
-    * something they explicitly did, which is a better moment to ask than
-    * a background sync they may not even be aware is happening.
+    * deliberately doesn't request the permission itself: a background
+    * sync the person may not even be aware of is a poor moment to ask.
     */
    fun showProgress(context: Context, item: Int, overall: Int, title: String) {
       if (ActivityCompat.checkSelfPermission(context, Manifest.permission.POST_NOTIFICATIONS)

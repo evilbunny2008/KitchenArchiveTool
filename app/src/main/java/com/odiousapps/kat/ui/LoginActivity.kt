@@ -3,12 +3,15 @@ package com.odiousapps.kat.ui
 import android.Manifest
 import android.content.Intent
 import android.content.pm.PackageManager
+import android.os.Build
 import android.os.Bundle
 import android.view.View
 import android.widget.Button
 import android.widget.ImageView
 import android.widget.TextView
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.activity.enableEdgeToEdge
+import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.content.edit
 import androidx.core.view.ViewCompat
@@ -99,12 +102,25 @@ class LoginActivity : AppCompatActivity() {
       private const val LOGIN_COMPLETE_PREFERENCE_FILE = "cookbook_login_preference"
       private const val LOGIN_COMPLETE_DEFAULT = false
       private const val STATE_IS_SYNCING = "is_syncing"
+      private const val STATE_ASKING_NOTIFICATIONS = "asking_notifications"
    }
 
    private lateinit var request: PermissionRequest
 
    /** True from the moment this login flow itself triggers a sync until that sync finishes. */
    private var isSyncing = false
+
+   /** True while our own "show sync progress?" dialog is waiting for an answer. */
+   private var askingNotifications = false
+   private var notificationRationaleDialog: AlertDialog? = null
+
+   /**
+    * Asks for the notification permission (Android 13+) just before the
+    * first sync, so background syncs can show their progress. The sync
+    * starts either way: it doesn't depend on the notification.
+    */
+   private val notificationPermissionLauncher =
+      registerForActivityResult(ActivityResultContracts.RequestPermission()) { startFirstSync() }
 
    override fun onCreate(savedInstanceState: Bundle?) {
       super.onCreate(savedInstanceState)
@@ -120,6 +136,11 @@ class LoginActivity : AppCompatActivity() {
          windowInsets
       }
       isSyncing = savedInstanceState?.getBoolean(STATE_IS_SYNCING) ?: false
+      if (savedInstanceState?.getBoolean(STATE_ASKING_NOTIFICATIONS) == true) {
+         // Recreated (e.g. rotated) while the dialog was open: show it again,
+         // or the first sync would never start.
+         showNotificationRationale()
+      }
 
       val settings = getSharedPreferences(LOGIN_COMPLETE_PREFERENCE_FILE, MODE_PRIVATE)
       val loginAlreadyComplete = settings.getBoolean(LOGIN_COMPLETE_PREFERENCE, LOGIN_COMPLETE_DEFAULT)
@@ -191,6 +212,15 @@ class LoginActivity : AppCompatActivity() {
    override fun onSaveInstanceState(outState: Bundle) {
       super.onSaveInstanceState(outState)
       outState.putBoolean(STATE_IS_SYNCING, isSyncing)
+      outState.putBoolean(STATE_ASKING_NOTIFICATIONS, askingNotifications)
+   }
+
+   override fun onDestroy() {
+      // dismiss() doesn't count as an answer (only cancel does), so this
+      // just avoids leaking the window when the Activity is recreated.
+      notificationRationaleDialog?.dismiss()
+      notificationRationaleDialog = null
+      super.onDestroy()
    }
 
    @Deprecated("Deprecated in Java")
@@ -231,15 +261,50 @@ class LoginActivity : AppCompatActivity() {
 
             PreferenceData.getInstance().setSyncServiceEnabled()
 
-            isSyncing = true
-            showSyncingUi()
-            SyncScheduler.syncNow(context)
-            // The WorkManager observer registered in onCreate takes it
-            // from here -- it'll show the syncing UI for as long as the
-            // work is running (surviving this Activity being recreated,
-            // if that happens) and move on to MainActivity once it's done.
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU &&
+               checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED
+            ) {
+               showNotificationRationale()
+            } else {
+               startFirstSync()
+            }
          }
       } catch (_: AccountImportCancelledException) { }
+   }
+
+   /**
+    * Explains what notifications are for before Android's own permission
+    * prompt. Only "Continue" goes on to that prompt; declining here (or
+    * backing out) skips it, so the person isn't asked twice.
+    */
+   private fun showNotificationRationale() {
+      askingNotifications = true
+      notificationRationaleDialog = AlertDialog.Builder(this)
+         .setTitle(R.string.notification_rationale_title)
+         .setMessage(R.string.notification_rationale_message)
+         .setPositiveButton(R.string.notification_rationale_positive) { _, _ ->
+            askingNotifications = false
+            notificationPermissionLauncher.launch(Manifest.permission.POST_NOTIFICATIONS)
+         }
+         .setNegativeButton(R.string.notification_rationale_negative) { _, _ ->
+            askingNotifications = false
+            startFirstSync()
+         }
+         .setOnCancelListener {
+            askingNotifications = false
+            startFirstSync()
+         }
+         .show()
+   }
+
+   private fun startFirstSync() {
+      isSyncing = true
+      showSyncingUi()
+      SyncScheduler.syncNow(applicationContext)
+      // The WorkManager observer registered in onCreate takes it
+      // from here -- it'll show the syncing UI for as long as the
+      // work is running (surviving this Activity being recreated,
+      // if that happens) and move on to MainActivity once it's done.
    }
 
    private fun showSyncingUi() {

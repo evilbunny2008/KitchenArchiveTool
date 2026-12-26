@@ -15,6 +15,6 @@ Vereistes
 • Die Nextcloud-app vir Android, aangemeld by daardie bediener
 
 Resepte invoer
-Baie resepwebwerwe bevat nie data wat Cookbook self kan lees nie. Om daarvandaan in te voer, stuur KAT slegs die resep se webadres na ’n hulpdiens by recipes.odiousapps.com, wat die bladsy lees en die resep terugstuur. KAT laai dit dan met jou eie rekening na Cookbook op. Die diens ontvang nooit jou Nextcloud-aanmeldbesonderhede of enige ander data nie, en niks word gestuur tensy jy ’n resep invoer nie.
+Baie resepwebwerwe bevat nie data wat Cookbook self kan lees nie. Om daarvandaan in te voer, laai KAT die resepbladsy op jou toestel af en stuur die webadres saam met die bladsy se HTML na ’n hulpdiens by recipes.odiousapps.com, wat die resep daaruit haal en terugstuur. Die bladsy word op jou toestel afgelaai omdat baie resepwebwerwe versoeke van bedieners blokkeer, sodat die diens dit dikwels nie self kon haal nie. KAT laai die resep dan met jou eie rekening na Cookbook op. Die diens ontvang nooit jou Nextcloud-aanmeldbesonderhede of enige ander data nie, en niks word gestuur tensy jy ’n resep invoer nie.
 
 KAT is ’n fork van Nextcloud Cookbook deur MicMun en is vrye sagteware onder die GNU GPL v3 of later.

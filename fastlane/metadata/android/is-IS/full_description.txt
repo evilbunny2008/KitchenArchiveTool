@@ -15,6 +15,6 @@ Kröfur
 • Nextcloud-appið fyrir Android, innskráð á þann þjón
 
 Innflutningur uppskrifta
-Margir uppskriftavefir innihalda ekki gögn sem Cookbook getur lesið sjálft. Til að flytja inn af þeim sendir KAT aðeins vefslóð uppskriftarinnar til hjálparþjónustu á recipes.odiousapps.com, sem les síðuna og skilar uppskriftinni. KAT hleður henni síðan upp í Cookbook með þínum eigin reikningi. Þjónustan fær aldrei Nextcloud-innskráninguna þína eða önnur gögn, og ekkert er sent nema þú flytjir inn uppskrift.
+Margir uppskriftavefir innihalda ekki gögn sem Cookbook getur lesið sjálft. Til að flytja inn af þeim sækir KAT uppskriftasíðuna í tækið þitt og sendir vefslóð hennar ásamt HTML-kóða síðunnar til hjálparþjónustu á recipes.odiousapps.com, sem dregur uppskriftina út og skilar henni. Síðan er sótt í tækið þitt vegna þess að margir uppskriftavefir loka á beiðnir frá netþjónum, svo þjónustan gat oft ekki sótt hana sjálf. KAT hleður uppskriftinni síðan upp í Cookbook með þínum eigin reikningi. Þjónustan fær aldrei Nextcloud-innskráninguna þína eða önnur gögn, og ekkert er sent nema þú flytjir inn uppskrift.
 
 KAT er afleiða (fork) af Nextcloud Cookbook eftir MicMun og er frjáls hugbúnaður samkvæmt GNU GPL v3 eða nýrri.

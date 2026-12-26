@@ -7,8 +7,6 @@
 	<string name="add_account">Adicionar conta</string>
 	<string name="app_logo_desc">Ícone do app KAT</string>
 	<string name="cancel_btn">Cancelar o timer (invisível)</string>
-	<string name="channel_description">Canal para notificações do timer</string>
-	<string name="channel_name">Timer</string>
 	<string name="cooktime_pause_btn">Pausa o timer</string>
 	<string name="cooktime_reset_btn">Para e reinicia o timer</string>
 	<string name="cooktime_start_btn">Inicia o timer</string>
@@ -87,8 +85,10 @@
 	<string name="no_information">Sem informações</string>
 	<string name="no_ingredients">Sem ingredientes</string>
 	<string name="no_instructions">Sem instruções</string>
-	<string name="notification_text">Tempo restante: %1$s</string>
-	<string name="notification_title">Kitchen Archive Tool – Timer</string>
+	<string name="notification_rationale_message">O KAT pode mostrar uma notificação enquanto sincroniza suas receitas em segundo plano. Se você continuar, o Android vai perguntar se deseja permitir notificações.</string>
+	<string name="notification_rationale_negative">Agora não</string>
+	<string name="notification_rationale_positive">Continuar</string>
+	<string name="notification_rationale_title">Mostrar o progresso da sincronização?</string>
 	<string name="nutrition_calories">Calorias: %1$s</string>
 	<string name="nutrition_carbohydrate_content">Carboidratos: %1$s</string>
 	<string name="nutrition_cholesterol_content">Colesterol: %1$s</string>
@@ -103,7 +103,6 @@
 	<string name="nutrition_unsaturated_fat_content">Gorduras insaturadas: %1$s</string>
 	<string name="permanently_denied_permissions">Negadas permanentemente: %1$s</string>
 	<string name="permission_canceled">Cancelado pelo usuário</string>
-	<string name="permission_notification_required">O timer de cozinha precisa de permissão para mostrar notificações</string>
 	<string name="permission_ok_message">Acesso ao armazenamento concedido para %1$s</string>
 	<string name="permission_please_grant">Conceda as permissões de armazenamento</string>
 	<string name="permission_select_root">Selecione %1$s</string>

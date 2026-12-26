@@ -7,8 +7,6 @@
 	<string name="add_account">إضافة حساب</string>
 	<string name="app_logo_desc">أيقونة تطبيق KAT</string>
 	<string name="cancel_btn">إلغاء المؤقت (غير مرئي)</string>
-	<string name="channel_description">قناة إشعارات المؤقت</string>
-	<string name="channel_name">المؤقت</string>
 	<string name="cooktime_pause_btn">يوقف المؤقت مؤقتًا</string>
 	<string name="cooktime_reset_btn">يوقف المؤقت ويعيد ضبطه</string>
 	<string name="cooktime_start_btn">يبدأ المؤقت</string>
@@ -87,8 +85,10 @@
 	<string name="no_information">لا توجد معلومات</string>
 	<string name="no_ingredients">لا توجد مكونات</string>
 	<string name="no_instructions">لا توجد تعليمات</string>
-	<string name="notification_text">الوقت المتبقي: %1$s</string>
-	<string name="notification_title">Kitchen Archive Tool – المؤقت</string>
+	<string name="notification_rationale_message">يمكن لـ KAT عرض إشعار أثناء مزامنة وصفاتك في الخلفية. إذا تابعت، فسيسألك Android ما إذا كنت تريد السماح بالإشعارات.</string>
+	<string name="notification_rationale_negative">ليس الآن</string>
+	<string name="notification_rationale_positive">متابعة</string>
+	<string name="notification_rationale_title">هل تريد عرض تقدّم المزامنة؟</string>
 	<string name="nutrition_calories">السعرات الحرارية: %1$s</string>
 	<string name="nutrition_carbohydrate_content">الكربوهيدرات: %1$s</string>
 	<string name="nutrition_cholesterol_content">الكوليسترول: %1$s</string>
@@ -103,7 +103,6 @@
 	<string name="nutrition_unsaturated_fat_content">الدهون غير المشبعة: %1$s</string>
 	<string name="permanently_denied_permissions">المرفوضة نهائيًا: %1$s</string>
 	<string name="permission_canceled">ألغاه المستخدم</string>
-	<string name="permission_notification_required">يحتاج مؤقت الطهي إلى إذن عرض الإشعارات</string>
 	<string name="permission_ok_message">تم منح الوصول إلى مساحة التخزين لـ %1$s</string>
 	<string name="permission_please_grant">يُرجى منح أذونات التخزين</string>
 	<string name="permission_select_root">يُرجى اختيار %1$s</string>

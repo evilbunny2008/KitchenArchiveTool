@@ -15,6 +15,6 @@ Tələblər
 • Həmin serverə daxil olmuş Android üçün Nextcloud tətbiqi
 
 Reseptlərin idxalı
-Bir çox resept saytında Cookbook-un özünün oxuya biləcəyi məlumatlar olmur. Belə saytlardan idxal etmək üçün KAT yalnız reseptin veb ünvanını recipes.odiousapps.com ünvanındakı köməkçi xidmətə göndərir; xidmət səhifəni oxuyur və resepti qaytarır. Sonra KAT onu sənin hesabınla Cookbook-a yükləyir. Xidmət heç vaxt Nextcloud giriş məlumatlarını və ya başqa məlumatları almır və sən resept idxal etməsən, heç nə göndərilmir.
+Bir çox resept saytında Cookbook-un özünün oxuya biləcəyi məlumatlar olmur. Belə saytlardan idxal etmək üçün KAT resept səhifəsini cihazında yükləyir və onun veb ünvanını səhifənin HTML-i ilə birlikdə recipes.odiousapps.com ünvanındakı köməkçi xidmətə göndərir; xidmət resepti çıxarıb qaytarır. Səhifə cihazında yüklənir, çünki bir çox resept saytı serverlərdən gələn sorğuları bloklayır və xidmət çox vaxt onu özü götürə bilmirdi. Sonra KAT resepti sənin hesabınla Cookbook-a yükləyir. Xidmət heç vaxt Nextcloud giriş məlumatlarını və ya başqa məlumatları almır və sən resept idxal etməsən, heç nə göndərilmir.
 
 KAT MicMun-un Nextcloud Cookbook tətbiqinin forkudur və GNU GPL v3 və ya daha yeni lisenziya altında azad proqram təminatıdır.

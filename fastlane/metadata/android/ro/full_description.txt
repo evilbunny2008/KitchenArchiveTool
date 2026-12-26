@@ -15,6 +15,6 @@ Cerințe
 • Aplicația Nextcloud pentru Android, conectată la acel server
 
 Importul rețetelor
-Multe site-uri de rețete nu conțin date pe care Cookbook să le poată citi singur. Pentru a importa de pe ele, KAT trimite doar adresa web a rețetei unui serviciu auxiliar de la recipes.odiousapps.com, care citește pagina și returnează rețeta. Apoi KAT o încarcă în Cookbook cu propriul tău cont. Serviciul nu primește niciodată datele tale de autentificare Nextcloud sau alte date și nu se trimite nimic decât dacă imporți o rețetă.
+Multe site-uri de rețete nu conțin date pe care Cookbook să le poată citi singur. Pentru a importa de pe ele, KAT descarcă pagina rețetei pe dispozitivul tău și trimite adresa ei web împreună cu codul HTML al paginii unui serviciu auxiliar de la recipes.odiousapps.com, care extrage rețeta și o returnează. Pagina se descarcă pe dispozitivul tău deoarece multe site-uri de rețete blochează cererile venite de la servere, iar serviciul adesea nu o putea prelua singur. Apoi KAT încarcă rețeta în Cookbook cu propriul tău cont. Serviciul nu primește niciodată datele tale de autentificare Nextcloud sau alte date și nu se trimite nimic decât dacă imporți o rețetă.
 
 KAT este un fork al Nextcloud Cookbook de MicMun și este software liber sub licența GNU GPL v3 sau ulterioară.

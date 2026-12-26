@@ -7,8 +7,6 @@
 	<string name="add_account">એકાઉન્ટ ઉમેરો</string>
 	<string name="app_logo_desc">KAT ઍપનું આઇકન</string>
 	<string name="cancel_btn">ટાઇમર રદ કરો (અદૃશ્ય)</string>
-	<string name="channel_description">ટાઇમરના નોટિફિકેશન માટેની ચેનલ</string>
-	<string name="channel_name">ટાઇમર</string>
 	<string name="cooktime_pause_btn">ટાઇમર થોભાવે છે</string>
 	<string name="cooktime_reset_btn">ટાઇમર બંધ કરીને રીસેટ કરે છે</string>
 	<string name="cooktime_start_btn">ટાઇમર શરૂ કરે છે</string>
@@ -87,8 +85,10 @@
 	<string name="no_information">કોઈ માહિતી નથી</string>
 	<string name="no_ingredients">કોઈ સામગ્રી નથી</string>
 	<string name="no_instructions">કોઈ સૂચના નથી</string>
-	<string name="notification_text">બાકી સમય: %1$s</string>
-	<string name="notification_title">Kitchen Archive Tool – ટાઇમર</string>
+	<string name="notification_rationale_message">KAT પૃષ્ઠભૂમિમાં તમારી વાનગીઓ સિંક કરે ત્યારે સૂચના બતાવી શકે છે. તમે આગળ વધશો તો Android પૂછશે કે સૂચનાઓને મંજૂરી આપવી કે નહીં.</string>
+	<string name="notification_rationale_negative">હમણાં નહીં</string>
+	<string name="notification_rationale_positive">આગળ વધો</string>
+	<string name="notification_rationale_title">સિંક પ્રગતિ બતાવવી?</string>
 	<string name="nutrition_calories">કૅલરી: %1$s</string>
 	<string name="nutrition_carbohydrate_content">કાર્બોહાઇડ્રેટ: %1$s</string>
 	<string name="nutrition_cholesterol_content">કોલેસ્ટ્રોલ: %1$s</string>
@@ -103,7 +103,6 @@
 	<string name="nutrition_unsaturated_fat_content">અસંતૃપ્ત ચરબી: %1$s</string>
 	<string name="permanently_denied_permissions">કાયમ માટે નકારી: %1$s</string>
 	<string name="permission_canceled">વપરાશકર્તાએ રદ કર્યું</string>
-	<string name="permission_notification_required">રસોઈ ટાઇમર માટે નોટિફિકેશન બતાવવાની પરવાનગી જરૂરી છે</string>
 	<string name="permission_ok_message">%1$s માટે સ્ટોરેજ ઍક્સેસ આપવામાં આવ્યો</string>
 	<string name="permission_please_grant">કૃપા કરીને સ્ટોરેજની પરવાનગીઓ આપો</string>
 	<string name="permission_select_root">કૃપા કરીને %1$s પસંદ કરો</string>

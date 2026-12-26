@@ -14,8 +14,8 @@ Binaries:
   https://github.com/evilbunny2008/KitchenArchiveTool/releases/download/v%v/kat-v%v.apk
 
 Builds:
-  - versionName: 0.0.13
-    versionCode: 13
+  - versionName: 0.0.14
+    versionCode: 14
     commit:
     subdir: app
     gradle:
@@ -25,5 +25,5 @@ AllowedAPKSigningKeys: 6e194e3a58ba968613afc235136f63fb845e8aa0d718e70925cac04a9
 
 AutoUpdateMode: Version
 UpdateCheckMode: Tags
-CurrentVersion: 0.0.13
-CurrentVersionCode: 13
+CurrentVersion: 0.0.14
+CurrentVersionCode: 14

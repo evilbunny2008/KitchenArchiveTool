@@ -15,6 +15,6 @@ Wymagania
 • Aplikacja Nextcloud na Androida zalogowana na tym serwerze
 
 Import przepisów
-Wiele stron z przepisami nie zawiera danych, które Cookbook potrafi odczytać samodzielnie. Aby z nich importować, KAT wysyła wyłącznie adres przepisu do usługi pomocniczej pod adresem recipes.odiousapps.com, która odczytuje stronę i zwraca przepis. Następnie KAT przesyła go do Cookbook przy użyciu Twojego konta. Usługa nigdy nie otrzymuje Twoich danych logowania do Nextcloud ani żadnych innych danych, a nic nie jest wysyłane, dopóki nie zaimportujesz przepisu.
+Wiele stron z przepisami nie zawiera danych, które Cookbook potrafi odczytać samodzielnie. Aby z nich importować, KAT pobiera stronę z przepisem na Twoje urządzenie i wysyła jej adres razem z kodem HTML strony do usługi pomocniczej pod adresem recipes.odiousapps.com, która wyodrębnia przepis i go zwraca. Strona jest pobierana na Twoim urządzeniu, ponieważ wiele stron z przepisami blokuje żądania z serwerów, przez co usługa często nie mogła pobrać jej samodzielnie. Następnie KAT przesyła przepis do Cookbook przy użyciu Twojego konta. Usługa nigdy nie otrzymuje Twoich danych logowania do Nextcloud ani żadnych innych danych, a nic nie jest wysyłane, dopóki nie zaimportujesz przepisu.
 
 KAT jest forkiem Nextcloud Cookbook autorstwa MicMun i wolnym oprogramowaniem na licencji GNU GPL v3 lub nowszej.

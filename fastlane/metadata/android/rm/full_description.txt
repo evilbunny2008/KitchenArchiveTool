@@ -15,6 +15,6 @@ Premissas
 • L’app Nextcloud per Android, annunziada tar quest server
 
 Import da recepts
-Bleras paginas d’internet cun recepts na cuntegnan naginas datas che Cookbook po leger sez. Per importar dad ellas, trametta KAT mo l’adressa web dal recept ad in servetsch accumpagnant sin recipes.odiousapps.com che legia la pagina e returna il recept. Lura chargia KAT il recept en Cookbook cun tes agen conto. Il servetsch na survegn mai tias datas d’annunzia da Nextcloud u autras datas, e nagut na vegn tramess, nun che ti importeschias in recept.
+Bleras paginas d’internet cun recepts na cuntegnan naginas datas che Cookbook po leger sez. Per importar dad ellas, chargia KAT giu la pagina dal recept sin tes apparat e trametta sia adressa web ensemen cun il HTML da la pagina ad in servetsch accumpagnant sin recipes.odiousapps.com che extrahescha il recept e al returna. La pagina vegn chargiada giu sin tes apparat, perquai che bleras paginas cun recepts bloccan dumondas da servers, uschia ch’il servetsch na pudeva savens betg la chargiar sez. Lura chargia KAT il recept en Cookbook cun tes agen conto. Il servetsch na survegn mai tias datas d’annunzia da Nextcloud u autras datas, e nagut na vegn tramess, nun che ti importeschias in recept.
 
 KAT è in fork da Nextcloud Cookbook da MicMun ed è software liber sut la GNU GPL v3 u ina versiun pli nova.

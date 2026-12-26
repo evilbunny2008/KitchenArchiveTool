@@ -15,6 +15,6 @@ Persyaratan
 • Aplikasi Nextcloud untuk Android yang sudah masuk ke server tersebut
 
 Impor resep
-Banyak situs resep tidak menyertakan data yang bisa dibaca Cookbook sendiri. Untuk mengimpor dari situs tersebut, KAT hanya mengirim alamat web resep ke layanan pendamping di recipes.odiousapps.com, yang membaca halaman dan mengembalikan resepnya. KAT lalu mengunggahnya ke Cookbook dengan akunmu sendiri. Layanan ini tidak pernah menerima info masuk Nextcloud-mu atau data lainnya, dan tidak ada yang dikirim kecuali kamu mengimpor resep.
+Banyak situs resep tidak menyertakan data yang bisa dibaca Cookbook sendiri. Untuk mengimpor dari situs tersebut, KAT mengunduh halaman resep di perangkatmu lalu mengirim alamat webnya bersama HTML halaman itu ke layanan pendamping di recipes.odiousapps.com, yang mengambil resepnya dan mengembalikannya. Halaman diunduh di perangkatmu karena banyak situs resep memblokir permintaan dari server, sehingga layanan sering tidak bisa mengambilnya sendiri. KAT lalu mengunggah resep itu ke Cookbook dengan akunmu sendiri. Layanan ini tidak pernah menerima info masuk Nextcloud-mu atau data lainnya, dan tidak ada yang dikirim kecuali kamu mengimpor resep.
 
 KAT adalah fork dari Nextcloud Cookbook karya MicMun dan merupakan perangkat lunak bebas di bawah GNU GPL v3 atau yang lebih baru.

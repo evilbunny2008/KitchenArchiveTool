@@ -62,8 +62,8 @@ interface RecipeDataDao {
    fun getByIdSync(id: Long): DbRecipe?
 
    @Transaction
-   @Query("SELECT * FROM recipes WHERE name = :n")
-   fun findByName(n: String): DbRecipe?
+   @Query("SELECT * FROM recipes WHERE fs_filePath = :filePath")
+   fun findByFilePath(filePath: String): List<DbRecipe>
 
    @Transaction
    @Query("SELECT * FROM recipes WHERE name = :n AND fs_filePath LIKE :dirPrefix ESCAPE '\\'")

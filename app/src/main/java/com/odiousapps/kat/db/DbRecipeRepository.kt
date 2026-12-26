@@ -221,9 +221,21 @@ class DbRecipeRepository private constructor(application: Application) {
       }
    }
 
-   fun deleteRecipe(name: String) {
+   /**
+    * Deletes one recipe row by its DB id. Names are only unique per
+    * account (the same recipe can exist in several accounts' folders), so
+    * deleting by name alone could remove another account's row instead.
+    */
+   fun deleteRecipeById(id: Long) {
       RecipeDatabase.databaseWriteExecutor.execute {
-         mRecipeDao.findByName(name)?.recipeCore?.let { mRecipeDao.delete(it) }
+         mRecipeDao.getByIdSync(id)?.recipeCore?.let { mRecipeDao.delete(it) }
+      }
+   }
+
+   /** Deletes the rows whose recipe.json is [filePath], e.g. after its folder was removed or renamed. */
+   fun deleteRecipeByFilePath(filePath: String) {
+      RecipeDatabase.databaseWriteExecutor.execute {
+         mRecipeDao.findByFilePath(filePath).forEach { mRecipeDao.delete(it.recipeCore) }
       }
    }
 

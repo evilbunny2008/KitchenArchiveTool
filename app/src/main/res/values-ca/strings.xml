@@ -7,8 +7,6 @@
 	<string name="add_account">Afegeix un compte</string>
 	<string name="app_logo_desc">Icona de l’aplicació KAT</string>
 	<string name="cancel_btn">Cancel·la el temporitzador (invisible)</string>
-	<string name="channel_description">Canal per a les notificacions del temporitzador</string>
-	<string name="channel_name">Temporitzador</string>
 	<string name="cooktime_pause_btn">Posa en pausa el temporitzador</string>
 	<string name="cooktime_reset_btn">Atura i reinicia el temporitzador</string>
 	<string name="cooktime_start_btn">Inicia el temporitzador</string>
@@ -87,8 +85,10 @@
 	<string name="no_information">Sense informació</string>
 	<string name="no_ingredients">Sense ingredients</string>
 	<string name="no_instructions">Sense instruccions</string>
-	<string name="notification_text">Temps restant: %1$s</string>
-	<string name="notification_title">Kitchen Archive Tool – Temporitzador</string>
+	<string name="notification_rationale_message">KAT pot mostrar una notificació mentre sincronitza les teves receptes en segon pla. Si continues, Android et preguntarà si vols permetre les notificacions.</string>
+	<string name="notification_rationale_negative">Ara no</string>
+	<string name="notification_rationale_positive">Continua</string>
+	<string name="notification_rationale_title">Vols veure el progrés de la sincronització?</string>
 	<string name="nutrition_calories">Calories: %1$s</string>
 	<string name="nutrition_carbohydrate_content">Hidrats de carboni: %1$s</string>
 	<string name="nutrition_cholesterol_content">Colesterol: %1$s</string>
@@ -103,7 +103,6 @@
 	<string name="nutrition_unsaturated_fat_content">Greixos insaturats: %1$s</string>
 	<string name="permanently_denied_permissions">Denegats permanentment: %1$s</string>
 	<string name="permission_canceled">Cancel·lat per l’usuari</string>
-	<string name="permission_notification_required">El temporitzador de cuina necessita permís per mostrar notificacions</string>
 	<string name="permission_ok_message">S’ha concedit l’accés a l’emmagatzematge per a %1$s</string>
 	<string name="permission_please_grant">Concedeix els permisos d’emmagatzematge</string>
 	<string name="permission_select_root">Selecciona %1$s</string>

@@ -7,8 +7,6 @@
 	<string name="add_account">ఖాతాను జోడించండి</string>
 	<string name="app_logo_desc">KAT యాప్ చిహ్నం</string>
 	<string name="cancel_btn">టైమర్‌ను రద్దు చేయండి (కనిపించదు)</string>
-	<string name="channel_description">టైమర్ నోటిఫికేషన్‌ల ఛానెల్</string>
-	<string name="channel_name">టైమర్</string>
 	<string name="cooktime_pause_btn">టైమర్‌ను పాజ్ చేస్తుంది</string>
 	<string name="cooktime_reset_btn">టైమర్‌ను ఆపి రీసెట్ చేస్తుంది</string>
 	<string name="cooktime_start_btn">టైమర్‌ను ప్రారంభిస్తుంది</string>
@@ -87,8 +85,10 @@
 	<string name="no_information">సమాచారం లేదు</string>
 	<string name="no_ingredients">పదార్థాలు లేవు</string>
 	<string name="no_instructions">సూచనలు లేవు</string>
-	<string name="notification_text">మిగిలిన సమయం: %1$s</string>
-	<string name="notification_title">Kitchen Archive Tool – టైమర్</string>
+	<string name="notification_rationale_message">నేపథ్యంలో మీ వంటకాలను సింక్ చేస్తున్నప్పుడు KAT ఒక నోటిఫికేషన్‌ను చూపించగలదు. మీరు కొనసాగిస్తే, నోటిఫికేషన్‌లను అనుమతించాలా అని Android అడుగుతుంది.</string>
+	<string name="notification_rationale_negative">ఇప్పుడు కాదు</string>
+	<string name="notification_rationale_positive">కొనసాగించు</string>
+	<string name="notification_rationale_title">సింక్ పురోగతిని చూపించాలా?</string>
 	<string name="nutrition_calories">కేలరీలు: %1$s</string>
 	<string name="nutrition_carbohydrate_content">కార్బోహైడ్రేట్లు: %1$s</string>
 	<string name="nutrition_cholesterol_content">కొలెస్ట్రాల్: %1$s</string>
@@ -103,7 +103,6 @@
 	<string name="nutrition_unsaturated_fat_content">అసంతృప్త కొవ్వు: %1$s</string>
 	<string name="permanently_denied_permissions">శాశ్వతంగా తిరస్కరించినవి: %1$s</string>
 	<string name="permission_canceled">యూజర్ రద్దు చేశారు</string>
-	<string name="permission_notification_required">వంట టైమర్‌కు నోటిఫికేషన్‌లను చూపించే అనుమతి అవసరం</string>
 	<string name="permission_ok_message">%1$sకు స్టోరేజ్ యాక్సెస్ మంజూరు చేయబడింది</string>
 	<string name="permission_please_grant">దయచేసి స్టోరేజ్ అనుమతులను మంజూరు చేయండి</string>
 	<string name="permission_select_root">దయచేసి %1$sను ఎంచుకోండి</string>
