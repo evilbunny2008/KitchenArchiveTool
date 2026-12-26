@@ -16,7 +16,7 @@ Binaries:
 Builds:
   - versionName: 0.0.14
     versionCode: 14
-    commit:
+    commit: 12cd02019506799f34387eb9591fdff006600e09
     subdir: app
     gradle:
       - yes
