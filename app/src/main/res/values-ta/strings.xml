@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">“%1$s” Cookbook இல் சேர்க்கப்பட்டது</string>
 	<string name="recipe_list_image_desc">செய்முறையின் சிறுபடம்</string>
 	<string name="recipe_no_timer">இந்தச் செய்முறையில் டைமர் இல்லை!</string>
+	<string name="timer_pause_hint">இந்த செய்முறையை விட்டு வெளியேறினால் இடைநிறுத்தப்படும்</string>
 	<string name="request_again">மீண்டும் கோரு</string>
 	<string name="search_hint">பெயரின்படி தேடு</string>
 	<string name="search_in_all">தேடு…</string>

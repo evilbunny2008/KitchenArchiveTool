@@ -1,0 +1,2 @@
+• Changing a recipe no longer removes the keywords of your other recipes. Keywords already lost come back after updating
+• A note under the cooking timer says it pauses when you leave the recipe

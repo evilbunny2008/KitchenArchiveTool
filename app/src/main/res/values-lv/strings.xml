@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">“%1$s” pievienota lietotnei Cookbook</string>
 	<string name="recipe_list_image_desc">Receptes sīktēls</string>
 	<string name="recipe_no_timer">Šai receptei nav taimera!</string>
+	<string name="timer_pause_hint">Tiek pauzēts, ja tu pamet šo recepti</string>
 	<string name="request_again">Pieprasīt vēlreiz</string>
 	<string name="search_hint">Meklēt pēc nosaukuma</string>
 	<string name="search_in_all">Meklēt…</string>

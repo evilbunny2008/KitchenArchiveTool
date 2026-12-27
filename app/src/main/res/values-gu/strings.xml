@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">“%1$s” ને Cookbook માં ઉમેરી</string>
 	<string name="recipe_list_image_desc">રેસિપીની થંબનેલ છબી</string>
 	<string name="recipe_no_timer">આ રેસિપીમાં કોઈ ટાઇમર નથી!</string>
+	<string name="timer_pause_hint">આ રેસીપી છોડશો તો થોભી જશે</string>
 	<string name="request_again">ફરીથી વિનંતી કરો</string>
 	<string name="search_hint">નામથી શોધો</string>
 	<string name="search_in_all">શોધો…</string>

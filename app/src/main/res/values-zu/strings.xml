@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">“%1$s” yengezwe ku-Cookbook</string>
 	<string name="recipe_list_image_desc">Isithombe esincane seresiphi</string>
 	<string name="recipe_no_timer">Le resiphi ayinaso isibali-sikhathi!</string>
+	<string name="timer_pause_hint">Iyama uma ushiya le recipe</string>
 	<string name="request_again">Cela futhi</string>
 	<string name="search_hint">Sesha ngegama</string>
 	<string name="search_in_all">Sesha…</string>

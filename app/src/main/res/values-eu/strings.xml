@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">«%1$s» Cookbook-era gehitu da</string>
 	<string name="recipe_list_image_desc">Errezetaren miniatura</string>
 	<string name="recipe_no_timer">Errezeta honek ez du tenporizadorerik!</string>
+	<string name="timer_pause_hint">Eten egiten da errezeta hau uzten baduzu</string>
 	<string name="request_again">Eskatu berriro</string>
 	<string name="search_hint">Bilatu izenaren arabera</string>
 	<string name="search_in_all">Bilatu…</string>

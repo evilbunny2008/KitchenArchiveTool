@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">«%1$s»-ն ավելացվեց Cookbook</string>
 	<string name="recipe_list_image_desc">Բաղադրատոմսի մանրապատկերը</string>
 	<string name="recipe_no_timer">Այս բաղադրատոմսը ժամաչափ չունի։</string>
+	<string name="timer_pause_hint">Դադարում է, եթե լքես այս բաղադրատոմսը</string>
 	<string name="request_again">Կրկին հայցել</string>
 	<string name="search_hint">Որոնել ըստ անվան</string>
 	<string name="search_in_all">Որոնել…</string>

@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">Η «%1$s» προστέθηκε στο Cookbook</string>
 	<string name="recipe_list_image_desc">Μικρογραφία της συνταγής</string>
 	<string name="recipe_no_timer">Αυτή η συνταγή δεν έχει χρονόμετρο!</string>
+	<string name="timer_pause_hint">Μπαίνει σε παύση αν φύγεις από αυτή τη συνταγή</string>
 	<string name="request_again">Νέο αίτημα</string>
 	<string name="search_hint">Αναζήτηση με όνομα</string>
 	<string name="search_in_all">Αναζήτηση…</string>

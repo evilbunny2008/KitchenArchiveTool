@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">「%1$s」を Cookbook に追加しました</string>
 	<string name="recipe_list_image_desc">レシピのサムネイル</string>
 	<string name="recipe_no_timer">このレシピにはタイマーがありません</string>
+	<string name="timer_pause_hint">このレシピを離れると一時停止します</string>
 	<string name="request_again">再リクエスト</string>
 	<string name="search_hint">名前で検索</string>
 	<string name="search_in_all">検索…</string>

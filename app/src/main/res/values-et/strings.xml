@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">„%1$s” lisati Cookbooki</string>
 	<string name="recipe_list_image_desc">Retsepti pisipilt</string>
 	<string name="recipe_no_timer">Sellel retseptil pole taimerit!</string>
+	<string name="timer_pause_hint">Peatub, kui sa sellest retseptist lahkud</string>
 	<string name="request_again">Taotle uuesti</string>
 	<string name="search_hint">Otsi nime järgi</string>
 	<string name="search_in_all">Otsi…</string>

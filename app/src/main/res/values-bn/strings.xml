@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">“%1$s” Cookbook-এ যোগ করা হয়েছে</string>
 	<string name="recipe_list_image_desc">রেসিপির থাম্বনেইল</string>
 	<string name="recipe_no_timer">এই রেসিপিতে কোনো টাইমার নেই!</string>
+	<string name="timer_pause_hint">এই রেসিপি ছেড়ে গেলে থেমে যায়</string>
 	<string name="request_again">আবার অনুরোধ করুন</string>
 	<string name="search_hint">নাম দিয়ে অনুসন্ধান</string>
 	<string name="search_in_all">অনুসন্ধান করুন…</string>

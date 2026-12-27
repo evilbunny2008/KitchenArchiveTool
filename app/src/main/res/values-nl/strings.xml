@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">‘%1$s’ toegevoegd aan Cookbook</string>
 	<string name="recipe_list_image_desc">Miniatuur van het recept</string>
 	<string name="recipe_no_timer">Dit recept heeft geen timer!</string>
+	<string name="timer_pause_hint">Pauzeert als je dit recept verlaat</string>
 	<string name="request_again">Opnieuw aanvragen</string>
 	<string name="search_hint">Zoeken op naam</string>
 	<string name="search_in_all">Zoeken…</string>

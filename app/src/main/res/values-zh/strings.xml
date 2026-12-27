@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">已將「%1$s」新增至 Cookbook</string>
 	<string name="recipe_list_image_desc">食譜縮圖</string>
 	<string name="recipe_no_timer">此食譜沒有計時器！</string>
+	<string name="timer_pause_hint">離開此食譜時會暫停</string>
 	<string name="request_again">再次要求</string>
 	<string name="search_hint">依名稱搜尋</string>
 	<string name="search_in_all">搜尋…</string>

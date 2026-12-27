@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">”%1$s” har lagts till i Cookbook</string>
 	<string name="recipe_list_image_desc">Miniatyrbild av receptet</string>
 	<string name="recipe_no_timer">Det här receptet har ingen timer!</string>
+	<string name="timer_pause_hint">Pausas om du lämnar det här receptet</string>
 	<string name="request_again">Begär igen</string>
 	<string name="search_hint">Sök efter namn</string>
 	<string name="search_in_all">Sök…</string>

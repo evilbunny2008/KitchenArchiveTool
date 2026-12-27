@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">“%1$s” by Cookbook gevoeg</string>
 	<string name="recipe_list_image_desc">Kleinkiekie van die resep</string>
 	<string name="recipe_no_timer">Hierdie resep het nie ’n tydhouer nie!</string>
+	<string name="timer_pause_hint">Pouseer as jy hierdie resep verlaat</string>
 	<string name="request_again">Versoek weer</string>
 	<string name="search_hint">Soek volgens naam</string>
 	<string name="search_in_all">Soek…</string>

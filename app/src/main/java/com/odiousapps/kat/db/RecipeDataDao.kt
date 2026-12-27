@@ -170,9 +170,10 @@ interface RecipeDataDao {
    @Delete
    fun deleteKeywordRelations(keywords: List<DbRecipeKeywordRelation>)
 
-   @Query("DELETE FROM keywords")
-   fun deleteAllKeywords()
+   @Query("DELETE FROM recipeXKeywords WHERE recipeId = :recipeId")
+   fun deleteKeywordRelationsByRecipeId(recipeId: Long)
 
-   @Query("DELETE FROM recipeXKeywords")
-   fun deleteAllKeywordRelations()
+   /** Removes keywords no recipe links to any more. */
+   @Query("DELETE FROM keywords WHERE id NOT IN (SELECT keywordId FROM recipeXKeywords)")
+   fun deleteUnusedKeywords()
 }

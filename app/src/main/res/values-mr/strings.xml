@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">“%1$s” Cookbook मध्ये जोडली</string>
 	<string name="recipe_list_image_desc">पाककृतीची थंबनेल इमेज</string>
 	<string name="recipe_no_timer">या पाककृतीला टायमर नाही!</string>
+	<string name="timer_pause_hint">ही रेसिपी सोडल्यास थांबते</string>
 	<string name="request_again">पुन्हा विनंती करा</string>
 	<string name="search_hint">नावाने शोधा</string>
 	<string name="search_in_all">शोधा…</string>

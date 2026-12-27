@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">« %1$s » ajoutée à Cookbook</string>
 	<string name="recipe_list_image_desc">Miniature de la recette</string>
 	<string name="recipe_no_timer">Cette recette n’a pas de minuteur !</string>
+	<string name="timer_pause_hint">Se met en pause si tu quittes cette recette</string>
 	<string name="request_again">Redemander</string>
 	<string name="search_hint">Rechercher par nom</string>
 	<string name="search_in_all">Rechercher…</string>

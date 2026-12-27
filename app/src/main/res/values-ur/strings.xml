@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">“%1$s” کو Cookbook میں شامل کر دیا گیا</string>
 	<string name="recipe_list_image_desc">ترکیب کی تھمب نیل تصویر</string>
 	<string name="recipe_no_timer">اس ترکیب میں کوئی ٹائمر نہیں ہے!</string>
+	<string name="timer_pause_hint">یہ ترکیب چھوڑنے پر رک جاتا ہے</string>
 	<string name="request_again">دوبارہ درخواست کریں</string>
 	<string name="search_hint">نام کے لحاظ سے تلاش کریں</string>
 	<string name="search_in_all">تلاش کریں…</string>

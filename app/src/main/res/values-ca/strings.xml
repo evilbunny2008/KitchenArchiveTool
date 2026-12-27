@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">S’ha afegit «%1$s» a Cookbook</string>
 	<string name="recipe_list_image_desc">Miniatura de la recepta</string>
 	<string name="recipe_no_timer">Aquesta recepta no té temporitzador!</string>
+	<string name="timer_pause_hint">Es posa en pausa si surts d\'aquesta recepta</string>
 	<string name="request_again">Torna-ho a sol·licitar</string>
 	<string name="search_hint">Cerca per nom</string>
 	<string name="search_in_all">Cerca…</string>

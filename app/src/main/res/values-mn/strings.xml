@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">«%1$s»-г Cookbook-д нэмсэн</string>
 	<string name="recipe_list_image_desc">Жорын жижиг зураг</string>
 	<string name="recipe_no_timer">Энэ жорд цаг хэмжигч алга!</string>
+	<string name="timer_pause_hint">Энэ жорноос гарвал түр зогсоно</string>
 	<string name="request_again">Дахин хүсэх</string>
 	<string name="search_hint">Нэрээр хайх</string>
 	<string name="search_in_all">Хайх…</string>

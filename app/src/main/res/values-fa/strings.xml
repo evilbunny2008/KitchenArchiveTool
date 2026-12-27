@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">«%1$s» به Cookbook افزوده شد</string>
 	<string name="recipe_list_image_desc">تصویر کوچک دستور پخت</string>
 	<string name="recipe_no_timer">این دستور پخت زمان‌سنج ندارد!</string>
+	<string name="timer_pause_hint">اگر از این دستور پخت خارج شوی، متوقف می‌شود</string>
 	<string name="request_again">درخواست دوباره</string>
 	<string name="search_hint">جستجو بر اساس نام</string>
 	<string name="search_in_all">جستجو…</string>

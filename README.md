@@ -95,7 +95,10 @@ You also can choose the theme in the settings.
   foreground service lacked the newer foreground-service permissions. Rather than add those (and the extra
   Google Play declaration they need), the timer service was removed: the timer now runs only while the recipe
   is open, pauses when you leave and resumes from where it was, and keeps running through a screen rotation
-  (which used to reset it).
+  (which used to reset it). A short note under the timer says it pauses when you leave the recipe.
+- **Changing one recipe removed the keywords of all the others.** Each sync cleared every keyword link but only
+  re-added them for the recipes it had just read, which after an edit is only the changed one. Only the links of
+  re-read recipes are replaced now, and a one-off database upgrade re-reads every recipe to restore lost links.
 - **Notification permission is now asked for before the first sync**, with a short explanation first; declining
   that skips Android's own prompt entirely. It used to be requested only when starting the cooking timer, so
   background sync progress silently never showed for anyone who hadn't used the timer.

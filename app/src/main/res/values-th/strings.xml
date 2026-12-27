@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">เพิ่ม “%1$s” ลงใน Cookbook แล้ว</string>
 	<string name="recipe_list_image_desc">ภาพขนาดย่อของสูตรอาหาร</string>
 	<string name="recipe_no_timer">สูตรอาหารนี้ไม่มีตัวจับเวลา!</string>
+	<string name="timer_pause_hint">หยุดชั่วคราวหากคุณออกจากสูตรนี้</string>
 	<string name="request_again">ขออีกครั้ง</string>
 	<string name="search_hint">ค้นหาตามชื่อ</string>
 	<string name="search_in_all">ค้นหา…</string>

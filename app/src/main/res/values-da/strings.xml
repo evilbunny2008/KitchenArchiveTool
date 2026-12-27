@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">“%1$s” føjet til Cookbook</string>
 	<string name="recipe_list_image_desc">Miniaturebillede af opskriften</string>
 	<string name="recipe_no_timer">Denne opskrift har ingen timer!</string>
+	<string name="timer_pause_hint">Sættes på pause, hvis du forlader denne opskrift</string>
 	<string name="request_again">Anmod igen</string>
 	<string name="search_hint">Søg efter navn</string>
 	<string name="search_in_all">Søg…</string>

@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">“%1$s” Cookbook වෙත එක් කළා</string>
 	<string name="recipe_list_image_desc">වට්ටෝරුවේ සිඟිති රූපය</string>
 	<string name="recipe_no_timer">මෙම වට්ටෝරුවට ටයිමරයක් නැත!</string>
+	<string name="timer_pause_hint">මෙම වට්ටෝරුවෙන් ඉවත් වුවහොත් විරාම වේ</string>
 	<string name="request_again">නැවත ඉල්ලන්න</string>
 	<string name="search_hint">නම අනුව සොයන්න</string>
 	<string name="search_in_all">සොයන්න…</string>

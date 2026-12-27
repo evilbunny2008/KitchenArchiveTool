@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">‘%1$s’을(를) Cookbook에 추가했습니다</string>
 	<string name="recipe_list_image_desc">레시피 미리보기 이미지</string>
 	<string name="recipe_no_timer">이 레시피에는 타이머가 없습니다!</string>
+	<string name="timer_pause_hint">이 레시피를 벗어나면 일시정지됩니다</string>
 	<string name="request_again">다시 요청</string>
 	<string name="search_hint">이름으로 검색</string>
 	<string name="search_in_all">검색…</string>

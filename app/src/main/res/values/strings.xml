@@ -154,6 +154,7 @@
 	<string name="recipe_import_upload_success">Added ‘%1$s’ to Cookbook</string>
 	<string name="recipe_list_image_desc">Image thumbnail of recipe</string>
 	<string name="recipe_no_timer">This recipe does not have a timer!</string>
+	<string name="timer_pause_hint">Pauses if you leave this recipe</string>
 	<string name="request_again">Request again</string>
 	<string name="search_hint">Search by name</string>
 	<string name="search_in_all">Search…</string>

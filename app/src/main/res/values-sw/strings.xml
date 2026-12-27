@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">“%1$s” limeongezwa kwenye Cookbook</string>
 	<string name="recipe_list_image_desc">Picha ndogo ya pishi</string>
 	<string name="recipe_no_timer">Pishi hili halina kipima muda!</string>
+	<string name="timer_pause_hint">Inasimama ukiondoka kwenye mapishi haya</string>
 	<string name="request_again">Omba tena</string>
 	<string name="search_hint">Tafuta kwa jina</string>
 	<string name="search_in_all">Tafuta…</string>

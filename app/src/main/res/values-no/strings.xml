@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">«%1$s» er lagt til i Cookbook</string>
 	<string name="recipe_list_image_desc">Miniatyrbilde av oppskriften</string>
 	<string name="recipe_no_timer">Denne oppskriften har ingen tidtaker!</string>
+	<string name="timer_pause_hint">Settes på pause hvis du forlater denne oppskriften</string>
 	<string name="request_again">Be om på nytt</string>
 	<string name="search_hint">Søk etter navn</string>
 	<string name="search_in_all">Søk…</string>

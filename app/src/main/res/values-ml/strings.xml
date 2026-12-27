@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">“%1$s” Cookbook-ലേക്ക് ചേർത്തു</string>
 	<string name="recipe_list_image_desc">പാചകക്കുറിപ്പിന്റെ ലഘുചിത്രം</string>
 	<string name="recipe_no_timer">ഈ പാചകക്കുറിപ്പിന് ടൈമറില്ല!</string>
+	<string name="timer_pause_hint">ഈ പാചകക്കുറിപ്പ് വിട്ടാൽ താൽക്കാലികമായി നിർത്തും</string>
 	<string name="request_again">വീണ്ടും അഭ്യർത്ഥിക്കുക</string>
 	<string name="search_hint">പേര് അനുസരിച്ച് തിരയുക</string>
 	<string name="search_in_all">തിരയുക…</string>

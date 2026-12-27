@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">„%1$s” dodan u Cookbook</string>
 	<string name="recipe_list_image_desc">Minijatura recepta</string>
 	<string name="recipe_no_timer">Ovaj recept nema mjerač vremena!</string>
+	<string name="timer_pause_hint">Pauzira se ako napustiš ovaj recept</string>
 	<string name="request_again">Zatraži ponovno</string>
 	<string name="search_hint">Traži po nazivu</string>
 	<string name="search_in_all">Traži…</string>

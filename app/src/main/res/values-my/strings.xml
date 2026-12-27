@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">“%1$s” ကို Cookbook သို့ ထည့်ပြီးပါပြီ</string>
 	<string name="recipe_list_image_desc">ချက်နည်း၏ ပုံသေး</string>
 	<string name="recipe_no_timer">ဤချက်နည်းတွင် အချိန်တိုင်းကိရိယာ မရှိပါ။</string>
+	<string name="timer_pause_hint">ဤချက်နည်းမှ ထွက်လျှင် ခေတ္တရပ်ပါမည်</string>
 	<string name="request_again">ထပ်မံတောင်းဆိုရန်</string>
 	<string name="search_hint">အမည်ဖြင့် ရှာရန်</string>
 	<string name="search_in_all">ရှာရန်…</string>

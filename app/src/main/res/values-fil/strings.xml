@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">Naidagdag ang “%1$s” sa Cookbook</string>
 	<string name="recipe_list_image_desc">Thumbnail ng recipe</string>
 	<string name="recipe_no_timer">Walang timer ang recipe na ito!</string>
+	<string name="timer_pause_hint">Hihinto kapag umalis ka sa recipe na ito</string>
 	<string name="request_again">Humiling ulit</string>
 	<string name="search_hint">Maghanap ayon sa pangalan</string>
 	<string name="search_in_all">Maghanap…</string>

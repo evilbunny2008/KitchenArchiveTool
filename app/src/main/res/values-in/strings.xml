@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">“%1$s” ditambahkan ke Cookbook</string>
 	<string name="recipe_list_image_desc">Gambar mini resep</string>
 	<string name="recipe_no_timer">Resep ini tidak memiliki timer!</string>
+	<string name="timer_pause_hint">Dijeda jika kamu meninggalkan resep ini</string>
 	<string name="request_again">Minta lagi</string>
 	<string name="search_hint">Cari berdasarkan nama</string>
 	<string name="search_in_all">Cari…</string>

@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">تمت إضافة «%1$s» إلى Cookbook</string>
 	<string name="recipe_list_image_desc">صورة مصغّرة للوصفة</string>
 	<string name="recipe_no_timer">لا يوجد مؤقت لهذه الوصفة!</string>
+	<string name="timer_pause_hint">يتوقف مؤقتًا إذا غادرت هذه الوصفة</string>
 	<string name="request_again">الطلب مرة أخرى</string>
 	<string name="search_hint">البحث حسب الاسم</string>
 	<string name="search_in_all">بحث…</string>

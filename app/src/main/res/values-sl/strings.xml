@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">»%1$s« dodan v Cookbook</string>
 	<string name="recipe_list_image_desc">Sličica recepta</string>
 	<string name="recipe_no_timer">Ta recept nima časovnika!</string>
+	<string name="timer_pause_hint">Se zaustavi, če zapustiš ta recept</string>
 	<string name="request_again">Zahtevaj znova</string>
 	<string name="search_hint">Išči po imenu</string>
 	<string name="search_in_all">Išči …</string>

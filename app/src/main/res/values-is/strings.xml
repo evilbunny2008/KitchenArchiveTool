@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">„%1$s“ bætt við Cookbook</string>
 	<string name="recipe_list_image_desc">Smámynd uppskriftar</string>
 	<string name="recipe_no_timer">Þessi uppskrift er ekki með tímamæli!</string>
+	<string name="timer_pause_hint">Gerir hlé ef þú ferð úr þessari uppskrift</string>
 	<string name="request_again">Biðja aftur</string>
 	<string name="search_hint">Leita eftir heiti</string>
 	<string name="search_in_all">Leita…</string>

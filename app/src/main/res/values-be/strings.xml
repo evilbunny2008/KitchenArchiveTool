@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">«%1$s» дададзены ў Cookbook</string>
 	<string name="recipe_list_image_desc">Мініяцюра рэцэпта</string>
 	<string name="recipe_no_timer">У гэтага рэцэпта няма таймера!</string>
+	<string name="timer_pause_hint">Спыняецца, калі ты пакінеш гэты рэцэпт</string>
 	<string name="request_again">Запытаць зноў</string>
 	<string name="search_hint">Пошук па назве</string>
 	<string name="search_in_all">Пошук…</string>

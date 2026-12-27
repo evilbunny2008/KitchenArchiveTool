@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">“%1$s” Cookbook’a eklendi</string>
 	<string name="recipe_list_image_desc">Tarifin küçük resmi</string>
 	<string name="recipe_no_timer">Bu tarifin zamanlayıcısı yok!</string>
+	<string name="timer_pause_hint">Bu tariften çıkarsan duraklar</string>
 	<string name="request_again">Yeniden iste</string>
 	<string name="search_hint">Ada göre ara</string>
 	<string name="search_in_all">Ara…</string>

@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">„%1$s“ დაემატა Cookbook-ს</string>
 	<string name="recipe_list_image_desc">რეცეპტის მინიატურა</string>
 	<string name="recipe_no_timer">ამ რეცეპტს ტაიმერი არ აქვს!</string>
+	<string name="timer_pause_hint">ჩერდება, თუ ამ რეცეპტს დატოვებ</string>
 	<string name="request_again">ხელახლა მოთხოვნა</string>
 	<string name="search_hint">ძიება სახელით</string>
 	<string name="search_in_all">ძიება…</string>

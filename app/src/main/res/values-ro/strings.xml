@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">„%1$s” a fost adăugată în Cookbook</string>
 	<string name="recipe_list_image_desc">Miniatura rețetei</string>
 	<string name="recipe_no_timer">Această rețetă nu are cronometru!</string>
+	<string name="timer_pause_hint">Se pune pe pauză dacă părăsești această rețetă</string>
 	<string name="request_again">Solicită din nou</string>
 	<string name="search_hint">Caută după nume</string>
 	<string name="search_in_all">Caută…</string>

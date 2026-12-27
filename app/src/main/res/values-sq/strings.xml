@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">“%1$s” u shtua në Cookbook</string>
 	<string name="recipe_list_image_desc">Miniatura e recetës</string>
 	<string name="recipe_no_timer">Kjo recetë nuk ka kohëmatës!</string>
+	<string name="timer_pause_hint">Ndalon nëse del nga kjo recetë</string>
 	<string name="request_again">Kërko përsëri</string>
 	<string name="search_hint">Kërko sipas emrit</string>
 	<string name="search_in_all">Kërko…</string>

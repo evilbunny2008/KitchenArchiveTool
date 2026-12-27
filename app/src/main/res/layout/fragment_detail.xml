@@ -28,7 +28,7 @@
          <View
              android:id="@+id/viewCooktimerPlaceholder"
              android:layout_width="match_parent"
-             android:layout_height="64dp"
+             android:layout_height="84dp"
              tools:visibility="gone" />
 
          <androidx.viewpager2.widget.ViewPager2
@@ -65,59 +65,80 @@
           android:paddingTop="4dp"
           android:paddingBottom="4dp"
           android:visibility="gone"
+          android:orientation="vertical"
           app:layout_constraintEnd_toEndOf="parent"
           app:layout_constraintTop_toTopOf="parent">
 
-         <TextView
-             android:id="@+id/countTimerTxt"
+         <LinearLayout
              android:layout_width="wrap_content"
              android:layout_height="wrap_content"
-             android:layout_gravity="center_vertical"
-             android:layout_marginEnd="8dp"
+             android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/countTimerTxt"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:layout_marginEnd="8dp"
+                android:paddingStart="8dp"
+                android:paddingEnd="8dp"
+                android:text="00:00:00"
+                android:textAppearance="@style/TextAppearance.AppCompat.Headline"
+                android:textColor="@android:color/white"
+                tools:ignore="HardcodedText" />
+
+            <ImageButton
+                android:id="@+id/timerStartBtn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:layout_marginEnd="8dp"
+                android:background="@drawable/round_border"
+                android:backgroundTint="@color/colorPrimaryDark"
+                android:contentDescription="@string/play_btn"
+                android:onClick="@{(view) -> timerClickListener.onTimerClicked(view)}"
+                android:src="@drawable/ic_start"
+                android:tag="Start" />
+
+            <ImageButton
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:layout_marginEnd="8dp"
+                android:background="@drawable/round_border"
+                android:backgroundTint="@color/colorPrimaryDark"
+                android:contentDescription="@string/stop_btn"
+                android:onClick="@{(view) -> timerClickListener.onTimerClicked(view)}"
+                android:src="@drawable/ic_stop"
+                android:tag="Stop" />
+
+            <ImageButton
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="4dp"
+                android:layout_marginEnd="8dp"
+                android:background="@drawable/round_border"
+                android:backgroundTint="@color/colorPrimaryDark"
+                android:contentDescription="@string/cancel_btn"
+                android:onClick="@{(view) -> timerClickListener.onTimerClicked(view)}"
+                android:src="@drawable/ic_cancel"
+                android:tag="Cancel" />
+
+         </LinearLayout>
+
+         <!-- There's no background timer: say so, so a paused timer isn't a surprise. -->
+         <TextView
+             android:id="@+id/cookTimerHint"
+             android:layout_width="wrap_content"
+             android:layout_height="wrap_content"
+             android:layout_gravity="center_horizontal"
+             android:layout_marginTop="2dp"
              android:paddingStart="8dp"
              android:paddingEnd="8dp"
-             android:text="00:00:00"
-             android:textAppearance="@style/TextAppearance.AppCompat.Headline"
-             android:textColor="@android:color/white"
-             tools:ignore="HardcodedText" />
-
-         <ImageButton
-             android:id="@+id/timerStartBtn"
-             android:layout_width="wrap_content"
-             android:layout_height="wrap_content"
-             android:layout_marginTop="4dp"
-             android:layout_marginEnd="8dp"
-             android:background="@drawable/round_border"
-             android:backgroundTint="@color/colorPrimaryDark"
-             android:contentDescription="@string/play_btn"
-             android:onClick="@{(view) -> timerClickListener.onTimerClicked(view)}"
-             android:src="@drawable/ic_start"
-             android:tag="Start" />
-
-         <ImageButton
-             android:layout_width="wrap_content"
-             android:layout_height="wrap_content"
-             android:layout_marginTop="4dp"
-             android:layout_marginEnd="8dp"
-             android:background="@drawable/round_border"
-             android:backgroundTint="@color/colorPrimaryDark"
-             android:contentDescription="@string/stop_btn"
-             android:onClick="@{(view) -> timerClickListener.onTimerClicked(view)}"
-             android:src="@drawable/ic_stop"
-             android:tag="Stop" />
-
-         <ImageButton
-             android:layout_width="wrap_content"
-             android:layout_height="wrap_content"
-             android:layout_marginStart="16dp"
-             android:layout_marginTop="4dp"
-             android:layout_marginEnd="8dp"
-             android:background="@drawable/round_border"
-             android:backgroundTint="@color/colorPrimaryDark"
-             android:contentDescription="@string/cancel_btn"
-             android:onClick="@{(view) -> timerClickListener.onTimerClicked(view)}"
-             android:src="@drawable/ic_cancel"
-             android:tag="Cancel" />
+             android:text="@string/timer_pause_hint"
+             android:textAppearance="@style/TextAppearance.AppCompat.Caption"
+             android:textColor="@android:color/white" />
 
       </LinearLayout>
    </androidx.constraintlayout.widget.ConstraintLayout>

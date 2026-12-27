@@ -168,10 +168,6 @@ class DbRecipeRepository private constructor(application: Application) {
       RecipeDatabase.databaseWriteExecutor.execute {
          runBlocking {
             mRecipeDatabase.withTransaction {
-               if (recipes.isNotEmpty()) {
-                  mRecipeDao.deleteAllKeywordRelations()
-                  mRecipeDao.deleteAllKeywords()
-               }
                recipes.forEach { recipe ->
                   val r = mRecipeDao.findByNameInDir(recipe.recipeCore.name, dirPrefix)
 
@@ -207,9 +203,13 @@ class DbRecipeRepository private constructor(application: Application) {
                         r.recipeIngredient?.let { mRecipeDao.deleteIngredients(it) }
                         mRecipeDao.insertIngredients(ingredients)
                      }
+                     // Only this recipe's links: recipes holds just the changed files, so
+                     // clearing every link here wiped the keywords of all the others.
+                     mRecipeDao.deleteKeywordRelationsByRecipeId(id)
                      updateKeywords(recipe, id)
                   }
                }
+               if (recipes.isNotEmpty()) mRecipeDao.deleteUnusedKeywords()
             }
          }
       }

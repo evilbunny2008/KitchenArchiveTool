@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">Đã thêm “%1$s” vào Cookbook</string>
 	<string name="recipe_list_image_desc">Ảnh thu nhỏ của công thức</string>
 	<string name="recipe_no_timer">Công thức này không có hẹn giờ!</string>
+	<string name="timer_pause_hint">Tạm dừng nếu bạn rời khỏi công thức này</string>
 	<string name="request_again">Yêu cầu lại</string>
 	<string name="search_hint">Tìm theo tên</string>
 	<string name="search_in_all">Tìm kiếm…</string>

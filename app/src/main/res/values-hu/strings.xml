@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">„%1$s” hozzáadva a Cookbookhoz</string>
 	<string name="recipe_list_image_desc">A recept bélyegképe</string>
 	<string name="recipe_no_timer">Ehhez a recepthez nincs időzítő!</string>
+	<string name="timer_pause_hint">Szünetel, ha elhagyod ezt a receptet</string>
 	<string name="request_again">Kérés újra</string>
 	<string name="search_hint">Keresés név szerint</string>
 	<string name="search_in_all">Keresés…</string>

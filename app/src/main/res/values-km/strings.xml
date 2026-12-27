@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">បានបញ្ចូល “%1$s” ទៅ Cookbook</string>
 	<string name="recipe_list_image_desc">រូបភាពតូចរបស់រូបមន្ត</string>
 	<string name="recipe_no_timer">រូបមន្តនេះគ្មានកម្មវិធីកំណត់ម៉ោងទេ!</string>
+	<string name="timer_pause_hint">ផ្អាក ប្រសិនបើអ្នកចាកចេញពីរូបមន្តនេះ</string>
 	<string name="request_again">ស្នើម្ដងទៀត</string>
 	<string name="search_hint">ស្វែងរកតាមឈ្មោះ</string>
 	<string name="search_in_all">ស្វែងរក…</string>

@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">“%1$s” लाई Cookbook मा थपियो</string>
 	<string name="recipe_list_image_desc">रेसिपीको थम्बनेल</string>
 	<string name="recipe_no_timer">यो रेसिपीमा टाइमर छैन!</string>
+	<string name="timer_pause_hint">यो रेसिपी छोडेमा रोकिन्छ</string>
 	<string name="request_again">फेरि अनुरोध गर्नुहोस्</string>
 	<string name="search_hint">नामबाट खोज्नुहोस्</string>
 	<string name="search_in_all">खोज्नुहोस्…</string>

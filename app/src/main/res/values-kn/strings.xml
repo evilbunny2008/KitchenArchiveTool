@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">“%1$s” ಅನ್ನು Cookbook ಗೆ ಸೇರಿಸಲಾಗಿದೆ</string>
 	<string name="recipe_list_image_desc">ಪಾಕವಿಧಾನದ ಥಂಬ್‌ನೇಲ್</string>
 	<string name="recipe_no_timer">ಈ ಪಾಕವಿಧಾನಕ್ಕೆ ಟೈಮರ್ ಇಲ್ಲ!</string>
+	<string name="timer_pause_hint">ಈ ಪಾಕವಿಧಾನವನ್ನು ಬಿಟ್ಟರೆ ವಿರಾಮಗೊಳ್ಳುತ್ತದೆ</string>
 	<string name="request_again">ಮತ್ತೆ ವಿನಂತಿಸಿ</string>
 	<string name="search_hint">ಹೆಸರಿನ ಮೂಲಕ ಹುಡುಕಿ</string>
 	<string name="search_in_all">ಹುಡುಕಿ…</string>

@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">„%1$s“ pridėtas į „Cookbook“</string>
 	<string name="recipe_list_image_desc">Recepto miniatiūra</string>
 	<string name="recipe_no_timer">Šis receptas neturi laikmačio!</string>
+	<string name="timer_pause_hint">Pristabdomas, jei išeini iš šio recepto</string>
 	<string name="request_again">Prašyti dar kartą</string>
 	<string name="search_hint">Ieškoti pagal pavadinimą</string>
 	<string name="search_in_all">Ieškoti…</string>

@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">„%1$s“ е додаден во Cookbook</string>
 	<string name="recipe_list_image_desc">Сличица на рецептот</string>
 	<string name="recipe_no_timer">Овој рецепт нема тајмер!</string>
+	<string name="timer_pause_hint">Паузира ако го напуштиш овој рецепт</string>
 	<string name="request_again">Побарај повторно</string>
 	<string name="search_hint">Пребарај по име</string>
 	<string name="search_in_all">Пребарај…</string>

@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">“%1$s” ወደ Cookbook ታክሏል</string>
 	<string name="recipe_list_image_desc">የምግብ አሰራሩ ድንክዬ ምስል</string>
 	<string name="recipe_no_timer">ይህ የምግብ አሰራር ሰዓት ቆጣሪ የለውም!</string>
+	<string name="timer_pause_hint">ይህን የምግብ አሰራር ከለቀቁ ይቆማል</string>
 	<string name="request_again">እንደገና ጠይቅ</string>
 	<string name="search_hint">በስም ፈልግ</string>
 	<string name="search_in_all">ፈልግ…</string>

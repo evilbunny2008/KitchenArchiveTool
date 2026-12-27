@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">Dodano „%1$s” do Cookbook</string>
 	<string name="recipe_list_image_desc">Miniatura przepisu</string>
 	<string name="recipe_no_timer">Ten przepis nie ma minutnika!</string>
+	<string name="timer_pause_hint">Wstrzymuje się, gdy opuścisz ten przepis</string>
 	<string name="request_again">Poproś ponownie</string>
 	<string name="search_hint">Szukaj według nazwy</string>
 	<string name="search_in_all">Szukaj…</string>

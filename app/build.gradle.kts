@@ -44,8 +44,8 @@ android {
         applicationId = "com.odiousapps.kat"
         minSdk = 29
         targetSdk = 37
-        versionCode = 14
-        versionName = "0.0.14"
+        versionCode = 15
+        versionName = "0.0.15"
     }
 
     buildTypes {
@@ -111,16 +111,8 @@ abstract class RenameBundleTask : DefaultTask() {
             destination.parentFile.mkdirs()
             file.copyTo(destination, overwrite = true)
             logger.lifecycle("renameBundle: copied to $destination")
-            // File.delete() never throws on failure, it just returns false --
-            // check it explicitly so a failed delete (e.g. something else
-            // still has the source file open/locked at this point) shows up
-            // in the log instead of silently leaving the original behind
-            // with no indication why.
-            if (file.delete()) {
-                logger.lifecycle("renameBundle: removed original $file")
-            } else {
-                logger.warn("renameBundle: could not delete original $file after copying -- it may be locked by another process; the copy at $destination is still correct")
-            }
+            // The original stays put: AGP's signReleaseBundle doesn't notice it's gone, so deleting
+            // it left the next build with the same signing key failing on a missing input file.
         } else {
             logger.lifecycle("renameBundle: expected bundle file not found at $file - skipping rename")
         }

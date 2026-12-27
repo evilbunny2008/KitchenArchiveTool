@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">“%1$s”ని Cookbookకు జోడించింది</string>
 	<string name="recipe_list_image_desc">వంటకం థంబ్‌నెయిల్</string>
 	<string name="recipe_no_timer">ఈ వంటకానికి టైమర్ లేదు!</string>
+	<string name="timer_pause_hint">ఈ వంటకాన్ని వదిలితే పాజ్ అవుతుంది</string>
 	<string name="request_again">మళ్లీ అభ్యర్థించండి</string>
 	<string name="search_hint">పేరు ఆధారంగా శోధించండి</string>
 	<string name="search_in_all">శోధించండి…</string>

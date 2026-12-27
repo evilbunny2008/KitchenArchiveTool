@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">”%1$s” lisätty Cookbookiin</string>
 	<string name="recipe_list_image_desc">Reseptin pikkukuva</string>
 	<string name="recipe_no_timer">Tässä reseptissä ei ole ajastinta!</string>
+	<string name="timer_pause_hint">Pysähtyy, jos poistut tästä reseptistä</string>
 	<string name="request_again">Pyydä uudelleen</string>
 	<string name="search_hint">Hae nimellä</string>
 	<string name="search_in_all">Hae…</string>

@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">«%1$s» додано до Cookbook</string>
 	<string name="recipe_list_image_desc">Мініатюра рецепта</string>
 	<string name="recipe_no_timer">У цьому рецепті немає таймера!</string>
+	<string name="timer_pause_hint">Призупиняється, якщо ти залишиш цей рецепт</string>
 	<string name="request_again">Запитати знову</string>
 	<string name="search_hint">Пошук за назвою</string>
 	<string name="search_in_all">Пошук…</string>

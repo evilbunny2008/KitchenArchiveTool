@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">«%1$s» Cookbook-қа қосылды</string>
 	<string name="recipe_list_image_desc">Рецепттің шағын суреті</string>
 	<string name="recipe_no_timer">Бұл рецептте таймер жоқ!</string>
+	<string name="timer_pause_hint">Бұл рецепттен шықсаң, кідіртіледі</string>
 	<string name="request_again">Қайта сұрау</string>
 	<string name="search_hint">Атауы бойынша іздеу</string>
 	<string name="search_in_all">Іздеу…</string>

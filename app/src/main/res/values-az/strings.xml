@@ -137,6 +137,7 @@
 	<string name="recipe_import_upload_success">“%1$s” Cookbook-a əlavə edildi</string>
 	<string name="recipe_list_image_desc">Reseptin kiçik şəkli</string>
 	<string name="recipe_no_timer">Bu reseptin taymeri yoxdur!</string>
+	<string name="timer_pause_hint">Bu reseptdən çıxsan, fasilə verir</string>
 	<string name="request_again">Yenidən sorğu göndər</string>
 	<string name="search_hint">Ada görə axtar</string>
 	<string name="search_in_all">Axtar…</string>
