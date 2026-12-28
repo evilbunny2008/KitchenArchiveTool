@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">調理タイマーを開始</string>
 	<string name="copy_ing_message">材料をクリップボードにコピーしました</string>
 	<string name="copy_ingredients">材料をコピー</string>
+	<string name="share_ingredients">材料を共有</string>
 	<string name="copy_to_account_failure">レシピをコピーできませんでした: %1$s</string>
 	<string name="copy_to_account_in_progress">「%1$s」を %2$s にコピーしています…</string>
 	<string name="copy_to_account_none_available">アカウント間でレシピをコピーするには、先に別のアカウントを追加してください</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">理由: %1$s</string>
 	<string name="recipe_details_tabs">レシピはタブで整理されています</string>
 	<string name="recipe_import_dialog_hint">レシピの URL</string>
+	<string name="recipe_import_share_no_url">共有された内容にウェブアドレスが見つかりません</string>
 	<string name="recipe_import_dialog_invalid_url">有効なレシピの URL を入力してください</string>
 	<string name="recipe_import_dialog_positive">インポート</string>
 	<string name="recipe_import_dialog_title">URL からレシピをインポート</string>

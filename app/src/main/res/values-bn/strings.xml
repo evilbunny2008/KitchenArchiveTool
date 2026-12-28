@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">রান্নার টাইমার চালু করুন</string>
 	<string name="copy_ing_message">উপকরণ ক্লিপবোর্ডে কপি হয়েছে</string>
 	<string name="copy_ingredients">উপকরণ কপি করুন</string>
+	<string name="share_ingredients">উপকরণ শেয়ার করুন</string>
 	<string name="copy_to_account_failure">রেসিপি কপি করা যায়নি: %1$s</string>
 	<string name="copy_to_account_in_progress">“%1$s” %2$s-এ কপি করা হচ্ছে…</string>
 	<string name="copy_to_account_none_available">অ্যাকাউন্টগুলোর মধ্যে রেসিপি কপি করতে আগে আরেকটি অ্যাকাউন্ট যোগ করুন</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">কারণ: %1$s</string>
 	<string name="recipe_details_tabs">রেসিপিটি ট্যাবে সাজানো</string>
 	<string name="recipe_import_dialog_hint">রেসিপির URL</string>
+	<string name="recipe_import_share_no_url">শেয়ার করা অংশে কোনো ওয়েব ঠিকানা পাওয়া যায়নি</string>
 	<string name="recipe_import_dialog_invalid_url">অনুগ্রহ করে রেসিপির একটি বৈধ URL দিন</string>
 	<string name="recipe_import_dialog_positive">ইমপোর্ট করুন</string>
 	<string name="recipe_import_dialog_title">URL থেকে রেসিপি ইমপোর্ট করুন</string>

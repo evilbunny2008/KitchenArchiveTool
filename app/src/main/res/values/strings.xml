@@ -18,6 +18,7 @@
 	<string name="cooktime_top_text" translatable="false">%1$s: %2$s</string>
 	<string name="copy_ing_message">Ingredients copied to clipboard</string>
 	<string name="copy_ingredients">Copy ingredients</string>
+	<string name="share_ingredients">Share ingredients</string>
 	<string name="copy_to_account_failure">Couldn’t copy the recipe: %1$s</string>
 	<string name="copy_to_account_in_progress">Copying ‘%1$s’ to %2$s…</string>
 	<string name="copy_to_account_none_available">Add another account first to copy recipes between them</string>
@@ -140,6 +141,7 @@
 	<string name="rationale_permissions">Rationale: %1$s</string>
 	<string name="recipe_details_tabs">Recipe is organised in tabs</string>
 	<string name="recipe_import_dialog_hint">Recipe URL</string>
+	<string name="recipe_import_share_no_url">No web address found in what was shared</string>
 	<string name="recipe_import_dialog_invalid_url">Please enter a valid recipe URL</string>
 	<string name="recipe_import_dialog_positive">Import</string>
 	<string name="recipe_import_dialog_title">Import recipe from URL</string>

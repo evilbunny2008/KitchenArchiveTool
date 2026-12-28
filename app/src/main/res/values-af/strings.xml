@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">Begin ’n kooktydhouer</string>
 	<string name="copy_ing_message">Bestanddele na knipbord gekopieer</string>
 	<string name="copy_ingredients">Kopieer bestanddele</string>
+	<string name="share_ingredients">Deel bestanddele</string>
 	<string name="copy_to_account_failure">Kon nie die resep kopieer nie: %1$s</string>
 	<string name="copy_to_account_in_progress">Kopieer “%1$s” na %2$s…</string>
 	<string name="copy_to_account_none_available">Voeg eers nog ’n rekening by om resepte tussen rekeninge te kopieer</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">Rede: %1$s</string>
 	<string name="recipe_details_tabs">Die resep is in oortjies georganiseer</string>
 	<string name="recipe_import_dialog_hint">Resep-URL</string>
+	<string name="recipe_import_share_no_url">Geen webadres gevind in wat gedeel is nie</string>
 	<string name="recipe_import_dialog_invalid_url">Voer asseblief ’n geldige resep-URL in</string>
 	<string name="recipe_import_dialog_positive">Voer in</string>
 	<string name="recipe_import_dialog_title">Voer resep vanaf URL in</string>

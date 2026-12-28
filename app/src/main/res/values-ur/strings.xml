@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">کھانا پکانے کا ٹائمر شروع کریں</string>
 	<string name="copy_ing_message">اجزاء کلپ بورڈ پر کاپی ہو گئے</string>
 	<string name="copy_ingredients">اجزاء کاپی کریں</string>
+	<string name="share_ingredients">اجزاء شیئر کریں</string>
 	<string name="copy_to_account_failure">ترکیب کاپی نہیں ہو سکی: %1$s</string>
 	<string name="copy_to_account_in_progress">“%1$s” کو %2$s میں کاپی کیا جا رہا ہے…</string>
 	<string name="copy_to_account_none_available">اکاؤنٹس کے درمیان ترکیبیں کاپی کرنے کے لیے پہلے ایک اور اکاؤنٹ شامل کریں</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">وجہ: %1$s</string>
 	<string name="recipe_details_tabs">ترکیب کو ٹیبز میں ترتیب دیا گیا ہے</string>
 	<string name="recipe_import_dialog_hint">ترکیب کا URL</string>
+	<string name="recipe_import_share_no_url">شیئر کیے گئے مواد میں کوئی ویب پتہ نہیں ملا</string>
 	<string name="recipe_import_dialog_invalid_url">براہ کرم ترکیب کا درست URL درج کریں</string>
 	<string name="recipe_import_dialog_positive">درآمد کریں</string>
 	<string name="recipe_import_dialog_title">URL سے ترکیب درآمد کریں</string>

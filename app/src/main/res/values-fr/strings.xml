@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">Démarrer un minuteur de cuisson</string>
 	<string name="copy_ing_message">Ingrédients copiés dans le presse-papiers</string>
 	<string name="copy_ingredients">Copier les ingrédients</string>
+	<string name="share_ingredients">Partager les ingrédients</string>
 	<string name="copy_to_account_failure">Impossible de copier la recette : %1$s</string>
 	<string name="copy_to_account_in_progress">Copie de « %1$s » vers %2$s…</string>
 	<string name="copy_to_account_none_available">Ajoutez d’abord un autre compte pour pouvoir copier des recettes entre comptes</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">Justification : %1$s</string>
 	<string name="recipe_details_tabs">La recette est organisée en onglets</string>
 	<string name="recipe_import_dialog_hint">URL de la recette</string>
+	<string name="recipe_import_share_no_url">Aucune adresse web trouvée dans le contenu partagé</string>
 	<string name="recipe_import_dialog_invalid_url">Veuillez saisir une URL de recette valide</string>
 	<string name="recipe_import_dialog_positive">Importer</string>
 	<string name="recipe_import_dialog_title">Importer une recette depuis une URL</string>

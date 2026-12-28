@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">Qala isibali-sikhathi sokupheka</string>
 	<string name="copy_ing_message">Izithako zikopishelwe kubhodi lokunamathisela</string>
 	<string name="copy_ingredients">Kopisha izithako</string>
+	<string name="share_ingredients">Yabelana ngezithako</string>
 	<string name="copy_to_account_failure">Ayikwazanga ukukopisha iresiphi: %1$s</string>
 	<string name="copy_to_account_in_progress">Ikopisha “%1$s” iya ku-%2$s…</string>
 	<string name="copy_to_account_none_available">Engeza enye i-akhawunti kuqala ukuze ukopishe amaresiphi phakathi kwama-akhawunti</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">Isizathu: %1$s</string>
 	<string name="recipe_details_tabs">Iresiphi ihlelwe ngamathebhu</string>
 	<string name="recipe_import_dialog_hint">I-URL yeresiphi</string>
+	<string name="recipe_import_share_no_url">Alikho ikheli lewebhu elitholakele kokwabelwanayo</string>
 	<string name="recipe_import_dialog_invalid_url">Sicela ufake i-URL yeresiphi evumelekile</string>
 	<string name="recipe_import_dialog_positive">Ngenisa</string>
 	<string name="recipe_import_dialog_title">Ngenisa iresiphi ku-URL</string>

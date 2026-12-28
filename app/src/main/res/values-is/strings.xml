@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">Ræsa eldunartímamæli</string>
 	<string name="copy_ing_message">Hráefni afrituð á klemmuspjald</string>
 	<string name="copy_ingredients">Afrita hráefni</string>
+	<string name="share_ingredients">Deila hráefnum</string>
 	<string name="copy_to_account_failure">Ekki tókst að afrita uppskriftina: %1$s</string>
 	<string name="copy_to_account_in_progress">Afritar „%1$s“ á %2$s…</string>
 	<string name="copy_to_account_none_available">Bættu fyrst við öðrum aðgangi til að afrita uppskriftir á milli aðganga</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">Rökstuðningur: %1$s</string>
 	<string name="recipe_details_tabs">Uppskriftinni er skipt í flipa</string>
 	<string name="recipe_import_dialog_hint">Vefslóð uppskriftar</string>
+	<string name="recipe_import_share_no_url">Ekkert veffang fannst í því sem var deilt</string>
 	<string name="recipe_import_dialog_invalid_url">Sláðu inn gilda vefslóð uppskriftar</string>
 	<string name="recipe_import_dialog_positive">Flytja inn</string>
 	<string name="recipe_import_dialog_title">Flytja inn uppskrift af vefslóð</string>

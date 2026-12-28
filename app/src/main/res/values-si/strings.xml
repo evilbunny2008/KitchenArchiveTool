@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">ඉවුම් ටයිමරයක් අරඹන්න</string>
 	<string name="copy_ing_message">අමුද්‍රව්‍ය පසුරු පුවරුවට පිටපත් කළා</string>
 	<string name="copy_ingredients">අමුද්‍රව්‍ය පිටපත් කරන්න</string>
+	<string name="share_ingredients">අමුද්‍රව්‍ය බෙදාගන්න</string>
 	<string name="copy_to_account_failure">වට්ටෝරුව පිටපත් කළ නොහැකි විය: %1$s</string>
 	<string name="copy_to_account_in_progress">“%1$s” %2$s වෙත පිටපත් කරමින්…</string>
 	<string name="copy_to_account_none_available">ගිණුම් අතර වට්ටෝරු පිටපත් කිරීමට පළමුව තවත් ගිණුමක් එක් කරන්න</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">හේතුව: %1$s</string>
 	<string name="recipe_details_tabs">වට්ටෝරුව ටැබ්වලට බෙදා ඇත</string>
 	<string name="recipe_import_dialog_hint">වට්ටෝරුවේ URL</string>
+	<string name="recipe_import_share_no_url">බෙදාගත් දෙයෙහි වෙබ් ලිපිනයක් හමු නොවීය</string>
 	<string name="recipe_import_dialog_invalid_url">කරුණාකර වලංගු වට්ටෝරු URL එකක් ඇතුළත් කරන්න</string>
 	<string name="recipe_import_dialog_positive">ආයාත කරන්න</string>
 	<string name="recipe_import_dialog_title">URL එකකින් වට්ටෝරුව ආයාත කරන්න</string>

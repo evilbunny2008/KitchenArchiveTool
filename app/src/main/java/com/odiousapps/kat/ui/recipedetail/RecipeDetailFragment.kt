@@ -89,6 +89,11 @@ class RecipeDetailFragment : Fragment(), CookTimeClickListener, TimerClickListen
 
       val viewModelFactory = RecipeViewModelFactory(recipeId, requireActivity().application)
       viewModel = ViewModelProvider(this, viewModelFactory)[RecipeViewModel::class.java]
+      // A new ViewModel after the app was stopped in the background: take the progress back
+      // from the saved state. After a rotation the ViewModel still has it.
+      if (savedInstanceState != null && viewModel.progress.isEmpty()) {
+         viewModel.progress.restoreFrom(savedInstanceState)
+      }
       binding.lifecycleOwner = viewLifecycleOwner
 
       val parent = (activity as MainActivity?)!!
@@ -122,7 +127,7 @@ class RecipeDetailFragment : Fragment(), CookTimeClickListener, TimerClickListen
     * @param recipe current recipe data.
     */
    private fun initPager(recipe: DbRecipe, orientation: Int) {
-      adapter = ViewPagerAdapter(recipe, orientation, this)
+      adapter = ViewPagerAdapter(recipe, orientation, this, viewModel.progress)
       binding.pager.adapter = adapter
       binding.pager.offscreenPageLimit = adapter!!.itemCount
       val tabLayout = binding.tabLayout
@@ -167,6 +172,7 @@ class RecipeDetailFragment : Fragment(), CookTimeClickListener, TimerClickListen
 
    override fun onSaveInstanceState(outState: Bundle) {
       outState.putInt(KEY_CURRENT_PAGE, currentPage)
+      viewModel.progress.saveTo(outState)
       outState.putBoolean("ALARM_PLAYING", alarmPlayer.isPlaying)
       outState.putBoolean("VIBRATOR_VIBRATING", vibrator.isVibrating)
       alarmPlayer.stop()

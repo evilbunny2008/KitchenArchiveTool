@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">Käivita köögitaimer</string>
 	<string name="copy_ing_message">Koostisosad kopeeriti lõikelauale</string>
 	<string name="copy_ingredients">Kopeeri koostisosad</string>
+	<string name="share_ingredients">Jaga koostisosi</string>
 	<string name="copy_to_account_failure">Retsepti ei õnnestunud kopeerida: %1$s</string>
 	<string name="copy_to_account_in_progress">„%1$s” kopeerimine kontole %2$s…</string>
 	<string name="copy_to_account_none_available">Retseptide kopeerimiseks kontode vahel lisa esmalt teine konto</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">Põhjendus: %1$s</string>
 	<string name="recipe_details_tabs">Retsept on jaotatud vahekaartideks</string>
 	<string name="recipe_import_dialog_hint">Retsepti URL</string>
+	<string name="recipe_import_share_no_url">Jagatust ei leitud veebiaadressi</string>
 	<string name="recipe_import_dialog_invalid_url">Sisesta kehtiv retsepti URL</string>
 	<string name="recipe_import_dialog_positive">Impordi</string>
 	<string name="recipe_import_dialog_title">Impordi retsept URL-ilt</string>

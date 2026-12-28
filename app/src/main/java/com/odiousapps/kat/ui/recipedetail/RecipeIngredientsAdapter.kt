@@ -9,6 +9,7 @@ import android.annotation.SuppressLint
 import android.content.ClipData
 import android.content.ClipboardManager
 import android.content.Context
+import android.content.Intent
 import android.graphics.Paint
 import android.text.Html
 import android.view.LayoutInflater
@@ -32,18 +33,25 @@ import com.odiousapps.kat.db.model.DbIngredient
 @SuppressLint("NotifyDataSetChanged")
 class RecipeIngredientsAdapter(
    private val tabBinding: TabIngredientsBinding,
+   private val recipeName: String,
    private val baseYield: Float,
-   private val ingredients: List<DbIngredient>) :
+   private val ingredients: List<DbIngredient>,
+   private val progress: CookingProgress) :
    RecyclerView.Adapter<RecipeIngredientsAdapter.IngredientsViewHolder>() {
 
    init {
-      setYieldInput(baseYield)
-      tabBinding.yieldInput.doOnTextChanged { _, _, _, _ -> notifyDataSetChanged() }
+      setYieldInput(progress.chosenYield ?: baseYield)
+      tabBinding.yieldInput.doOnTextChanged { text, _, _, _ ->
+         text?.toString()?.toFloatOrNull()?.let { progress.chosenYield = it }
+         notifyDataSetChanged()
+      }
       tabBinding.yieldMinus.setOnClickListener { calculateYield(false) }
       tabBinding.yieldPlus.setOnClickListener { calculateYield(true) }
       tabBinding.cpIngredientsBtn.setOnClickListener {
          copy()
       }
+      tabBinding.shareIngredientsBtn.setOnClickListener { share() }
+      if (ingredients.isEmpty()) tabBinding.shareIngredientsBtn.visibility = View.GONE
       if(ingredients.isNotEmpty()) {
          tabBinding.labelNoContent.visibility = View.GONE
       }
@@ -56,7 +64,10 @@ class RecipeIngredientsAdapter(
    override fun getItemCount() = ingredients.size
 
    override fun onBindViewHolder(holder: IngredientsViewHolder, position: Int) {
-      holder.bind(scaledIngredient(ingredients[position].ingredient, highlight = true))
+      holder.bind(scaledIngredient(ingredients[position].ingredient, highlight = true),
+                  position in progress.tickedIngredients) { pos ->
+         if (!progress.tickedIngredients.remove(pos)) progress.tickedIngredients.add(pos)
+      }
    }
 
    /**
@@ -128,18 +139,26 @@ class RecipeIngredientsAdapter(
        * Binds the data to the views.
        *
        * @param ingredient Ingredient String to show in view.
+       * @param ticked whether it has been ticked off.
+       * @param onToggle records a tap at the given position, so the tick outlives this view.
        */
-      fun bind(ingredient: String) {
+      fun bind(ingredient: String, ticked: Boolean, onToggle: (Int) -> Unit) {
          @Suppress("DEPRECATION")
          binding.ingredientsItemText.text = Html.fromHtml(ingredient)
+         setStrike(ticked)
          binding.ingredientsItemText.setOnClickListener {
-            binding.ingredientsItemText.paintFlags =
-               binding.ingredientsItemText.paintFlags.xor(Paint.STRIKE_THRU_TEXT_FLAG)
+            val pos = bindingAdapterPosition
+            if (pos == RecyclerView.NO_POSITION) return@setOnClickListener
+            onToggle(pos)
+            setStrike(binding.ingredientsItemText.paintFlags and Paint.STRIKE_THRU_TEXT_FLAG == 0)
          }
-         // we must reset the flag, it seems the TextView can be reused for a different item
-         binding.ingredientsItemText.paintFlags =
-            binding.ingredientsItemText.paintFlags.and(Paint.STRIKE_THRU_TEXT_FLAG.inv())
          binding.executePendingBindings()
+      }
+
+      private fun setStrike(on: Boolean) {
+         val flags = binding.ingredientsItemText.paintFlags
+         binding.ingredientsItemText.paintFlags =
+            if (on) flags or Paint.STRIKE_THRU_TEXT_FLAG else flags and Paint.STRIKE_THRU_TEXT_FLAG.inv()
       }
 
       companion object {
@@ -197,6 +216,22 @@ class RecipeIngredientsAdapter(
       @Suppress("UsePropertyAccessSyntax")
       clipBoardManager.setPrimaryClip(clipData)
       Snackbar.make(tabBinding.ingredientsView, app.getString(R.string.copy_ing_message), Snackbar.LENGTH_SHORT).show()
+   }
+
+   /**
+    * Sends the list, for the chosen yield, through the share sheet, e.g. to Nextcloud
+    * Notes as a shopping list (upstream issue #69). Lines are a Markdown checklist,
+    * which Notes shows as tick boxes and other apps show as plain text.
+    */
+   private fun share() {
+      val list = ingredients.joinToString(separator = "\n") { "- [ ] " + scaledIngredient(it.ingredient, highlight = false) }
+      val send = Intent(Intent.ACTION_SEND).apply {
+         type = "text/plain"
+         putExtra(Intent.EXTRA_SUBJECT, recipeName)
+         putExtra(Intent.EXTRA_TEXT, "$recipeName\n\n$list")
+      }
+      val context = tabBinding.root.context
+      context.startActivity(Intent.createChooser(send, context.getString(R.string.share_ingredients)))
    }
 
    companion object {

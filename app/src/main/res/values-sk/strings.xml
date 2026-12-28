@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">Spustiť kuchynský časovač</string>
 	<string name="copy_ing_message">Ingrediencie boli skopírované do schránky</string>
 	<string name="copy_ingredients">Kopírovať ingrediencie</string>
+	<string name="share_ingredients">Zdieľať ingrediencie</string>
 	<string name="copy_to_account_failure">Recept sa nepodarilo skopírovať: %1$s</string>
 	<string name="copy_to_account_in_progress">Kopíruje sa „%1$s“ do %2$s…</string>
 	<string name="copy_to_account_none_available">Najprv pridajte ďalší účet, aby ste mohli kopírovať recepty medzi účtami</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">Odôvodnenie: %1$s</string>
 	<string name="recipe_details_tabs">Recept je rozdelený do kariet</string>
 	<string name="recipe_import_dialog_hint">URL receptu</string>
+	<string name="recipe_import_share_no_url">V zdieľanom obsahu sa nenašla žiadna webová adresa</string>
 	<string name="recipe_import_dialog_invalid_url">Zadajte platnú URL receptu</string>
 	<string name="recipe_import_dialog_positive">Importovať</string>
 	<string name="recipe_import_dialog_title">Importovať recept z URL</string>

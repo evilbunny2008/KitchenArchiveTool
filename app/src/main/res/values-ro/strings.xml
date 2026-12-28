@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">Pornește un cronometru de gătit</string>
 	<string name="copy_ing_message">Ingredientele au fost copiate în clipboard</string>
 	<string name="copy_ingredients">Copiază ingredientele</string>
+	<string name="share_ingredients">Distribuie ingredientele</string>
 	<string name="copy_to_account_failure">Rețeta nu a putut fi copiată: %1$s</string>
 	<string name="copy_to_account_in_progress">Se copiază „%1$s” în %2$s…</string>
 	<string name="copy_to_account_none_available">Adaugă mai întâi un alt cont pentru a copia rețete între conturi</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">Motivare: %1$s</string>
 	<string name="recipe_details_tabs">Rețeta este organizată pe file</string>
 	<string name="recipe_import_dialog_hint">URL-ul rețetei</string>
+	<string name="recipe_import_share_no_url">Nu s-a găsit nicio adresă web în ce s-a distribuit</string>
 	<string name="recipe_import_dialog_invalid_url">Introdu un URL de rețetă valid</string>
 	<string name="recipe_import_dialog_positive">Importă</string>
 	<string name="recipe_import_dialog_title">Importă o rețetă dintr-un URL</string>

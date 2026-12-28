@@ -24,6 +24,9 @@ class RecipeViewModel(id: Long, application: Application) :
    private val repository = DbRecipeRepository.getInstance(application)
    val recipe: LiveData<DbRecipe?> = repository.getRecipe(id)
 
+   // ticked ingredients and steps, and the chosen yield (see CookingProgress)
+   val progress = CookingProgress()
+
    // cooktimer
    internal var total: Long? = null // total milliseconds
 

@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">የማብሰያ ሰዓት ቆጣሪ ጀምር</string>
 	<string name="copy_ing_message">ግብዓቶቹ ወደ ቅንጥብ ሰሌዳ ተቀድተዋል</string>
 	<string name="copy_ingredients">ግብዓቶችን ቅዳ</string>
+	<string name="share_ingredients">ንጥረ ነገሮችን አጋራ</string>
 	<string name="copy_to_account_failure">የምግብ አሰራሩን መቅዳት አልተቻለም፦ %1$s</string>
 	<string name="copy_to_account_in_progress">“%1$s” ወደ %2$s በመቅዳት ላይ…</string>
 	<string name="copy_to_account_none_available">በመለያዎች መካከል የምግብ አሰራሮችን ለመቅዳት መጀመሪያ ሌላ መለያ ያክሉ</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">ምክንያት፦ %1$s</string>
 	<string name="recipe_details_tabs">የምግብ አሰራሩ በትሮች ተደራጅቷል</string>
 	<string name="recipe_import_dialog_hint">የምግብ አሰራር URL</string>
+	<string name="recipe_import_share_no_url">በተጋራው ውስጥ የድር አድራሻ አልተገኘም</string>
 	<string name="recipe_import_dialog_invalid_url">እባክዎ የሚሰራ የምግብ አሰራር URL ያስገቡ</string>
 	<string name="recipe_import_dialog_positive">አስመጣ</string>
 	<string name="recipe_import_dialog_title">የምግብ አሰራር ከURL አስመጣ</string>

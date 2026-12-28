@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">कुकिंग टाइमर शुरू करें</string>
 	<string name="copy_ing_message">सामग्री क्लिपबोर्ड पर कॉपी हो गई</string>
 	<string name="copy_ingredients">सामग्री कॉपी करें</string>
+	<string name="share_ingredients">सामग्री शेयर करें</string>
 	<string name="copy_to_account_failure">रेसिपी कॉपी नहीं हो सकी: %1$s</string>
 	<string name="copy_to_account_in_progress">“%1$s” को %2$s में कॉपी किया जा रहा है…</string>
 	<string name="copy_to_account_none_available">खातों के बीच रेसिपी कॉपी करने के लिए पहले एक और खाता जोड़ें</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">कारण: %1$s</string>
 	<string name="recipe_details_tabs">रेसिपी टैब में व्यवस्थित है</string>
 	<string name="recipe_import_dialog_hint">रेसिपी का URL</string>
+	<string name="recipe_import_share_no_url">शेयर की गई सामग्री में कोई वेब पता नहीं मिला</string>
 	<string name="recipe_import_dialog_invalid_url">कृपया रेसिपी का मान्य URL डालें</string>
 	<string name="recipe_import_dialog_positive">इंपोर्ट करें</string>
 	<string name="recipe_import_dialog_title">URL से रेसिपी इंपोर्ट करें</string>

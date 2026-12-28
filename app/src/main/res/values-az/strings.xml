@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">Mətbəx taymerini işə sal</string>
 	<string name="copy_ing_message">İnqrediyentlər mübadilə buferinə kopyalandı</string>
 	<string name="copy_ingredients">İnqrediyentləri kopyala</string>
+	<string name="share_ingredients">İnqrediyentləri paylaş</string>
 	<string name="copy_to_account_failure">Resepti kopyalamaq mümkün olmadı: %1$s</string>
 	<string name="copy_to_account_in_progress">“%1$s” %2$s hesabına kopyalanır…</string>
 	<string name="copy_to_account_none_available">Reseptləri hesablar arasında kopyalamaq üçün əvvəlcə başqa hesab əlavə edin</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">Əsaslandırma: %1$s</string>
 	<string name="recipe_details_tabs">Resept tablara bölünüb</string>
 	<string name="recipe_import_dialog_hint">Resept URL-i</string>
+	<string name="recipe_import_share_no_url">Paylaşılanda veb ünvan tapılmadı</string>
 	<string name="recipe_import_dialog_invalid_url">Etibarlı resept URL-i daxil edin</string>
 	<string name="recipe_import_dialog_positive">İdxal et</string>
 	<string name="recipe_import_dialog_title">URL-dən resept idxal et</string>

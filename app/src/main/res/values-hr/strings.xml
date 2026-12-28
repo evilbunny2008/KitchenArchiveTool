@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">Pokreni kuhinjski mjerač vremena</string>
 	<string name="copy_ing_message">Sastojci su kopirani u međuspremnik</string>
 	<string name="copy_ingredients">Kopiraj sastojke</string>
+	<string name="share_ingredients">Podijeli sastojke</string>
 	<string name="copy_to_account_failure">Kopiranje recepta nije uspjelo: %1$s</string>
 	<string name="copy_to_account_in_progress">Kopiranje „%1$s” na %2$s…</string>
 	<string name="copy_to_account_none_available">Najprije dodajte još jedan račun kako biste mogli kopirati recepte između računa</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">Obrazloženje: %1$s</string>
 	<string name="recipe_details_tabs">Recept je podijeljen u kartice</string>
 	<string name="recipe_import_dialog_hint">URL recepta</string>
+	<string name="recipe_import_share_no_url">U podijeljenom sadržaju nije pronađena web adresa</string>
 	<string name="recipe_import_dialog_invalid_url">Unesite valjani URL recepta</string>
 	<string name="recipe_import_dialog_positive">Uvezi</string>
 	<string name="recipe_import_dialog_title">Uvezi recept s URL-a</string>

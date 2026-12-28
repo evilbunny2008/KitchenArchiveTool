@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">Inicia un temporitzador de cuina</string>
 	<string name="copy_ing_message">Ingredients copiats al porta-retalls</string>
 	<string name="copy_ingredients">Copia els ingredients</string>
+	<string name="share_ingredients">Comparteix els ingredients</string>
 	<string name="copy_to_account_failure">No s’ha pogut copiar la recepta: %1$s</string>
 	<string name="copy_to_account_in_progress">S’està copiant «%1$s» a %2$s…</string>
 	<string name="copy_to_account_none_available">Afegeix primer un altre compte per poder copiar receptes entre comptes</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">Justificació: %1$s</string>
 	<string name="recipe_details_tabs">La recepta està organitzada en pestanyes</string>
 	<string name="recipe_import_dialog_hint">URL de la recepta</string>
+	<string name="recipe_import_share_no_url">No s\'ha trobat cap adreça web en el que s\'ha compartit</string>
 	<string name="recipe_import_dialog_invalid_url">Introdueix un URL de recepta vàlid</string>
 	<string name="recipe_import_dialog_positive">Importa</string>
 	<string name="recipe_import_dialog_title">Importa una recepta des d’un URL</string>

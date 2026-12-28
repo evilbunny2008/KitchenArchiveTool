@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">स्वयंपाकाचा टायमर सुरू करा</string>
 	<string name="copy_ing_message">साहित्य क्लिपबोर्डवर कॉपी केले</string>
 	<string name="copy_ingredients">साहित्य कॉपी करा</string>
+	<string name="share_ingredients">साहित्य शेअर करा</string>
 	<string name="copy_to_account_failure">पाककृती कॉपी करता आली नाही: %1$s</string>
 	<string name="copy_to_account_in_progress">“%1$s” %2$s मध्ये कॉपी करत आहे…</string>
 	<string name="copy_to_account_none_available">खात्यांदरम्यान पाककृती कॉपी करण्यासाठी आधी आणखी एक खाते जोडा</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">कारण: %1$s</string>
 	<string name="recipe_details_tabs">पाककृती टॅबमध्ये मांडलेली आहे</string>
 	<string name="recipe_import_dialog_hint">पाककृतीची URL</string>
+	<string name="recipe_import_share_no_url">शेअर केलेल्या मजकुरात कोणताही वेब पत्ता सापडला नाही</string>
 	<string name="recipe_import_dialog_invalid_url">कृपया पाककृतीची वैध URL टाका</string>
 	<string name="recipe_import_dialog_positive">आयात करा</string>
 	<string name="recipe_import_dialog_title">URL वरून पाककृती आयात करा</string>

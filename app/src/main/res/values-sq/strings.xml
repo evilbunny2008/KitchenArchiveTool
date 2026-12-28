@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">Nis një kohëmatës gatimi</string>
 	<string name="copy_ing_message">Përbërësit u kopjuan në kujtesën e fragmenteve</string>
 	<string name="copy_ingredients">Kopjo përbërësit</string>
+	<string name="share_ingredients">Ndaj përbërësit</string>
 	<string name="copy_to_account_failure">Receta nuk u kopjua dot: %1$s</string>
 	<string name="copy_to_account_in_progress">Po kopjohet “%1$s” te %2$s…</string>
 	<string name="copy_to_account_none_available">Shto fillimisht një llogari tjetër për të kopjuar receta mes llogarive</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">Arsyetimi: %1$s</string>
 	<string name="recipe_details_tabs">Receta është e organizuar në skeda</string>
 	<string name="recipe_import_dialog_hint">URL-ja e recetës</string>
+	<string name="recipe_import_share_no_url">Nuk u gjet asnjë adresë uebi në atë që u nda</string>
 	<string name="recipe_import_dialog_invalid_url">Fut një URL të vlefshme recete</string>
 	<string name="recipe_import_dialog_positive">Importo</string>
 	<string name="recipe_import_dialog_title">Importo recetë nga URL</string>

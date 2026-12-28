@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">Starta en matlagningstimer</string>
 	<string name="copy_ing_message">Ingredienserna har kopierats till urklipp</string>
 	<string name="copy_ingredients">Kopiera ingredienser</string>
+	<string name="share_ingredients">Dela ingredienser</string>
 	<string name="copy_to_account_failure">Det gick inte att kopiera receptet: %1$s</string>
 	<string name="copy_to_account_in_progress">Kopierar ”%1$s” till %2$s…</string>
 	<string name="copy_to_account_none_available">Lägg först till ett annat konto för att kopiera recept mellan konton</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">Motivering: %1$s</string>
 	<string name="recipe_details_tabs">Receptet är uppdelat i flikar</string>
 	<string name="recipe_import_dialog_hint">Receptets URL</string>
+	<string name="recipe_import_share_no_url">Ingen webbadress hittades i det som delades</string>
 	<string name="recipe_import_dialog_invalid_url">Ange en giltig recept-URL</string>
 	<string name="recipe_import_dialog_positive">Importera</string>
 	<string name="recipe_import_dialog_title">Importera recept från URL</string>

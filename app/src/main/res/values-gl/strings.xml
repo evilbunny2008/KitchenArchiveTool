@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">Iniciar un temporizador de cociña</string>
 	<string name="copy_ing_message">Ingredientes copiados no portapapeis</string>
 	<string name="copy_ingredients">Copiar ingredientes</string>
+	<string name="share_ingredients">Compartir ingredientes</string>
 	<string name="copy_to_account_failure">Non se puido copiar a receita: %1$s</string>
 	<string name="copy_to_account_in_progress">Copiando «%1$s» en %2$s…</string>
 	<string name="copy_to_account_none_available">Engade primeiro outra conta para poder copiar receitas entre contas</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">Motivo: %1$s</string>
 	<string name="recipe_details_tabs">A receita está organizada en lapelas</string>
 	<string name="recipe_import_dialog_hint">URL da receita</string>
+	<string name="recipe_import_share_no_url">Non se atopou ningún enderezo web no compartido</string>
 	<string name="recipe_import_dialog_invalid_url">Introduce un URL de receita válido</string>
 	<string name="recipe_import_dialog_positive">Importar</string>
 	<string name="recipe_import_dialog_title">Importar receita dun URL</string>

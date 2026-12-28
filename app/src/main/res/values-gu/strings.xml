@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">રસોઈ ટાઇમર શરૂ કરો</string>
 	<string name="copy_ing_message">સામગ્રી ક્લિપબોર્ડ પર કૉપિ થઈ</string>
 	<string name="copy_ingredients">સામગ્રી કૉપિ કરો</string>
+	<string name="share_ingredients">સામગ્રી શેર કરો</string>
 	<string name="copy_to_account_failure">રેસિપી કૉપિ થઈ શકી નહીં: %1$s</string>
 	<string name="copy_to_account_in_progress">“%1$s” ને %2$s માં કૉપિ કરી રહ્યાં છીએ…</string>
 	<string name="copy_to_account_none_available">એકાઉન્ટ વચ્ચે રેસિપી કૉપિ કરવા માટે પહેલાં બીજું એકાઉન્ટ ઉમેરો</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">કારણ: %1$s</string>
 	<string name="recipe_details_tabs">રેસિપી ટૅબમાં ગોઠવાયેલી છે</string>
 	<string name="recipe_import_dialog_hint">રેસિપીનું URL</string>
+	<string name="recipe_import_share_no_url">શેર કરેલામાં કોઈ વેબ સરનામું મળ્યું નહીં</string>
 	<string name="recipe_import_dialog_invalid_url">કૃપા કરીને રેસિપીનું માન્ય URL દાખલ કરો</string>
 	<string name="recipe_import_dialog_positive">આયાત કરો</string>
 	<string name="recipe_import_dialog_title">URL પરથી રેસિપી આયાત કરો</string>

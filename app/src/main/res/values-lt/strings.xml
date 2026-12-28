@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">Paleisti virtuvės laikmatį</string>
 	<string name="copy_ing_message">Ingredientai nukopijuoti į iškarpinę</string>
 	<string name="copy_ingredients">Kopijuoti ingredientus</string>
+	<string name="share_ingredients">Bendrinti ingredientus</string>
 	<string name="copy_to_account_failure">Nepavyko nukopijuoti recepto: %1$s</string>
 	<string name="copy_to_account_in_progress">Kopijuojama „%1$s“ į %2$s…</string>
 	<string name="copy_to_account_none_available">Pirmiausia pridėkite kitą paskyrą, kad galėtumėte kopijuoti receptus tarp paskyrų</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">Pagrindimas: %1$s</string>
 	<string name="recipe_details_tabs">Receptas suskirstytas į skirtukus</string>
 	<string name="recipe_import_dialog_hint">Recepto URL</string>
+	<string name="recipe_import_share_no_url">Bendrintame turinyje nerastas joks žiniatinklio adresas</string>
 	<string name="recipe_import_dialog_invalid_url">Įveskite tinkamą recepto URL</string>
 	<string name="recipe_import_dialog_positive">Importuoti</string>
 	<string name="recipe_import_dialog_title">Importuoti receptą iš URL</string>

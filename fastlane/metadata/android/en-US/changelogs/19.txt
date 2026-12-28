@@ -1,0 +1,3 @@
+• Rotating the screen or scrolling no longer loses ticked ingredients and steps, or the chosen yield
+• Share a recipe link from your browser to KAT to import it
+• Share the ingredients, for the chosen yield, to another app such as Nextcloud Notes

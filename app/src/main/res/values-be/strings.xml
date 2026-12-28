@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">Запусціць кухонны таймер</string>
 	<string name="copy_ing_message">Інгрэдыенты скапіраваны ў буфер абмену</string>
 	<string name="copy_ingredients">Капіраваць інгрэдыенты</string>
+	<string name="share_ingredients">Падзяліцца інгрэдыентамі</string>
 	<string name="copy_to_account_failure">Не ўдалося скапіраваць рэцэпт: %1$s</string>
 	<string name="copy_to_account_in_progress">Капіраванне «%1$s» у %2$s…</string>
 	<string name="copy_to_account_none_available">Спачатку дадайце яшчэ адзін уліковы запіс, каб капіраваць рэцэпты паміж імі</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">Абгрунтаванне: %1$s</string>
 	<string name="recipe_details_tabs">Рэцэпт падзелены на ўкладкі</string>
 	<string name="recipe_import_dialog_hint">URL рэцэпта</string>
+	<string name="recipe_import_share_no_url">У тым, чым падзяліліся, не знойдзена вэб-адраса</string>
 	<string name="recipe_import_dialog_invalid_url">Увядзіце правільны URL рэцэпта</string>
 	<string name="recipe_import_dialog_positive">Імпартаваць</string>
 	<string name="recipe_import_dialog_title">Імпарт рэцэпта па URL</string>

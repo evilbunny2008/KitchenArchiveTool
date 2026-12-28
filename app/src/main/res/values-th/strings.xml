@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">เริ่มตัวจับเวลาทำอาหาร</string>
 	<string name="copy_ing_message">คัดลอกวัตถุดิบไปยังคลิปบอร์ดแล้ว</string>
 	<string name="copy_ingredients">คัดลอกวัตถุดิบ</string>
+	<string name="share_ingredients">แชร์วัตถุดิบ</string>
 	<string name="copy_to_account_failure">คัดลอกสูตรอาหารไม่ได้: %1$s</string>
 	<string name="copy_to_account_in_progress">กำลังคัดลอก “%1$s” ไปยัง %2$s…</string>
 	<string name="copy_to_account_none_available">เพิ่มบัญชีอื่นก่อนเพื่อคัดลอกสูตรอาหารระหว่างบัญชี</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">เหตุผล: %1$s</string>
 	<string name="recipe_details_tabs">สูตรอาหารแบ่งเป็นแท็บ</string>
 	<string name="recipe_import_dialog_hint">URL ของสูตรอาหาร</string>
+	<string name="recipe_import_share_no_url">ไม่พบที่อยู่เว็บในสิ่งที่แชร์</string>
 	<string name="recipe_import_dialog_invalid_url">โปรดป้อน URL ของสูตรอาหารที่ถูกต้อง</string>
 	<string name="recipe_import_dialog_positive">นำเข้า</string>
 	<string name="recipe_import_dialog_title">นำเข้าสูตรอาหารจาก URL</string>

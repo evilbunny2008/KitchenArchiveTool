@@ -148,7 +148,7 @@ class LoginActivity : AppCompatActivity() {
          if (!PreferenceData.getInstance().isSyncServiceEnabledSync()) {
             val allowStorageAccess: Int = checkCallingOrSelfPermission(Manifest.permission.READ_EXTERNAL_STORAGE)
             if (allowStorageAccess == PackageManager.PERMISSION_GRANTED) {
-               val main = Intent(this@LoginActivity, MainActivity::class.java)
+               val main = mainIntent()
                startActivity(main)
                finish()
             } else {
@@ -159,7 +159,7 @@ class LoginActivity : AppCompatActivity() {
                ).show()
             }
          } else {
-            val main = Intent(this@LoginActivity, MainActivity::class.java)
+            val main = mainIntent()
             startActivity(main)
             finish()
          }
@@ -353,8 +353,18 @@ class LoginActivity : AppCompatActivity() {
       }
    }
 
+   /**
+    * Opens the recipe list, passing on text shared to KAT from another app (see the SEND
+    * filter in the manifest) so MainActivity can offer to import the link in it.
+    */
+   private fun mainIntent(): Intent = Intent(this, MainActivity::class.java).apply {
+      if (intent?.action == Intent.ACTION_SEND) {
+         intent.getStringExtra(Intent.EXTRA_TEXT)?.let { putExtra(MainActivity.EXTRA_SHARED_TEXT, it) }
+      }
+   }
+
    private fun startMain() {
-      val main = Intent(this, MainActivity::class.java)
+      val main = mainIntent()
       startActivity(main)
       finish()
    }

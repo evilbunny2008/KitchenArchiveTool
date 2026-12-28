@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">ເລີ່ມໂຕຈັບເວລາແຕ່ງອາຫານ</string>
 	<string name="copy_ing_message">ສຳເນົາສ່ວນປະກອບໄປໃສ່ຄລິບບອດແລ້ວ</string>
 	<string name="copy_ingredients">ສຳເນົາສ່ວນປະກອບ</string>
+	<string name="share_ingredients">ແບ່ງປັນສ່ວນປະສົມ</string>
 	<string name="copy_to_account_failure">ບໍ່ສາມາດສຳເນົາສູດອາຫານໄດ້: %1$s</string>
 	<string name="copy_to_account_in_progress">ກຳລັງສຳເນົາ “%1$s” ໄປໃສ່ %2$s…</string>
 	<string name="copy_to_account_none_available">ເພີ່ມບັນຊີອື່ນກ່ອນ ເພື່ອສຳເນົາສູດອາຫານລະຫວ່າງບັນຊີ</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">ເຫດຜົນ: %1$s</string>
 	<string name="recipe_details_tabs">ສູດອາຫານແບ່ງເປັນແຖບ</string>
 	<string name="recipe_import_dialog_hint">URL ຂອງສູດອາຫານ</string>
+	<string name="recipe_import_share_no_url">ບໍ່ພົບທີ່ຢູ່ເວັບໃນສິ່ງທີ່ແບ່ງປັນ</string>
 	<string name="recipe_import_dialog_invalid_url">ກະລຸນາປ້ອນ URL ຂອງສູດອາຫານທີ່ຖືກຕ້ອງ</string>
 	<string name="recipe_import_dialog_positive">ນຳເຂົ້າ</string>
 	<string name="recipe_import_dialog_title">ນຳເຂົ້າສູດອາຫານຈາກ URL</string>

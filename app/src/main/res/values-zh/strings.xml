@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">啟動烹飪計時器</string>
 	<string name="copy_ing_message">已將食材複製到剪貼簿</string>
 	<string name="copy_ingredients">複製食材</string>
+	<string name="share_ingredients">分享食材</string>
 	<string name="copy_to_account_failure">無法複製食譜：%1$s</string>
 	<string name="copy_to_account_in_progress">正在將「%1$s」複製到 %2$s…</string>
 	<string name="copy_to_account_none_available">請先新增另一個帳戶，才能在帳戶之間複製食譜</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">理由：%1$s</string>
 	<string name="recipe_details_tabs">食譜以分頁整理</string>
 	<string name="recipe_import_dialog_hint">食譜網址</string>
+	<string name="recipe_import_share_no_url">分享的內容中找不到網址</string>
 	<string name="recipe_import_dialog_invalid_url">請輸入有效的食譜網址</string>
 	<string name="recipe_import_dialog_positive">匯入</string>
 	<string name="recipe_import_dialog_title">從網址匯入食譜</string>

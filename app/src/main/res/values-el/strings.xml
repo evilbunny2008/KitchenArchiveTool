@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">Έναρξη χρονομέτρου μαγειρέματος</string>
 	<string name="copy_ing_message">Τα υλικά αντιγράφηκαν στο πρόχειρο</string>
 	<string name="copy_ingredients">Αντιγραφή υλικών</string>
+	<string name="share_ingredients">Κοινοποίηση υλικών</string>
 	<string name="copy_to_account_failure">Δεν ήταν δυνατή η αντιγραφή της συνταγής: %1$s</string>
 	<string name="copy_to_account_in_progress">Αντιγραφή «%1$s» στο %2$s…</string>
 	<string name="copy_to_account_none_available">Προσθέστε πρώτα άλλον έναν λογαριασμό για να αντιγράφετε συνταγές μεταξύ λογαριασμών</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">Αιτιολόγηση: %1$s</string>
 	<string name="recipe_details_tabs">Η συνταγή είναι οργανωμένη σε καρτέλες</string>
 	<string name="recipe_import_dialog_hint">URL συνταγής</string>
+	<string name="recipe_import_share_no_url">Δεν βρέθηκε διεύθυνση ιστού σε αυτό που κοινοποιήθηκε</string>
 	<string name="recipe_import_dialog_invalid_url">Εισαγάγετε ένα έγκυρο URL συνταγής</string>
 	<string name="recipe_import_dialog_positive">Εισαγωγή</string>
 	<string name="recipe_import_dialog_title">Εισαγωγή συνταγής από URL</string>

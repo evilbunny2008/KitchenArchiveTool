@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">요리 타이머 시작</string>
 	<string name="copy_ing_message">재료를 클립보드에 복사했습니다</string>
 	<string name="copy_ingredients">재료 복사</string>
+	<string name="share_ingredients">재료 공유</string>
 	<string name="copy_to_account_failure">레시피를 복사하지 못했습니다: %1$s</string>
 	<string name="copy_to_account_in_progress">‘%1$s’을(를) %2$s(으)로 복사하는 중…</string>
 	<string name="copy_to_account_none_available">계정 간에 레시피를 복사하려면 먼저 다른 계정을 추가하세요</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">사유: %1$s</string>
 	<string name="recipe_details_tabs">레시피가 탭으로 구성되어 있습니다</string>
 	<string name="recipe_import_dialog_hint">레시피 URL</string>
+	<string name="recipe_import_share_no_url">공유된 내용에서 웹 주소를 찾을 수 없습니다</string>
 	<string name="recipe_import_dialog_invalid_url">올바른 레시피 URL을 입력하세요</string>
 	<string name="recipe_import_dialog_positive">가져오기</string>
 	<string name="recipe_import_dialog_title">URL에서 레시피 가져오기</string>

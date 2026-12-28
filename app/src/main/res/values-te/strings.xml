@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">వంట టైమర్‌ను ప్రారంభించండి</string>
 	<string name="copy_ing_message">పదార్థాలు క్లిప్‌బోర్డ్‌కు కాపీ అయ్యాయి</string>
 	<string name="copy_ingredients">పదార్థాలను కాపీ చేయండి</string>
+	<string name="share_ingredients">పదార్థాలను షేర్ చేయండి</string>
 	<string name="copy_to_account_failure">వంటకాన్ని కాపీ చేయడం సాధ్యపడలేదు: %1$s</string>
 	<string name="copy_to_account_in_progress">“%1$s”ని %2$sకు కాపీ చేస్తోంది…</string>
 	<string name="copy_to_account_none_available">ఖాతాల మధ్య వంటకాలను కాపీ చేయడానికి ముందుగా మరో ఖాతాను జోడించండి</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">కారణం: %1$s</string>
 	<string name="recipe_details_tabs">వంటకం ట్యాబ్‌లుగా విభజించబడింది</string>
 	<string name="recipe_import_dialog_hint">వంటకం URL</string>
+	<string name="recipe_import_share_no_url">షేర్ చేసినదానిలో వెబ్ చిరునామా కనుగొనబడలేదు</string>
 	<string name="recipe_import_dialog_invalid_url">దయచేసి చెల్లుబాటు అయ్యే వంటకం URLను నమోదు చేయండి</string>
 	<string name="recipe_import_dialog_positive">దిగుమతి చేయండి</string>
 	<string name="recipe_import_dialog_title">URL నుండి వంటకాన్ని దిగుమతి చేయండి</string>

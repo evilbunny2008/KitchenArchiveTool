@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">சமையல் டைமரைத் தொடங்கு</string>
 	<string name="copy_ing_message">தேவையான பொருட்கள் கிளிப்போர்டுக்கு நகலெடுக்கப்பட்டன</string>
 	<string name="copy_ingredients">பொருட்களை நகலெடு</string>
+	<string name="share_ingredients">பொருட்களைப் பகிர்</string>
 	<string name="copy_to_account_failure">செய்முறையை நகலெடுக்க முடியவில்லை: %1$s</string>
 	<string name="copy_to_account_in_progress">“%1$s” என்பதை %2$s கணக்கிற்கு நகலெடுக்கிறது…</string>
 	<string name="copy_to_account_none_available">கணக்குகளுக்கு இடையே செய்முறைகளை நகலெடுக்க முதலில் மற்றொரு கணக்கைச் சேர்க்கவும்</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">காரணம்: %1$s</string>
 	<string name="recipe_details_tabs">செய்முறை தாவல்களாகப் பிரிக்கப்பட்டுள்ளது</string>
 	<string name="recipe_import_dialog_hint">செய்முறை URL</string>
+	<string name="recipe_import_share_no_url">பகிர்ந்ததில் இணைய முகவரி எதுவும் கிடைக்கவில்லை</string>
 	<string name="recipe_import_dialog_invalid_url">சரியான செய்முறை URL ஐ உள்ளிடவும்</string>
 	<string name="recipe_import_dialog_positive">இறக்குமதி செய்</string>
 	<string name="recipe_import_dialog_title">URL இலிருந்து செய்முறையை இறக்குமதி செய்</string>

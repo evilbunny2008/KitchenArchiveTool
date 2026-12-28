@@ -80,6 +80,19 @@ class MainActivity : AppCompatActivity(), AccountSwitcherBottomSheet.AccountSwit
 
    companion object {
       const val THEME_PREFERENCE_DEFAULT = 2
+
+      /** Text shared to KAT from another app, passed on by LoginActivity. */
+      const val EXTRA_SHARED_TEXT = "com.odiousapps.kat.SHARED_TEXT"
+
+      /** The first web address in shared text: browsers often send "Page title https://...". */
+      fun findSharedUrl(text: String): String? {
+         val matcher = Patterns.WEB_URL.matcher(text)
+         while (matcher.find()) {
+            val url = matcher.group()
+            if (url.startsWith("http://", ignoreCase = true) || url.startsWith("https://", ignoreCase = true)) return url
+         }
+         return null
+      }
    }
 
    private lateinit var binding: ActivityMainBinding
@@ -326,10 +339,12 @@ class MainActivity : AppCompatActivity(), AccountSwitcherBottomSheet.AccountSwit
    // storing that password encrypted on-device. None of that is needed
    // anymore now that the upload happens here instead.
 
-   private fun showImportRecipeDialog() {
+   private fun showImportRecipeDialog(sharedUrl: String? = null) {
       val recipeUrlEditText = EditText(this).apply {
          hint = getString(R.string.recipe_import_dialog_hint)
          inputType = InputType.TYPE_CLASS_TEXT or InputType.TYPE_TEXT_VARIATION_URI
+         // From a share: filled in, but still confirmed with Import before anything is uploaded.
+         sharedUrl?.let { setText(it) }
       }
 
       // Plain EditText has no built-in margin from a dialog's edges;
@@ -488,6 +503,16 @@ class MainActivity : AppCompatActivity(), AccountSwitcherBottomSheet.AccountSwit
     * @param intent incoming intent.
     */
    private fun handleIntent(intent: Intent?) {
+      intent?.getStringExtra(EXTRA_SHARED_TEXT)?.let { shared ->
+         // Handled once: the activity is recreated with the same intent on rotation.
+         intent.removeExtra(EXTRA_SHARED_TEXT)
+         val url = findSharedUrl(shared)
+         if (url != null) {
+            showImportRecipeDialog(url)
+         } else {
+            Toast.makeText(this, R.string.recipe_import_share_no_url, Toast.LENGTH_LONG).show()
+         }
+      }
       if (Intent.ACTION_SEARCH == intent?.action) {
          val query = intent.getStringExtra(SearchManager.QUERY)
          if (query != null) {

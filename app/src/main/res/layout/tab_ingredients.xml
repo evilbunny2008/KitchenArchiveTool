@@ -96,6 +96,8 @@
             android:id="@+id/ingredientsView"
             android:layout_width="match_parent"
             android:layout_height="0dp"
+            android:clipToPadding="false"
+            android:paddingBottom="160dp"
             android:orientation="vertical"
             app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
             app:layout_constraintBottom_toBottomOf="parent"
@@ -114,6 +116,19 @@
             android:contentDescription="@string/copy_ingredients"
             android:src="@drawable/ic_content_copy"
             app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:tint="@color/textColorLight" />
+
+      <!-- Sends the list (for the chosen yield) to another app, e.g. Nextcloud Notes as a shopping list -->
+      <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:id="@+id/shareIngredientsBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/btn_cpin_margin_end"
+            android:layout_marginBottom="16dp"
+            android:contentDescription="@string/share_ingredients"
+            android:src="@drawable/ic_share"
+            app:layout_constraintBottom_toTopOf="@id/cpIngredientsBtn"
             app:layout_constraintEnd_toEndOf="parent"
             app:tint="@color/textColorLight" />
 

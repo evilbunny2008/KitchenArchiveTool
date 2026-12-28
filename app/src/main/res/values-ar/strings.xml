@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">بدء مؤقت الطهي</string>
 	<string name="copy_ing_message">تم نسخ المكونات إلى الحافظة</string>
 	<string name="copy_ingredients">نسخ المكونات</string>
+	<string name="share_ingredients">مشاركة المكونات</string>
 	<string name="copy_to_account_failure">تعذّر نسخ الوصفة: %1$s</string>
 	<string name="copy_to_account_in_progress">جارٍ نسخ «%1$s» إلى %2$s…</string>
 	<string name="copy_to_account_none_available">أضف حسابًا آخر أولًا لنسخ الوصفات بين الحسابات</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">السبب: %1$s</string>
 	<string name="recipe_details_tabs">الوصفة مقسّمة إلى علامات تبويب</string>
 	<string name="recipe_import_dialog_hint">عنوان URL للوصفة</string>
+	<string name="recipe_import_share_no_url">لم يُعثر على عنوان ويب فيما تمت مشاركته</string>
 	<string name="recipe_import_dialog_invalid_url">يُرجى إدخال عنوان URL صالح للوصفة</string>
 	<string name="recipe_import_dialog_positive">استيراد</string>
 	<string name="recipe_import_dialog_title">استيراد وصفة من عنوان URL</string>

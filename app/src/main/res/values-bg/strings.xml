@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">Стартиране на кухненски таймер</string>
 	<string name="copy_ing_message">Съставките са копирани в буфера</string>
 	<string name="copy_ingredients">Копиране на съставките</string>
+	<string name="share_ingredients">Споделяне на съставките</string>
 	<string name="copy_to_account_failure">Рецептата не можа да бъде копирана: %1$s</string>
 	<string name="copy_to_account_in_progress">Копиране на „%1$s“ в %2$s…</string>
 	<string name="copy_to_account_none_available">Първо добавете още един профил, за да копирате рецепти между профилите</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">Обосновка: %1$s</string>
 	<string name="recipe_details_tabs">Рецептата е разделена на раздели</string>
 	<string name="recipe_import_dialog_hint">URL на рецептата</string>
+	<string name="recipe_import_share_no_url">В споделеното не е намерен уеб адрес</string>
 	<string name="recipe_import_dialog_invalid_url">Въведете валиден URL на рецепта</string>
 	<string name="recipe_import_dialog_positive">Импортиране</string>
 	<string name="recipe_import_dialog_title">Импортиране на рецепта от URL</string>

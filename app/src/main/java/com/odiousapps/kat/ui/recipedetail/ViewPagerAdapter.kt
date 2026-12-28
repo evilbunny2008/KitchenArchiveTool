@@ -25,7 +25,8 @@ import com.odiousapps.kat.db.model.DbRecipe
  * @version 1.8, 24.07.21
  */
 class ViewPagerAdapter(private val recipe: DbRecipe, private val orientation: Int,
-                       private val cookTimeClickListener: CookTimeClickListener) :
+                       private val cookTimeClickListener: CookTimeClickListener,
+                       private val progress: CookingProgress) :
    RecyclerView.Adapter<RecyclerView.ViewHolder>() {
    companion object {
       const val TYPE_INFO = 0
@@ -66,15 +67,15 @@ class ViewPagerAdapter(private val recipe: DbRecipe, private val orientation: In
          }
          TYPE_INGREDIENTS -> {
             val viewHolder = holder as IngredientsViewHolder
-            viewHolder.bind(recipe)
+            viewHolder.bind(recipe, progress)
          }
          TYPE_INSTRUCTIONS -> {
             val viewHolder = holder as InstructionsViewHolder
-            viewHolder.bind(recipe)
+            viewHolder.bind(recipe, progress)
          }
          TYPE_INGRED_AND_INSTRUCT -> {
             val viewHolder = holder as IngredientsAndInstructionsViewHolder
-            viewHolder.bind(recipe)
+            viewHolder.bind(recipe, progress)
          }
       }
    }
@@ -115,9 +116,9 @@ class ViewPagerAdapter(private val recipe: DbRecipe, private val orientation: In
        *
        * @param recipe Recipe data.
        */
-      fun bind(recipe: DbRecipe) {
+      fun bind(recipe: DbRecipe, progress: CookingProgress) {
          binding.ingredientsView.adapter =
-            RecipeIngredientsAdapter(binding, getYield(recipe), recipe.recipeIngredient ?: emptyList())
+            RecipeIngredientsAdapter(binding, recipe.recipeCore.name, getYield(recipe), recipe.recipeIngredient ?: emptyList(), progress)
          binding.executePendingBindings()
       }
 
@@ -137,8 +138,8 @@ class ViewPagerAdapter(private val recipe: DbRecipe, private val orientation: In
        *
        * @param recipe Recipe data.
        */
-      fun bind(recipe: DbRecipe) {
-         binding.instructionsView.adapter = RecipeInstructionsAdapter(recipe.recipeInstructions ?: emptyList())
+      fun bind(recipe: DbRecipe, progress: CookingProgress) {
+         binding.instructionsView.adapter = RecipeInstructionsAdapter(recipe.recipeInstructions ?: emptyList(), progress)
          if(recipe.recipeInstructions!=null) {
             if(recipe.recipeInstructions.isNotEmpty()){
                binding.labelNoInstructions.visibility = View.GONE
@@ -209,14 +210,14 @@ class ViewPagerAdapter(private val recipe: DbRecipe, private val orientation: In
 
    class IngredientsAndInstructionsViewHolder private constructor(private val binding: TabRecipeBinding) :
       RecyclerView.ViewHolder(binding.root) {
-      fun bind(recipe: DbRecipe) {
+      fun bind(recipe: DbRecipe, progress: CookingProgress) {
          // ingredients
          binding.ingredientsInclude.ingredientsView.adapter =
-            RecipeIngredientsAdapter(binding.ingredientsInclude, getYield(recipe),
-                                     recipe.recipeIngredient ?: emptyList())
+            RecipeIngredientsAdapter(binding.ingredientsInclude, recipe.recipeCore.name, getYield(recipe),
+                                     recipe.recipeIngredient ?: emptyList(), progress)
 
          // instructions
-         binding.instructionsView.adapter = RecipeInstructionsAdapter(recipe.recipeInstructions ?: emptyList())
+         binding.instructionsView.adapter = RecipeInstructionsAdapter(recipe.recipeInstructions ?: emptyList(), progress)
          val orientation = (binding.instructionsView.layoutManager as LinearLayoutManager).orientation
          val dividerItemDecoration = DividerItemDecoration(binding.instructionsView.context, orientation)
          binding.instructionsView.addItemDecoration(dividerItemDecoration)

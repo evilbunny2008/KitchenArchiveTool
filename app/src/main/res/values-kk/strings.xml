@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">Ас үй таймерін іске қосу</string>
 	<string name="copy_ing_message">Ингредиенттер алмасу буферіне көшірілді</string>
 	<string name="copy_ingredients">Ингредиенттерді көшіру</string>
+	<string name="share_ingredients">Ингредиенттерді бөлісу</string>
 	<string name="copy_to_account_failure">Рецептті көшіру мүмкін болмады: %1$s</string>
 	<string name="copy_to_account_in_progress">«%1$s» %2$s аккаунтына көшірілуде…</string>
 	<string name="copy_to_account_none_available">Рецепттерді аккаунттар арасында көшіру үшін алдымен басқа аккаунт қосыңыз</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">Негіздеме: %1$s</string>
 	<string name="recipe_details_tabs">Рецепт қойындыларға бөлінген</string>
 	<string name="recipe_import_dialog_hint">Рецепт URL-і</string>
+	<string name="recipe_import_share_no_url">Бөлісілген мазмұннан веб-мекенжай табылмады</string>
 	<string name="recipe_import_dialog_invalid_url">Жарамды рецепт URL-ін енгізіңіз</string>
 	<string name="recipe_import_dialog_positive">Импорттау</string>
 	<string name="recipe_import_dialog_title">URL-ден рецепт импорттау</string>

@@ -33,6 +33,10 @@ You also can choose the theme in the settings.
   recipe sites block requests from servers: the service used to be sent only the URL, and was often blocked
   from fetching the page itself (if the on-device download fails, it still falls back to that). The service
   never sees, stores, or needs any Nextcloud credential, and nothing is sent unless you import a recipe.
+- **Share a recipe page to KAT.** Sharing a link from a browser or another app opens the import with the link
+  already filled in.
+- **Share ingredients.** A share button on the ingredients tab sends the list, with the amounts for the chosen
+  yield, to any app, as a checklist that Nextcloud Notes shows with tick boxes. Handy for a shopping list.
 - **New app icon and branding**, including a themed/monochrome adaptive icon variant.
 
 ### Fixes
@@ -108,6 +112,9 @@ You also can choose the theme in the settings.
 - **A renamed recipe's thumbnail went blank in the list** until the recipe was opened. The list only redrew a row
   when its name changed, so it missed the thumbnail path being corrected after the rename. It now redraws when
   anything it shows changes.
+- **Rotating the screen reset the ticked ingredients and steps, and the chosen yield.** Scrolling a long list
+  lost ticks too, or showed a step as done that wasn't, because the ticks were held only by the list's reused
+  rows. They're now kept for the recipe while it's open.
 - **Notification permission is now asked for before the first sync**, with a short explanation first; declining
   that skips Android's own prompt entirely. It used to be requested only when starting the cooking timer, so
   background sync progress silently never showed for anyone who hadn't used the timer.

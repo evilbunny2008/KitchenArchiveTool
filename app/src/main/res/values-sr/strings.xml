@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">Покрени кухињски тајмер</string>
 	<string name="copy_ing_message">Састојци су копирани у меморију</string>
 	<string name="copy_ingredients">Копирај састојке</string>
+	<string name="share_ingredients">Подели састојке</string>
 	<string name="copy_to_account_failure">Копирање рецепта није успело: %1$s</string>
 	<string name="copy_to_account_in_progress">Копирање „%1$s“ на %2$s…</string>
 	<string name="copy_to_account_none_available">Прво додајте још један налог да бисте могли да копирате рецепте између налога</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">Образложење: %1$s</string>
 	<string name="recipe_details_tabs">Рецепт је подељен на картице</string>
 	<string name="recipe_import_dialog_hint">URL рецепта</string>
+	<string name="recipe_import_share_no_url">У подељеном садржају није пронађена веб адреса</string>
 	<string name="recipe_import_dialog_invalid_url">Унесите важећи URL рецепта</string>
 	<string name="recipe_import_dialog_positive">Увези</string>
 	<string name="recipe_import_dialog_title">Увези рецепт са URL-а</string>

@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">Konyhai időzítő indítása</string>
 	<string name="copy_ing_message">Hozzávalók vágólapra másolva</string>
 	<string name="copy_ingredients">Hozzávalók másolása</string>
+	<string name="share_ingredients">Hozzávalók megosztása</string>
 	<string name="copy_to_account_failure">Nem sikerült másolni a receptet: %1$s</string>
 	<string name="copy_to_account_in_progress">„%1$s” másolása ide: %2$s…</string>
 	<string name="copy_to_account_none_available">Előbb adj hozzá egy másik fiókot, hogy recepteket másolhass a fiókok között</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">Indoklás: %1$s</string>
 	<string name="recipe_details_tabs">A recept lapokra van osztva</string>
 	<string name="recipe_import_dialog_hint">Recept URL-címe</string>
+	<string name="recipe_import_share_no_url">A megosztott tartalomban nincs webcím</string>
 	<string name="recipe_import_dialog_invalid_url">Adj meg egy érvényes recept URL-címet</string>
 	<string name="recipe_import_dialog_positive">Importálás</string>
 	<string name="recipe_import_dialog_title">Recept importálása URL-ről</string>

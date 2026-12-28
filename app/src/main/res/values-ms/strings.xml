@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">Mulakan pemasa memasak</string>
 	<string name="copy_ing_message">Bahan disalin ke papan keratan</string>
 	<string name="copy_ingredients">Salin bahan</string>
+	<string name="share_ingredients">Kongsi bahan</string>
 	<string name="copy_to_account_failure">Tidak dapat menyalin resipi: %1$s</string>
 	<string name="copy_to_account_in_progress">Menyalin “%1$s” ke %2$s…</string>
 	<string name="copy_to_account_none_available">Tambah akaun lain dahulu untuk menyalin resipi antara akaun</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">Sebab: %1$s</string>
 	<string name="recipe_details_tabs">Resipi disusun dalam tab</string>
 	<string name="recipe_import_dialog_hint">URL resipi</string>
+	<string name="recipe_import_share_no_url">Tiada alamat web ditemui dalam perkara yang dikongsi</string>
 	<string name="recipe_import_dialog_invalid_url">Sila masukkan URL resipi yang sah</string>
 	<string name="recipe_import_dialog_positive">Import</string>
 	<string name="recipe_import_dialog_title">Import resipi daripada URL</string>

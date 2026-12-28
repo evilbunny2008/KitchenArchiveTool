@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">Kookwekker starten</string>
 	<string name="copy_ing_message">Ingrediënten naar klembord gekopieerd</string>
 	<string name="copy_ingredients">Ingrediënten kopiëren</string>
+	<string name="share_ingredients">Ingrediënten delen</string>
 	<string name="copy_to_account_failure">Kan het recept niet kopiëren: %1$s</string>
 	<string name="copy_to_account_in_progress">‘%1$s’ wordt gekopieerd naar %2$s…</string>
 	<string name="copy_to_account_none_available">Voeg eerst een ander account toe om recepten tussen accounts te kopiëren</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">Reden: %1$s</string>
 	<string name="recipe_details_tabs">Het recept is in tabbladen ingedeeld</string>
 	<string name="recipe_import_dialog_hint">Recept-URL</string>
+	<string name="recipe_import_share_no_url">Geen webadres gevonden in wat is gedeeld</string>
 	<string name="recipe_import_dialog_invalid_url">Voer een geldige recept-URL in</string>
 	<string name="recipe_import_dialog_positive">Importeren</string>
 	<string name="recipe_import_dialog_title">Recept importeren via URL</string>

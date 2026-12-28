@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">Bắt đầu hẹn giờ nấu ăn</string>
 	<string name="copy_ing_message">Đã sao chép nguyên liệu vào bộ nhớ tạm</string>
 	<string name="copy_ingredients">Sao chép nguyên liệu</string>
+	<string name="share_ingredients">Chia sẻ nguyên liệu</string>
 	<string name="copy_to_account_failure">Không thể sao chép công thức: %1$s</string>
 	<string name="copy_to_account_in_progress">Đang sao chép “%1$s” sang %2$s…</string>
 	<string name="copy_to_account_none_available">Hãy thêm một tài khoản khác trước để sao chép công thức giữa các tài khoản</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">Lý do: %1$s</string>
 	<string name="recipe_details_tabs">Công thức được sắp xếp theo thẻ</string>
 	<string name="recipe_import_dialog_hint">URL công thức</string>
+	<string name="recipe_import_share_no_url">Không tìm thấy địa chỉ web trong nội dung được chia sẻ</string>
 	<string name="recipe_import_dialog_invalid_url">Vui lòng nhập URL công thức hợp lệ</string>
 	<string name="recipe_import_dialog_positive">Nhập</string>
 	<string name="recipe_import_dialog_title">Nhập công thức từ URL</string>

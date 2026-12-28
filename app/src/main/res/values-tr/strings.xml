@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">Pişirme zamanlayıcısı başlat</string>
 	<string name="copy_ing_message">Malzemeler panoya kopyalandı</string>
 	<string name="copy_ingredients">Malzemeleri kopyala</string>
+	<string name="share_ingredients">Malzemeleri paylaş</string>
 	<string name="copy_to_account_failure">Tarif kopyalanamadı: %1$s</string>
 	<string name="copy_to_account_in_progress">“%1$s”, %2$s hesabına kopyalanıyor…</string>
 	<string name="copy_to_account_none_available">Tarifleri hesaplar arasında kopyalamak için önce başka bir hesap ekleyin</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">Gerekçe: %1$s</string>
 	<string name="recipe_details_tabs">Tarif sekmeler halinde düzenlenmiştir</string>
 	<string name="recipe_import_dialog_hint">Tarif URL’si</string>
+	<string name="recipe_import_share_no_url">Paylaşılan içerikte web adresi bulunamadı</string>
 	<string name="recipe_import_dialog_invalid_url">Lütfen geçerli bir tarif URL’si girin</string>
 	<string name="recipe_import_dialog_positive">İçe aktar</string>
 	<string name="recipe_import_dialog_title">URL’den tarif içe aktar</string>

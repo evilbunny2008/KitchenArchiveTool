@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">Ашкана таймерин иштетүү</string>
 	<string name="copy_ing_message">Ингредиенттер алмашуу буферине көчүрүлдү</string>
 	<string name="copy_ingredients">Ингредиенттерди көчүрүү</string>
+	<string name="share_ingredients">Ингредиенттер менен бөлүшүү</string>
 	<string name="copy_to_account_failure">Рецептти көчүрүү мүмкүн болбоду: %1$s</string>
 	<string name="copy_to_account_in_progress">«%1$s» %2$s аккаунтуна көчүрүлүүдө…</string>
 	<string name="copy_to_account_none_available">Рецепттерди аккаунттар ортосунда көчүрүү үчүн адегенде башка аккаунт кошуңуз</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">Негиздеме: %1$s</string>
 	<string name="recipe_details_tabs">Рецепт өтмөктөргө бөлүнгөн</string>
 	<string name="recipe_import_dialog_hint">Рецепттин URL дареги</string>
+	<string name="recipe_import_share_no_url">Бөлүшүлгөн мазмундан веб-дарек табылган жок</string>
 	<string name="recipe_import_dialog_invalid_url">Рецепттин жарактуу URL дарегин киргизиңиз</string>
 	<string name="recipe_import_dialog_positive">Импорттоо</string>
 	<string name="recipe_import_dialog_title">URL дарегинен рецепт импорттоо</string>

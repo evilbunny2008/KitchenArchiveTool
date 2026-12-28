@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">Գործարկել խոհանոցային ժամաչափ</string>
 	<string name="copy_ing_message">Բաղադրիչները պատճենվեցին սեղմատախտակին</string>
 	<string name="copy_ingredients">Պատճենել բաղադրիչները</string>
+	<string name="share_ingredients">Կիսվել բաղադրիչներով</string>
 	<string name="copy_to_account_failure">Չհաջողվեց պատճենել բաղադրատոմսը՝ %1$s</string>
 	<string name="copy_to_account_in_progress">«%1$s»-ը պատճենվում է %2$s…</string>
 	<string name="copy_to_account_none_available">Նախ ավելացրեք ևս մեկ հաշիվ՝ հաշիվների միջև բաղադրատոմսեր պատճենելու համար</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">Հիմնավորում՝ %1$s</string>
 	<string name="recipe_details_tabs">Բաղադրատոմսը բաժանված է ներդիրների</string>
 	<string name="recipe_import_dialog_hint">Բաղադրատոմսի URL</string>
+	<string name="recipe_import_share_no_url">Կիսված բովանդակության մեջ վեբ հասցե չի գտնվել</string>
 	<string name="recipe_import_dialog_invalid_url">Մուտքագրեք բաղադրատոմսի վավեր URL</string>
 	<string name="recipe_import_dialog_positive">Ներմուծել</string>
 	<string name="recipe_import_dialog_title">Ներմուծել բաղադրատոմս URL-ից</string>

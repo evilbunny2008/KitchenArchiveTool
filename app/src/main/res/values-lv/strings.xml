@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">Palaist virtuves taimeri</string>
 	<string name="copy_ing_message">Sastāvdaļas nokopētas starpliktuvē</string>
 	<string name="copy_ingredients">Kopēt sastāvdaļas</string>
+	<string name="share_ingredients">Kopīgot sastāvdaļas</string>
 	<string name="copy_to_account_failure">Neizdevās nokopēt recepti: %1$s</string>
 	<string name="copy_to_account_in_progress">Kopē “%1$s” uz %2$s…</string>
 	<string name="copy_to_account_none_available">Vispirms pievienojiet vēl vienu kontu, lai kopētu receptes starp kontiem</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">Pamatojums: %1$s</string>
 	<string name="recipe_details_tabs">Recepte ir sadalīta cilnēs</string>
 	<string name="recipe_import_dialog_hint">Receptes URL</string>
+	<string name="recipe_import_share_no_url">Kopīgotajā saturā netika atrasta tīmekļa adrese</string>
 	<string name="recipe_import_dialog_invalid_url">Ievadiet derīgu receptes URL</string>
 	<string name="recipe_import_dialog_positive">Importēt</string>
 	<string name="recipe_import_dialog_title">Importēt recepti no URL</string>

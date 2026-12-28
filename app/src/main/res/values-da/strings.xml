@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">Start en madlavningstimer</string>
 	<string name="copy_ing_message">Ingredienser kopieret til udklipsholderen</string>
 	<string name="copy_ingredients">Kopiér ingredienser</string>
+	<string name="share_ingredients">Del ingredienser</string>
 	<string name="copy_to_account_failure">Opskriften kunne ikke kopieres: %1$s</string>
 	<string name="copy_to_account_in_progress">Kopierer “%1$s” til %2$s…</string>
 	<string name="copy_to_account_none_available">Tilføj først en anden konto for at kopiere opskrifter mellem konti</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">Begrundelse: %1$s</string>
 	<string name="recipe_details_tabs">Opskriften er opdelt i faner</string>
 	<string name="recipe_import_dialog_hint">Opskrifts-URL</string>
+	<string name="recipe_import_share_no_url">Der blev ikke fundet nogen webadresse i det delte</string>
 	<string name="recipe_import_dialog_invalid_url">Angiv en gyldig opskrifts-URL</string>
 	<string name="recipe_import_dialog_positive">Importér</string>
 	<string name="recipe_import_dialog_title">Importér opskrift fra URL</string>

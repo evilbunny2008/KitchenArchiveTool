@@ -41,6 +41,12 @@
          <intent-filter>
             <action android:name="android.intent.action.SEARCH" />
          </intent-filter>
+         <!-- A recipe page shared from a browser or another app: its link is offered for import. -->
+         <intent-filter>
+            <action android:name="android.intent.action.SEND" />
+            <category android:name="android.intent.category.DEFAULT" />
+            <data android:mimeType="text/plain" />
+         </intent-filter>
 
          <meta-data
             android:name="android.app.searchable"

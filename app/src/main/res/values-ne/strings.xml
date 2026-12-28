@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">खाना पकाउने टाइमर सुरु गर्नुहोस्</string>
 	<string name="copy_ing_message">सामग्रीहरू क्लिपबोर्डमा कपी गरियो</string>
 	<string name="copy_ingredients">सामग्रीहरू कपी गर्नुहोस्</string>
+	<string name="share_ingredients">सामग्री सेयर गर्नुहोस्</string>
 	<string name="copy_to_account_failure">रेसिपी कपी गर्न सकिएन: %1$s</string>
 	<string name="copy_to_account_in_progress">“%1$s” %2$s मा कपी हुँदै छ…</string>
 	<string name="copy_to_account_none_available">खाताहरूबीच रेसिपी कपी गर्न पहिले अर्को खाता थप्नुहोस्</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">कारण: %1$s</string>
 	<string name="recipe_details_tabs">रेसिपी ट्याबहरूमा व्यवस्थित छ</string>
 	<string name="recipe_import_dialog_hint">रेसिपीको URL</string>
+	<string name="recipe_import_share_no_url">सेयर गरिएकोमा कुनै वेब ठेगाना फेला परेन</string>
 	<string name="recipe_import_dialog_invalid_url">कृपया रेसिपीको मान्य URL प्रविष्ट गर्नुहोस्</string>
 	<string name="recipe_import_dialog_positive">आयात गर्नुहोस्</string>
 	<string name="recipe_import_dialog_title">URL बाट रेसिपी आयात गर्नुहोस्</string>

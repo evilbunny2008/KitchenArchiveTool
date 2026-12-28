@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">Magsimula ng timer sa pagluluto</string>
 	<string name="copy_ing_message">Nakopya sa clipboard ang mga sangkap</string>
 	<string name="copy_ingredients">Kopyahin ang mga sangkap</string>
+	<string name="share_ingredients">Ibahagi ang mga sangkap</string>
 	<string name="copy_to_account_failure">Hindi makopya ang recipe: %1$s</string>
 	<string name="copy_to_account_in_progress">Kinokopya ang “%1$s” sa %2$s…</string>
 	<string name="copy_to_account_none_available">Magdagdag muna ng isa pang account para makakopya ng mga recipe sa pagitan ng mga account</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">Dahilan: %1$s</string>
 	<string name="recipe_details_tabs">Nakaayos sa mga tab ang recipe</string>
 	<string name="recipe_import_dialog_hint">URL ng recipe</string>
+	<string name="recipe_import_share_no_url">Walang nakitang web address sa ibinahagi</string>
 	<string name="recipe_import_dialog_invalid_url">Maglagay ng valid na URL ng recipe</string>
 	<string name="recipe_import_dialog_positive">I-import</string>
 	<string name="recipe_import_dialog_title">Mag-import ng recipe mula sa URL</string>

@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">ಅಡುಗೆ ಟೈಮರ್ ಪ್ರಾರಂಭಿಸಿ</string>
 	<string name="copy_ing_message">ಪದಾರ್ಥಗಳನ್ನು ಕ್ಲಿಪ್‌ಬೋರ್ಡ್‌ಗೆ ನಕಲಿಸಲಾಗಿದೆ</string>
 	<string name="copy_ingredients">ಪದಾರ್ಥಗಳನ್ನು ನಕಲಿಸಿ</string>
+	<string name="share_ingredients">ಪದಾರ್ಥಗಳನ್ನು ಹಂಚಿಕೊಳ್ಳಿ</string>
 	<string name="copy_to_account_failure">ಪಾಕವಿಧಾನವನ್ನು ನಕಲಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ: %1$s</string>
 	<string name="copy_to_account_in_progress">“%1$s” ಅನ್ನು %2$s ಗೆ ನಕಲಿಸಲಾಗುತ್ತಿದೆ…</string>
 	<string name="copy_to_account_none_available">ಖಾತೆಗಳ ನಡುವೆ ಪಾಕವಿಧಾನಗಳನ್ನು ನಕಲಿಸಲು ಮೊದಲು ಇನ್ನೊಂದು ಖಾತೆ ಸೇರಿಸಿ</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">ಕಾರಣ: %1$s</string>
 	<string name="recipe_details_tabs">ಪಾಕವಿಧಾನವನ್ನು ಟ್ಯಾಬ್‌ಗಳಾಗಿ ವಿಂಗಡಿಸಲಾಗಿದೆ</string>
 	<string name="recipe_import_dialog_hint">ಪಾಕವಿಧಾನದ URL</string>
+	<string name="recipe_import_share_no_url">ಹಂಚಿಕೊಂಡದ್ದರಲ್ಲಿ ಯಾವುದೇ ವೆಬ್ ವಿಳಾಸ ಕಂಡುಬಂದಿಲ್ಲ</string>
 	<string name="recipe_import_dialog_invalid_url">ದಯವಿಟ್ಟು ಮಾನ್ಯವಾದ ಪಾಕವಿಧಾನ URL ನಮೂದಿಸಿ</string>
 	<string name="recipe_import_dialog_positive">ಆಮದು ಮಾಡಿ</string>
 	<string name="recipe_import_dialog_title">URL ನಿಂದ ಪಾಕವಿಧಾನ ಆಮದು ಮಾಡಿ</string>

@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">Anzisha kipima muda cha kupikia</string>
 	<string name="copy_ing_message">Viungo vimenakiliwa kwenye ubao wa kunakili</string>
 	<string name="copy_ingredients">Nakili viungo</string>
+	<string name="share_ingredients">Shiriki viungo</string>
 	<string name="copy_to_account_failure">Imeshindwa kunakili pishi: %1$s</string>
 	<string name="copy_to_account_in_progress">Inanakili “%1$s” kwenda %2$s…</string>
 	<string name="copy_to_account_none_available">Ongeza akaunti nyingine kwanza ili kunakili mapishi kati ya akaunti</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">Sababu: %1$s</string>
 	<string name="recipe_details_tabs">Pishi limepangwa katika vichupo</string>
 	<string name="recipe_import_dialog_hint">URL ya pishi</string>
+	<string name="recipe_import_share_no_url">Hakuna anwani ya wavuti iliyopatikana katika kilichoshirikiwa</string>
 	<string name="recipe_import_dialog_invalid_url">Tafadhali weka URL sahihi ya pishi</string>
 	<string name="recipe_import_dialog_positive">Leta</string>
 	<string name="recipe_import_dialog_title">Leta pishi kutoka URL</string>

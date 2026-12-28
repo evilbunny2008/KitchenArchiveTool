@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">Käynnistä keittoajastin</string>
 	<string name="copy_ing_message">Ainesosat kopioitu leikepöydälle</string>
 	<string name="copy_ingredients">Kopioi ainesosat</string>
+	<string name="share_ingredients">Jaa ainekset</string>
 	<string name="copy_to_account_failure">Reseptin kopiointi epäonnistui: %1$s</string>
 	<string name="copy_to_account_in_progress">Kopioidaan ”%1$s” tilille %2$s…</string>
 	<string name="copy_to_account_none_available">Lisää ensin toinen tili, jotta voit kopioida reseptejä tilien välillä</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">Perustelu: %1$s</string>
 	<string name="recipe_details_tabs">Resepti on jaettu välilehtiin</string>
 	<string name="recipe_import_dialog_hint">Reseptin URL</string>
+	<string name="recipe_import_share_no_url">Jaetusta ei löytynyt verkko-osoitetta</string>
 	<string name="recipe_import_dialog_invalid_url">Anna kelvollinen reseptin URL</string>
 	<string name="recipe_import_dialog_positive">Tuo</string>
 	<string name="recipe_import_dialog_title">Tuo resepti URL-osoitteesta</string>

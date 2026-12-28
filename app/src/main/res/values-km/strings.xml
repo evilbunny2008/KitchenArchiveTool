@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">ចាប់ផ្ដើមកម្មវិធីកំណត់ម៉ោងចម្អិនម្ហូប</string>
 	<string name="copy_ing_message">បានចម្លងគ្រឿងផ្សំទៅឃ្លីបបត</string>
 	<string name="copy_ingredients">ចម្លងគ្រឿងផ្សំ</string>
+	<string name="share_ingredients">ចែករំលែកគ្រឿងផ្សំ</string>
 	<string name="copy_to_account_failure">មិនអាចចម្លងរូបមន្តបានទេ៖ %1$s</string>
 	<string name="copy_to_account_in_progress">កំពុងចម្លង “%1$s” ទៅ %2$s…</string>
 	<string name="copy_to_account_none_available">បញ្ចូលគណនីមួយទៀតជាមុនសិន ដើម្បីចម្លងរូបមន្តរវាងគណនី</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">ហេតុផល៖ %1$s</string>
 	<string name="recipe_details_tabs">រូបមន្តត្រូវបានរៀបចំជាផ្ទាំង</string>
 	<string name="recipe_import_dialog_hint">URL របស់រូបមន្ត</string>
+	<string name="recipe_import_share_no_url">រកមិនឃើញអាសយដ្ឋានគេហទំព័រក្នុងអ្វីដែលបានចែករំលែកទេ</string>
 	<string name="recipe_import_dialog_invalid_url">សូមបញ្ចូល URL រូបមន្តដែលត្រឹមត្រូវ</string>
 	<string name="recipe_import_dialog_positive">នាំចូល</string>
 	<string name="recipe_import_dialog_title">នាំចូលរូបមន្តពី URL</string>

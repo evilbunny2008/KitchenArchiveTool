@@ -14,6 +14,7 @@
 	<string name="cooktime_tooltip">ချက်ပြုတ်ချိန်တိုင်းကိရိယာ စတင်ရန်</string>
 	<string name="copy_ing_message">ပါဝင်ပစ္စည်းများကို ကလစ်ဘုတ်သို့ ကူးယူပြီးပါပြီ</string>
 	<string name="copy_ingredients">ပါဝင်ပစ္စည်းများ ကူးယူရန်</string>
+	<string name="share_ingredients">ပါဝင်ပစ္စည်းများကို မျှဝေရန်</string>
 	<string name="copy_to_account_failure">ချက်နည်းကို ကူးယူ၍ မရပါ- %1$s</string>
 	<string name="copy_to_account_in_progress">“%1$s” ကို %2$s သို့ ကူးယူနေသည်…</string>
 	<string name="copy_to_account_none_available">အကောင့်များကြား ချက်နည်းများ ကူးယူရန် အခြားအကောင့်တစ်ခုကို ဦးစွာထည့်ပါ</string>
@@ -123,6 +124,7 @@
 	<string name="rationale_permissions">အကြောင်းရင်း- %1$s</string>
 	<string name="recipe_details_tabs">ချက်နည်းကို တဘ်များဖြင့် စီစဉ်ထားသည်</string>
 	<string name="recipe_import_dialog_hint">ချက်နည်း URL</string>
+	<string name="recipe_import_share_no_url">မျှဝေထားသည့်အရာတွင် ဝဘ်လိပ်စာ မတွေ့ပါ</string>
 	<string name="recipe_import_dialog_invalid_url">မှန်ကန်သော ချက်နည်း URL ကို ထည့်ပါ</string>
 	<string name="recipe_import_dialog_positive">တင်သွင်းရန်</string>
 	<string name="recipe_import_dialog_title">URL မှ ချက်နည်း တင်သွင်းရန်</string>
