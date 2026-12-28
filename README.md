@@ -103,6 +103,8 @@ You also can choose the theme in the settings.
   downloaded it into a new folder named after it but kept the old folder, since its recipe ID was still on the
   server, and deletes go by that ID. The old folder is now removed once the renamed copy has downloaded, and its
   star moves to the new name. Copies left over from earlier renames are cleaned up on the next sync.
+- **Renaming a recipe in KAT lost its star.** The editor moved the recipe's folder but not its database row, so the
+  next scan replaced the row with a new, unstarred one. The row now moves with the folder.
 - **Notification permission is now asked for before the first sync**, with a short explanation first; declining
   that skips Android's own prompt entirely. It used to be requested only when starting the cooking timer, so
   background sync progress silently never showed for anyone who hadn't used the timer.

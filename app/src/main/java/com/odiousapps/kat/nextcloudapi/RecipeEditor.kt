@@ -3,8 +3,10 @@
  */
 package com.odiousapps.kat.nextcloudapi
 
+import android.app.Application
 import android.content.Context
 import android.util.Log
+import com.odiousapps.kat.db.DbRecipeRepository
 import com.odiousapps.kat.util.Filesystem
 import org.json.JSONObject
 import java.io.File
@@ -102,6 +104,15 @@ class RecipeEditor(private val context: Context) {
          val newFolder = File(oldFolder.parentFile, newFolderName)
          if (!newFolder.exists() && oldFolder.renameTo(newFolder)) {
             folder = newFolder
+            // Move the DB row along with the folder, or the next scan drops the
+            // old row and adds the new path as a fresh, unstarred one.
+            try {
+               val account = oldFolder.parentFile?.name.orEmpty()
+               DbRecipeRepository.getInstance(context.applicationContext as Application).moveRenamedRecipe(
+                  "/$account/${oldFolder.name}/${Sync.RECIPE}", "/$account/$newFolderName/${Sync.RECIPE}", newName)
+            } catch (e: Exception) {
+               Log.e(TAG, "Could not move the renamed recipe's DB row: ${e.message}")
+            }
          } else {
             // Can't move it (e.g. a case-only rename on case-insensitive
             // storage): drop the old copy and let the sync re-download it
