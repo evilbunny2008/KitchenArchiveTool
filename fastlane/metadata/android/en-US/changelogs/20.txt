@@ -1,0 +1,1 @@
+• Ticked ingredients keep their tick box after rotating the screen, not just the line through them

@@ -65,8 +65,8 @@ class RecipeIngredientsAdapter(
 
    override fun onBindViewHolder(holder: IngredientsViewHolder, position: Int) {
       holder.bind(scaledIngredient(ingredients[position].ingredient, highlight = true),
-                  position in progress.tickedIngredients) { pos ->
-         if (!progress.tickedIngredients.remove(pos)) progress.tickedIngredients.add(pos)
+                  position in progress.tickedIngredients) { pos, ticked ->
+         if (ticked) progress.tickedIngredients.add(pos) else progress.tickedIngredients.remove(pos)
       }
    }
 
@@ -140,17 +140,21 @@ class RecipeIngredientsAdapter(
        *
        * @param ingredient Ingredient String to show in view.
        * @param ticked whether it has been ticked off.
-       * @param onToggle records a tap at the given position, so the tick outlives this view.
+       * @param onToggle records a tap (position, now ticked), so the tick outlives this view.
        */
-      fun bind(ingredient: String, ticked: Boolean, onToggle: (Int) -> Unit) {
+      fun bind(ingredient: String, ticked: Boolean, onToggle: (Int, Boolean) -> Unit) {
          @Suppress("DEPRECATION")
          binding.ingredientsItemText.text = Html.fromHtml(ingredient)
+         // The row is a CheckBox: set its box as well as the strike-through.
+         binding.ingredientsItemText.isChecked = ticked
          setStrike(ticked)
          binding.ingredientsItemText.setOnClickListener {
             val pos = bindingAdapterPosition
             if (pos == RecyclerView.NO_POSITION) return@setOnClickListener
-            onToggle(pos)
-            setStrike(binding.ingredientsItemText.paintFlags and Paint.STRIKE_THRU_TEXT_FLAG == 0)
+            // The click has already toggled the box.
+            val now = binding.ingredientsItemText.isChecked
+            onToggle(pos, now)
+            setStrike(now)
          }
          binding.executePendingBindings()
       }
