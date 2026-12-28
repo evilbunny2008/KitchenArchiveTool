@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">Sterpictogram dat aangeeft of het recept een favoriet is</string>
 	<string name="login">Inloggen</string>
 	<string name="manage_accounts">Accountbeheer</string>
+	<string name="log_out">Afmelden bij dit account</string>
+	<string name="log_out_confirm_title">Afmelden bij %1$s?</string>
+	<string name="log_out_confirm_message">KAT vergeet dit account op deze telefoon en verwijdert de gedownloade recepten en sterren ervan. Er wordt niets uit je Nextcloud verwijderd en je kunt het account opnieuw toevoegen.</string>
+	<string name="log_out_confirm_positive">Afmelden</string>
 	<string name="menu_all_categories">Alle categorieën</string>
 	<string name="menu_categories">Categorieën</string>
 	<string name="menu_download_title">Downloaden</string>

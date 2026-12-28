@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">Tarifin favori olup olmadığını gösteren yıldız simgesi</string>
 	<string name="login">Giriş yap</string>
 	<string name="manage_accounts">Hesap yönetimi</string>
+	<string name="log_out">Bu hesaptan çıkış yap</string>
+	<string name="log_out_confirm_title">%1$s hesabından çıkış yapılsın mı?</string>
+	<string name="log_out_confirm_message">KAT bu telefonda bu hesabı unutur ve indirilen tariflerini ve yıldızlarını kaldırır. Nextcloud\'undan hiçbir şey silinmez ve hesabı tekrar ekleyebilirsin.</string>
+	<string name="log_out_confirm_positive">Çıkış yap</string>
 	<string name="menu_all_categories">Tüm kategoriler</string>
 	<string name="menu_categories">Kategoriler</string>
 	<string name="menu_download_title">İndir</string>

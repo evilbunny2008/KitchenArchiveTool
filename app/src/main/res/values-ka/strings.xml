@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">ვარსკვლავის ხატულა, რომელიც აჩვენებს, არის თუ არა რეცეპტი რჩეულებში</string>
 	<string name="login">შესვლა</string>
 	<string name="manage_accounts">ანგარიშების მართვა</string>
+	<string name="log_out">ამ ანგარიშიდან გასვლა</string>
+	<string name="log_out_confirm_title">გახვიდე %1$s-დან?</string>
+	<string name="log_out_confirm_message">KAT დაივიწყებს ამ ანგარიშს ამ ტელეფონზე და წაშლის მის ჩამოტვირთულ რეცეპტებსა და ვარსკვლავებს. შენი Nextcloud-დან არაფერი იშლება და ანგარიშის ხელახლა დამატება შეგიძლია.</string>
+	<string name="log_out_confirm_positive">გასვლა</string>
 	<string name="menu_all_categories">ყველა კატეგორია</string>
 	<string name="menu_categories">კატეგორიები</string>
 	<string name="menu_download_title">ჩამოტვირთვა</string>

@@ -87,6 +87,11 @@ class AccountSwitcherBottomSheet : BottomSheetDialogFragment() {
          Accounts(context).openAccountChooser(requireActivity())
       }
 
+      binding.logOutRow.setOnClickListener {
+         dismiss()
+         (activity as? AccountSwitcherHost)?.onLogOutRequested()
+      }
+
       binding.manageAccountsRow.setOnClickListener {
          dismiss()
          try {
@@ -296,6 +301,9 @@ class AccountSwitcherBottomSheet : BottomSheetDialogFragment() {
     */
    interface AccountSwitcherHost {
       fun onAccountSwitched()
+
+      /** "Log out of this account" was tapped: confirm, then log out of the current account. */
+      fun onLogOutRequested()
    }
 
    private data class AccountSwitcherItem(

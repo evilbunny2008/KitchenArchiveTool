@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">Reseptin sevimli olub-olmadığını göstərən ulduz nişanı</string>
 	<string name="login">Daxil ol</string>
 	<string name="manage_accounts">Hesabların idarə edilməsi</string>
+	<string name="log_out">Bu hesabdan çıx</string>
+	<string name="log_out_confirm_title">%1$s hesabından çıxılsın?</string>
+	<string name="log_out_confirm_message">KAT bu telefonda bu hesabı unudacaq və onun endirilmiş reseptlərini və ulduzlarını siləcək. Nextcloud-dan heç nə silinmir və hesabı yenidən əlavə edə bilərsən.</string>
+	<string name="log_out_confirm_positive">Çıx</string>
 	<string name="menu_all_categories">Bütün kateqoriyalar</string>
 	<string name="menu_categories">Kateqoriyalar</string>
 	<string name="menu_download_title">Endir</string>

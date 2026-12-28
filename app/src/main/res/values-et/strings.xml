@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">Tärniikoon, mis näitab, kas retsept on lemmik</string>
 	<string name="login">Logi sisse</string>
 	<string name="manage_accounts">Kontode haldus</string>
+	<string name="log_out">Logi sellest kontost välja</string>
+	<string name="log_out_confirm_title">Kas logida kontost %1$s välja?</string>
+	<string name="log_out_confirm_message">KAT unustab selle konto selles telefonis ning eemaldab selle allalaaditud retseptid ja tärnid. Sinu Nextcloudist ei kustutata midagi ja saad konto uuesti lisada.</string>
+	<string name="log_out_confirm_positive">Logi välja</string>
 	<string name="menu_all_categories">Kõik kategooriad</string>
 	<string name="menu_categories">Kategooriad</string>
 	<string name="menu_download_title">Laadi alla</string>

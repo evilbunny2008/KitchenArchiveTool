@@ -79,6 +79,10 @@
 	<string name="list_symbol" translatable="false">•</string>
 	<string name="login">Login</string>
 	<string name="manage_accounts">Account management</string>
+	<string name="log_out">Log out of this account</string>
+	<string name="log_out_confirm_title">Log out of %1$s?</string>
+	<string name="log_out_confirm_message">KAT will forget this account on this phone and remove its downloaded recipes and stars. Nothing is deleted from your Nextcloud, and you can add the account again.</string>
+	<string name="log_out_confirm_positive">Log out</string>
 	<string name="menu_all_categories">All categories</string>
 	<string name="menu_categories">Categories</string>
 	<string name="menu_download_title">Download</string>

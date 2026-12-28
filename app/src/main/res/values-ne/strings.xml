@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">रेसिपी मनपर्ने हो कि होइन भनी देखाउने तारा आइकन</string>
 	<string name="login">साइन इन गर्नुहोस्</string>
 	<string name="manage_accounts">खाता व्यवस्थापन</string>
+	<string name="log_out">यो खाताबाट लग आउट गर्नुहोस्</string>
+	<string name="log_out_confirm_title">%1$s बाट लग आउट गर्ने?</string>
+	<string name="log_out_confirm_message">KAT ले यो फोनमा यो खाता बिर्सनेछ र यसका डाउनलोड गरिएका परिकार विधि र ताराहरू हटाउनेछ। तपाईंको Nextcloud बाट केही पनि मेटिँदैन, र तपाईं खाता फेरि थप्न सक्नुहुन्छ।</string>
+	<string name="log_out_confirm_positive">लग आउट</string>
 	<string name="menu_all_categories">सबै श्रेणीहरू</string>
 	<string name="menu_categories">श्रेणीहरू</string>
 	<string name="menu_download_title">डाउनलोड गर्नुहोस्</string>

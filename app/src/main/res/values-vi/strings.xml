@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">Biểu tượng ngôi sao cho biết công thức có được yêu thích hay không</string>
 	<string name="login">Đăng nhập</string>
 	<string name="manage_accounts">Quản lý tài khoản</string>
+	<string name="log_out">Đăng xuất khỏi tài khoản này</string>
+	<string name="log_out_confirm_title">Đăng xuất khỏi %1$s?</string>
+	<string name="log_out_confirm_message">KAT sẽ quên tài khoản này trên điện thoại này và xóa các công thức đã tải xuống cùng dấu sao của nó. Không có gì bị xóa khỏi Nextcloud của bạn, và bạn có thể thêm lại tài khoản.</string>
+	<string name="log_out_confirm_positive">Đăng xuất</string>
 	<string name="menu_all_categories">Tất cả danh mục</string>
 	<string name="menu_categories">Danh mục</string>
 	<string name="menu_download_title">Tải xuống</string>

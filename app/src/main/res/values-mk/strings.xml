@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">Икона со ѕвезда што покажува дали рецептот е омилен</string>
 	<string name="login">Најава</string>
 	<string name="manage_accounts">Управување со сметки</string>
+	<string name="log_out">Одјави се од оваа сметка</string>
+	<string name="log_out_confirm_title">Да се одјавиш од %1$s?</string>
+	<string name="log_out_confirm_message">KAT ќе ја заборави оваа сметка на овој телефон и ќе ги отстрани нејзините преземени рецепти и ѕвезди. Ништо не се брише од твојот Nextcloud, а сметката можеш повторно да ја додадеш.</string>
+	<string name="log_out_confirm_positive">Одјави се</string>
 	<string name="menu_all_categories">Сите категории</string>
 	<string name="menu_categories">Категории</string>
 	<string name="menu_download_title">Преземи</string>

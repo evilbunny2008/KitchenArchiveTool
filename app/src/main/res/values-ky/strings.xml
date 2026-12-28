@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">Рецепттин тандалмаларда экенин көрсөткөн жылдызча сүрөтчөсү</string>
 	<string name="login">Кирүү</string>
 	<string name="manage_accounts">Аккаунттарды башкаруу</string>
+	<string name="log_out">Бул аккаунттан чыгуу</string>
+	<string name="log_out_confirm_title">%1$s аккаунтунан чыгасыңбы?</string>
+	<string name="log_out_confirm_message">KAT бул телефондо бул аккаунтту унутуп, анын жүктөлгөн рецепттерин жана жылдызчаларын өчүрөт. Nextcloud\'дон эч нерсе өчүрүлбөйт, аккаунтту кайра кошо аласың.</string>
+	<string name="log_out_confirm_positive">Чыгуу</string>
 	<string name="menu_all_categories">Бардык категориялар</string>
 	<string name="menu_categories">Категориялар</string>
 	<string name="menu_download_title">Жүктөп алуу</string>

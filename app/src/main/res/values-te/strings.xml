@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">వంటకం ఇష్టమైనదా కాదా చూపించే నక్షత్ర చిహ్నం</string>
 	<string name="login">సైన్ ఇన్ చేయండి</string>
 	<string name="manage_accounts">ఖాతాల నిర్వహణ</string>
+	<string name="log_out">ఈ ఖాతా నుండి లాగ్ అవుట్ చేయండి</string>
+	<string name="log_out_confirm_title">%1$s నుండి లాగ్ అవుట్ చేయాలా?</string>
+	<string name="log_out_confirm_message">KAT ఈ ఫోన్‌లో ఈ ఖాతాను మర్చిపోయి, దాని డౌన్‌లోడ్ చేసిన వంటకాలు మరియు నక్షత్రాలను తీసివేస్తుంది. మీ Nextcloud నుండి ఏదీ తొలగించబడదు, మరియు మీరు ఖాతాను మళ్ళీ జోడించవచ్చు.</string>
+	<string name="log_out_confirm_positive">లాగ్ అవుట్</string>
 	<string name="menu_all_categories">అన్ని వర్గాలు</string>
 	<string name="menu_categories">వర్గాలు</string>
 	<string name="menu_download_title">డౌన్‌లోడ్ చేయండి</string>

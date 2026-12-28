@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">Tähtikuvake, joka näyttää, onko resepti suosikki</string>
 	<string name="login">Kirjaudu sisään</string>
 	<string name="manage_accounts">Tilien hallinta</string>
+	<string name="log_out">Kirjaudu ulos tältä tililtä</string>
+	<string name="log_out_confirm_title">Kirjaudutaanko ulos tililtä %1$s?</string>
+	<string name="log_out_confirm_message">KAT unohtaa tämän tilin tässä puhelimessa ja poistaa sen ladatut reseptit ja tähdet. Nextcloudistasi ei poisteta mitään, ja voit lisätä tilin uudelleen.</string>
+	<string name="log_out_confirm_positive">Kirjaudu ulos</string>
 	<string name="menu_all_categories">Kaikki luokat</string>
 	<string name="menu_categories">Luokat</string>
 	<string name="menu_download_title">Lataa</string>

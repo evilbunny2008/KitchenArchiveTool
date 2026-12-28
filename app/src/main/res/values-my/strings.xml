@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">ချက်နည်းသည် အကြိုက်ဆုံးဖြစ်မဖြစ် ပြသည့် ကြယ်သင်္ကေတ</string>
 	<string name="login">အကောင့်ဝင်ရန်</string>
 	<string name="manage_accounts">အကောင့် စီမံခန့်ခွဲမှု</string>
+	<string name="log_out">ဤအကောင့်မှ ထွက်ရန်</string>
+	<string name="log_out_confirm_title">%1$s မှ ထွက်မလား။</string>
+	<string name="log_out_confirm_message">KAT သည် ဤဖုန်းပေါ်ရှိ ဤအကောင့်ကို မေ့ပြီး ဒေါင်းလုဒ်လုပ်ထားသော ချက်နည်းများနှင့် ကြယ်များကို ဖယ်ရှားပါမည်။ သင့် Nextcloud မှ မည်သည့်အရာမျှ မဖျက်ပါ၊ အကောင့်ကို ပြန်ထည့်နိုင်ပါသည်။</string>
+	<string name="log_out_confirm_positive">ထွက်ရန်</string>
 	<string name="menu_all_categories">အမျိုးအစားအားလုံး</string>
 	<string name="menu_categories">အမျိုးအစားများ</string>
 	<string name="menu_download_title">ဒေါင်းလုဒ်လုပ်ရန်</string>

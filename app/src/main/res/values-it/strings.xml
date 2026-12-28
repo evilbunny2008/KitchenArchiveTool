@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">Icona a stella che indica se la ricetta è tra i preferiti</string>
 	<string name="login">Accedi</string>
 	<string name="manage_accounts">Gestione account</string>
+	<string name="log_out">Esci da questo account</string>
+	<string name="log_out_confirm_title">Uscire da %1$s?</string>
+	<string name="log_out_confirm_message">KAT dimenticherà questo account su questo telefono e rimuoverà le ricette scaricate e le stelle. Non viene eliminato nulla dal tuo Nextcloud e puoi aggiungere di nuovo l\'account.</string>
+	<string name="log_out_confirm_positive">Esci</string>
 	<string name="menu_all_categories">Tutte le categorie</string>
 	<string name="menu_categories">Categorie</string>
 	<string name="menu_download_title">Scarica</string>

@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">Stjerneikon som viser om oppskriften er en favoritt</string>
 	<string name="login">Logg på</string>
 	<string name="manage_accounts">Kontoadministrasjon</string>
+	<string name="log_out">Logg ut av denne kontoen</string>
+	<string name="log_out_confirm_title">Logge ut av %1$s?</string>
+	<string name="log_out_confirm_message">KAT glemmer denne kontoen på denne telefonen og fjerner de nedlastede oppskriftene og stjernene. Ingenting slettes fra Nextcloud-en din, og du kan legge til kontoen igjen.</string>
+	<string name="log_out_confirm_positive">Logg ut</string>
 	<string name="menu_all_categories">Alle kategorier</string>
 	<string name="menu_categories">Kategorier</string>
 	<string name="menu_download_title">Last ned</string>

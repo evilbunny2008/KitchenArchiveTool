@@ -36,7 +36,11 @@ You also can choose the theme in the settings.
 - **Share a recipe page to KAT.** Sharing a link from a browser or another app opens the import with the link
   already filled in.
 - **Share ingredients.** A share button on the ingredients tab sends the list, with the amounts for the chosen
-  yield, to any app, as a checklist that Nextcloud Notes shows with tick boxes. Handy for a shopping list.
+  yield, to any app, as a checklist that Nextcloud Notes shows with tick boxes (as a new note, or added to an
+  existing one). Handy for a shopping list.
+- **Log out of an account** from the account switcher. KAT forgets the account on the phone and removes its
+  downloaded recipes and stars there, then switches to another account or back to the login screen. Nothing is
+  deleted on the server.
 - **New app icon and branding**, including a themed/monochrome adaptive icon variant.
 
 ### Fixes

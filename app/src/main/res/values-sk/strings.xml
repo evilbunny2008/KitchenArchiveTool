@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">Ikona hviezdičky, ktorá ukazuje, či je recept obľúbený</string>
 	<string name="login">Prihlásiť sa</string>
 	<string name="manage_accounts">Správa účtov</string>
+	<string name="log_out">Odhlásiť sa z tohto účtu</string>
+	<string name="log_out_confirm_title">Odhlásiť sa z %1$s?</string>
+	<string name="log_out_confirm_message">KAT zabudne tento účet v tomto telefóne a odstráni jeho stiahnuté recepty a hviezdičky. Z tvojho Nextcloudu sa nič nevymaže a účet môžeš znova pridať.</string>
+	<string name="log_out_confirm_positive">Odhlásiť</string>
 	<string name="menu_all_categories">Všetky kategórie</string>
 	<string name="menu_categories">Kategórie</string>
 	<string name="menu_download_title">Stiahnuť</string>

@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">Ikon bintang yang menunjukkan sama ada resipi itu kegemaran</string>
 	<string name="login">Log masuk</string>
 	<string name="manage_accounts">Pengurusan akaun</string>
+	<string name="log_out">Log keluar daripada akaun ini</string>
+	<string name="log_out_confirm_title">Log keluar daripada %1$s?</string>
+	<string name="log_out_confirm_message">KAT akan melupakan akaun ini pada telefon ini dan membuang resipi yang dimuat turun serta bintangnya. Tiada apa yang dipadam daripada Nextcloud kamu, dan kamu boleh menambah akaun ini semula.</string>
+	<string name="log_out_confirm_positive">Log keluar</string>
 	<string name="menu_all_categories">Semua kategori</string>
 	<string name="menu_categories">Kategori</string>
 	<string name="menu_download_title">Muat turun</string>

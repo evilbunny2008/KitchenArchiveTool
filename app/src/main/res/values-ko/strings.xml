@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">레시피가 즐겨찾기인지 나타내는 별 아이콘</string>
 	<string name="login">로그인</string>
 	<string name="manage_accounts">계정 관리</string>
+	<string name="log_out">이 계정에서 로그아웃</string>
+	<string name="log_out_confirm_title">%1$s에서 로그아웃할까요?</string>
+	<string name="log_out_confirm_message">KAT이 이 휴대폰에서 이 계정을 잊고, 다운로드한 레시피와 별표를 삭제합니다. Nextcloud에서는 아무것도 삭제되지 않으며, 계정은 다시 추가할 수 있어요.</string>
+	<string name="log_out_confirm_positive">로그아웃</string>
 	<string name="menu_all_categories">모든 카테고리</string>
 	<string name="menu_categories">카테고리</string>
 	<string name="menu_download_title">다운로드</string>

@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">पाककृती आवडती आहे की नाही हे दाखवणारे तारा आयकन</string>
 	<string name="login">साइन इन करा</string>
 	<string name="manage_accounts">खाते व्यवस्थापन</string>
+	<string name="log_out">या खात्यातून लॉग आउट करा</string>
+	<string name="log_out_confirm_title">%1$s मधून लॉग आउट करायचे?</string>
+	<string name="log_out_confirm_message">KAT या फोनवर हे खाते विसरेल आणि त्याच्या डाउनलोड केलेल्या पाककृती व तारे काढून टाकेल. तुमच्या Nextcloud मधून काहीही हटवले जात नाही, आणि तुम्ही खाते पुन्हा जोडू शकता.</string>
+	<string name="log_out_confirm_positive">लॉग आउट</string>
 	<string name="menu_all_categories">सर्व श्रेणी</string>
 	<string name="menu_categories">श्रेणी</string>
 	<string name="menu_download_title">डाउनलोड करा</string>

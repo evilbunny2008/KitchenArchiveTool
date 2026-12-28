@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">表示食譜是否為最愛的星號圖示</string>
 	<string name="login">登入</string>
 	<string name="manage_accounts">帳戶管理</string>
+	<string name="log_out">登出此帳戶</string>
+	<string name="log_out_confirm_title">要登出 %1$s 嗎？</string>
+	<string name="log_out_confirm_message">KAT 會在這支手機上忘記此帳戶，並移除它已下載的食譜和星號。你的 Nextcloud 上不會刪除任何內容，之後也可以再次加入此帳戶。</string>
+	<string name="log_out_confirm_positive">登出</string>
 	<string name="menu_all_categories">所有類別</string>
 	<string name="menu_categories">類別</string>
 	<string name="menu_download_title">下載</string>

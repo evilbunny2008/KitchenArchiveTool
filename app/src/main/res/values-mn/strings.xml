@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">Жор дуртай жагсаалтад байгаа эсэхийг харуулах одны дүрс</string>
 	<string name="login">Нэвтрэх</string>
 	<string name="manage_accounts">Бүртгэлийн удирдлага</string>
+	<string name="log_out">Энэ бүртгэлээс гарах</string>
+	<string name="log_out_confirm_title">%1$s-с гарах уу?</string>
+	<string name="log_out_confirm_message">KAT энэ утсан дээр энэ бүртгэлийг мартаж, татаж авсан жор болон одуудыг нь устгана. Таны Nextcloud-оос юу ч устахгүй бөгөөд бүртгэлийг дахин нэмж болно.</string>
+	<string name="log_out_confirm_positive">Гарах</string>
 	<string name="menu_all_categories">Бүх ангилал</string>
 	<string name="menu_categories">Ангилал</string>
 	<string name="menu_download_title">Татах</string>

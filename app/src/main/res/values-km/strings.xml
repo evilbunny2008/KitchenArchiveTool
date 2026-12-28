@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">រូបតំណាងផ្កាយដែលបង្ហាញថាតើរូបមន្តជាចំណូលចិត្តឬអត់</string>
 	<string name="login">ចូលគណនី</string>
 	<string name="manage_accounts">ការគ្រប់គ្រងគណនី</string>
+	<string name="log_out">ចេញពីគណនីនេះ</string>
+	<string name="log_out_confirm_title">ចេញពី %1$s ឬ?</string>
+	<string name="log_out_confirm_message">KAT នឹងភ្លេចគណនីនេះនៅលើទូរសព្ទនេះ ហើយលុបរូបមន្តដែលបានទាញយក និងផ្កាយរបស់វា។ គ្មានអ្វីត្រូវបានលុបចេញពី Nextcloud របស់អ្នកទេ ហើយអ្នកអាចបញ្ចូលគណនីម្តងទៀតបាន។</string>
+	<string name="log_out_confirm_positive">ចេញ</string>
 	<string name="menu_all_categories">ប្រភេទទាំងអស់</string>
 	<string name="menu_categories">ប្រភេទ</string>
 	<string name="menu_download_title">ទាញយក</string>

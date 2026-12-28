@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">Zvaigznītes ikona, kas norāda, vai recepte ir izlasē</string>
 	<string name="login">Pieteikties</string>
 	<string name="manage_accounts">Kontu pārvaldība</string>
+	<string name="log_out">Izrakstīties no šī konta</string>
+	<string name="log_out_confirm_title">Izrakstīties no %1$s?</string>
+	<string name="log_out_confirm_message">KAT aizmirsīs šo kontu šajā tālrunī un noņems tā lejupielādētās receptes un zvaigznītes. No tava Nextcloud nekas netiek dzēsts, un kontu vari pievienot atkal.</string>
+	<string name="log_out_confirm_positive">Izrakstīties</string>
 	<string name="menu_all_categories">Visas kategorijas</string>
 	<string name="menu_categories">Kategorijas</string>
 	<string name="menu_download_title">Lejupielādēt</string>

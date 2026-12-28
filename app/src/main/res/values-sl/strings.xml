@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">Ikona zvezdice, ki kaže, ali je recept med priljubljenimi</string>
 	<string name="login">Prijava</string>
 	<string name="manage_accounts">Upravljanje računov</string>
+	<string name="log_out">Odjava iz tega računa</string>
+	<string name="log_out_confirm_title">Se želiš odjaviti iz %1$s?</string>
+	<string name="log_out_confirm_message">KAT bo pozabil ta račun v tem telefonu in odstranil njegove prenesene recepte in zvezdice. Iz tvojega Nextclouda se ne izbriše nič in račun lahko znova dodaš.</string>
+	<string name="log_out_confirm_positive">Odjava</string>
 	<string name="menu_all_categories">Vse kategorije</string>
 	<string name="menu_categories">Kategorije</string>
 	<string name="menu_download_title">Prenesi</string>

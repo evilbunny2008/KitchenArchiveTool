@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">Žvaigždutės piktograma, rodanti, ar receptas yra mėgstamiausias</string>
 	<string name="login">Prisijungti</string>
 	<string name="manage_accounts">Paskyrų tvarkymas</string>
+	<string name="log_out">Atsijungti nuo šios paskyros</string>
+	<string name="log_out_confirm_title">Atsijungti nuo %1$s?</string>
+	<string name="log_out_confirm_message">KAT pamirš šią paskyrą šiame telefone ir pašalins jos atsisiųstus receptus ir žvaigždutes. Iš tavo Nextcloud niekas neištrinama, o paskyrą gali pridėti vėl.</string>
+	<string name="log_out_confirm_positive">Atsijungti</string>
 	<string name="menu_all_categories">Visos kategorijos</string>
 	<string name="menu_categories">Kategorijos</string>
 	<string name="menu_download_title">Atsisiųsti</string>

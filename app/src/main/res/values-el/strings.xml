@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">Εικονίδιο αστεριού που δείχνει αν η συνταγή είναι αγαπημένη</string>
 	<string name="login">Σύνδεση</string>
 	<string name="manage_accounts">Διαχείριση λογαριασμών</string>
+	<string name="log_out">Αποσύνδεση από αυτόν τον λογαριασμό</string>
+	<string name="log_out_confirm_title">Αποσύνδεση από %1$s;</string>
+	<string name="log_out_confirm_message">Το KAT θα ξεχάσει αυτόν τον λογαριασμό σε αυτό το τηλέφωνο και θα αφαιρέσει τις συνταγές που κατέβασε και τα αστέρια του. Τίποτα δεν διαγράφεται από το Nextcloud σου και μπορείς να προσθέσεις ξανά τον λογαριασμό.</string>
+	<string name="log_out_confirm_positive">Αποσύνδεση</string>
 	<string name="menu_all_categories">Όλες οι κατηγορίες</string>
 	<string name="menu_categories">Κατηγορίες</string>
 	<string name="menu_download_title">Λήψη</string>

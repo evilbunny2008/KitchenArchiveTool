@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">Pictogramă stea care arată dacă rețeta este favorită</string>
 	<string name="login">Autentificare</string>
 	<string name="manage_accounts">Gestionarea conturilor</string>
+	<string name="log_out">Deconectează-te de la acest cont</string>
+	<string name="log_out_confirm_title">Te deconectezi de la %1$s?</string>
+	<string name="log_out_confirm_message">KAT va uita acest cont pe acest telefon și va elimina rețetele descărcate și stelele lui. Nimic nu se șterge din Nextcloud-ul tău și poți adăuga contul din nou.</string>
+	<string name="log_out_confirm_positive">Deconectează-te</string>
 	<string name="menu_all_categories">Toate categoriile</string>
 	<string name="menu_categories">Categorii</string>
 	<string name="menu_download_title">Descarcă</string>

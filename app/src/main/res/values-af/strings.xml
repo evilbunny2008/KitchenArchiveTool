@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">Stersimbool wat wys of die resep ’n gunsteling is</string>
 	<string name="login">Meld aan</string>
 	<string name="manage_accounts">Rekeningbestuur</string>
+	<string name="log_out">Meld af by hierdie rekening</string>
+	<string name="log_out_confirm_title">Meld af by %1$s?</string>
+	<string name="log_out_confirm_message">KAT sal hierdie rekening op hierdie foon vergeet en sy afgelaaide resepte en sterre verwyder. Niks word van jou Nextcloud verwyder nie, en jy kan die rekening weer byvoeg.</string>
+	<string name="log_out_confirm_positive">Meld af</string>
 	<string name="menu_all_categories">Alle kategorieë</string>
 	<string name="menu_categories">Kategorieë</string>
 	<string name="menu_download_title">Laai af</string>

@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">Aikoni ya nyota inayoonyesha kama pishi ni pendwa</string>
 	<string name="login">Ingia</string>
 	<string name="manage_accounts">Usimamizi wa akaunti</string>
+	<string name="log_out">Ondoka kwenye akaunti hii</string>
+	<string name="log_out_confirm_title">Ungependa kuondoka kwenye %1$s?</string>
+	<string name="log_out_confirm_message">KAT itasahau akaunti hii kwenye simu hii na kuondoa mapishi yake yaliyopakuliwa na nyota zake. Hakuna kinachofutwa kwenye Nextcloud yako, na unaweza kuongeza akaunti tena.</string>
+	<string name="log_out_confirm_positive">Ondoka</string>
 	<string name="menu_all_categories">Aina zote</string>
 	<string name="menu_categories">Aina</string>
 	<string name="menu_download_title">Pakua</string>

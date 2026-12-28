@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">स्टार आइकन जो बताता है कि रेसिपी पसंदीदा है या नहीं</string>
 	<string name="login">साइन इन करें</string>
 	<string name="manage_accounts">खाता प्रबंधन</string>
+	<string name="log_out">इस खाते से लॉग आउट करें</string>
+	<string name="log_out_confirm_title">%1$s से लॉग आउट करें?</string>
+	<string name="log_out_confirm_message">KAT इस फ़ोन पर यह खाता भूल जाएगा और इसकी डाउनलोड की गई रेसिपी और स्टार हटा देगा। तुम्हारे Nextcloud से कुछ भी नहीं हटाया जाता, और तुम खाता फिर से जोड़ सकते हो।</string>
+	<string name="log_out_confirm_positive">लॉग आउट</string>
 	<string name="menu_all_categories">सभी श्रेणियाँ</string>
 	<string name="menu_categories">श्रेणियाँ</string>
 	<string name="menu_download_title">डाउनलोड करें</string>

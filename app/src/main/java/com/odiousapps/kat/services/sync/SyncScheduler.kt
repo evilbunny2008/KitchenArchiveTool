@@ -128,6 +128,13 @@ object SyncScheduler {
       workManager.enqueueUniquePeriodicWork(PERIODIC_WORK_NAME, ExistingPeriodicWorkPolicy.UPDATE, request)
    }
 
+   /** Cancels scheduled and running syncs, e.g. before logging out of an account. */
+   fun cancelAll(context: Context) {
+      val workManager = WorkManager.getInstance(context.applicationContext)
+      workManager.cancelUniqueWork(PERIODIC_WORK_NAME)
+      workManager.cancelUniqueWork(MANUAL_WORK_NAME)
+   }
+
    /**
     * Triggers an immediate one-off sync (pull-to-refresh, or the initial
     * sync right after logging in). Deduplicated by unique work name with

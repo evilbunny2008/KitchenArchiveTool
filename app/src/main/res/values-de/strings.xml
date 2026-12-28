@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">Sternsymbol, das anzeigt, ob das Rezept ein Favorit ist</string>
 	<string name="login">Anmelden</string>
 	<string name="manage_accounts">Kontoverwaltung</string>
+	<string name="log_out">Von diesem Konto abmelden</string>
+	<string name="log_out_confirm_title">Von %1$s abmelden?</string>
+	<string name="log_out_confirm_message">KAT vergisst dieses Konto auf diesem Handy und entfernt seine heruntergeladenen Rezepte und Sterne. In deiner Nextcloud wird nichts gelöscht, und du kannst das Konto wieder hinzufügen.</string>
+	<string name="log_out_confirm_positive">Abmelden</string>
 	<string name="menu_all_categories">Alle Kategorien</string>
 	<string name="menu_categories">Kategorien</string>
 	<string name="menu_download_title">Herunterladen</string>

@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">ໄອຄອນດາວທີ່ສະແດງວ່າສູດອາຫານເປັນລາຍການທີ່ມັກຫຼືບໍ່</string>
 	<string name="login">ເຂົ້າສູ່ລະບົບ</string>
 	<string name="manage_accounts">ການຈັດການບັນຊີ</string>
+	<string name="log_out">ອອກຈາກບັນຊີນີ້</string>
+	<string name="log_out_confirm_title">ອອກຈາກ %1$s ບໍ?</string>
+	<string name="log_out_confirm_message">KAT ຈະລືມບັນຊີນີ້ໃນໂທລະສັບນີ້ ແລະ ລຶບສູດອາຫານທີ່ດາວໂຫລດ ແລະ ດາວຂອງມັນອອກ. ບໍ່ມີຫຍັງຖືກລຶບອອກຈາກ Nextcloud ຂອງເຈົ້າ ແລະ ເຈົ້າສາມາດເພີ່ມບັນຊີຄືນໄດ້.</string>
+	<string name="log_out_confirm_positive">ອອກ</string>
 	<string name="menu_all_categories">ທຸກໝວດໝູ່</string>
 	<string name="menu_categories">ໝວດໝູ່</string>
 	<string name="menu_download_title">ດາວໂຫຼດ</string>

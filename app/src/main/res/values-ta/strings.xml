@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">செய்முறை பிடித்தமானதா என்பதைக் காட்டும் நட்சத்திர ஐகான்</string>
 	<string name="login">உள்நுழை</string>
 	<string name="manage_accounts">கணக்கு நிர்வாகம்</string>
+	<string name="log_out">இந்தக் கணக்கிலிருந்து வெளியேறு</string>
+	<string name="log_out_confirm_title">%1$s இலிருந்து வெளியேறவா?</string>
+	<string name="log_out_confirm_message">KAT இந்தத் தொலைபேசியில் இந்தக் கணக்கை மறந்து, அதன் பதிவிறக்கிய சமையல் குறிப்புகளையும் நட்சத்திரங்களையும் நீக்கும். உன் Nextcloud இலிருந்து எதுவும் நீக்கப்படாது, கணக்கை மீண்டும் சேர்க்கலாம்.</string>
+	<string name="log_out_confirm_positive">வெளியேறு</string>
 	<string name="menu_all_categories">அனைத்து வகைகளும்</string>
 	<string name="menu_categories">வகைகள்</string>
 	<string name="menu_download_title">பதிவிறக்கு</string>

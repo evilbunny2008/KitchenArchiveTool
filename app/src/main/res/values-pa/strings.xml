@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">ਤਾਰੇ ਦਾ ਪ੍ਰਤੀਕ, ਜੋ ਦੱਸਦਾ ਹੈ ਕਿ ਰੈਸਿਪੀ ਮਨਪਸੰਦ ਹੈ ਜਾਂ ਨਹੀਂ</string>
 	<string name="login">ਸਾਈਨ ਇਨ ਕਰੋ</string>
 	<string name="manage_accounts">ਖਾਤਾ ਪ੍ਰਬੰਧਨ</string>
+	<string name="log_out">ਇਸ ਖਾਤੇ ਤੋਂ ਲੌਗ ਆਊਟ ਕਰੋ</string>
+	<string name="log_out_confirm_title">ਕੀ %1$s ਤੋਂ ਲੌਗ ਆਊਟ ਕਰਨਾ ਹੈ?</string>
+	<string name="log_out_confirm_message">KAT ਇਸ ਫ਼ੋਨ \'ਤੇ ਇਹ ਖਾਤਾ ਭੁੱਲ ਜਾਵੇਗਾ ਅਤੇ ਇਸ ਦੀਆਂ ਡਾਊਨਲੋਡ ਕੀਤੀਆਂ ਪਕਵਾਨ ਵਿਧੀਆਂ ਅਤੇ ਸਟਾਰ ਹਟਾ ਦੇਵੇਗਾ। ਤੁਹਾਡੇ Nextcloud ਤੋਂ ਕੁਝ ਵੀ ਨਹੀਂ ਮਿਟਾਇਆ ਜਾਂਦਾ, ਅਤੇ ਤੁਸੀਂ ਖਾਤਾ ਦੁਬਾਰਾ ਜੋੜ ਸਕਦੇ ਹੋ।</string>
+	<string name="log_out_confirm_positive">ਲੌਗ ਆਊਟ</string>
 	<string name="menu_all_categories">ਸਾਰੀਆਂ ਸ਼੍ਰੇਣੀਆਂ</string>
 	<string name="menu_categories">ਸ਼੍ਰੇਣੀਆਂ</string>
 	<string name="menu_download_title">ਡਾਊਨਲੋਡ ਕਰੋ</string>

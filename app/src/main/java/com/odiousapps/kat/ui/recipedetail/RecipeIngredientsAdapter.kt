@@ -231,7 +231,8 @@ class RecipeIngredientsAdapter(
       val list = ingredients.joinToString(separator = "\n") { "- [ ] " + scaledIngredient(it.ingredient, highlight = false) }
       val send = Intent(Intent.ACTION_SEND).apply {
          type = "text/plain"
-         putExtra(Intent.EXTRA_SUBJECT, recipeName)
+         // No EXTRA_SUBJECT: Nextcloud Notes joins it to the text as "subject: text", which
+         // put the recipe name in the title twice. The name is the text's first line instead.
          putExtra(Intent.EXTRA_TEXT, "$recipeName\n\n$list")
       }
       val context = tabBinding.root.context

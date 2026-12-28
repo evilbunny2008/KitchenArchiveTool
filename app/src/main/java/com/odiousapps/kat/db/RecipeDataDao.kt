@@ -181,6 +181,10 @@ interface RecipeDataDao {
    fun deleteKeywordRelationsByRecipeId(recipeId: Long)
 
    /** Removes keywords no recipe links to any more. */
+   // Child rows (ingredients, steps, keyword links ...) go with them: FK CASCADE.
+   @Query("DELETE FROM recipes WHERE fs_filePath LIKE :dirPrefix ESCAPE '\\'")
+   fun deleteRecipesInDir(dirPrefix: String)
+
    @Query("DELETE FROM keywords WHERE id NOT IN (SELECT keywordId FROM recipeXKeywords)")
    fun deleteUnusedKeywords()
 }

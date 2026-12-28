@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">Isithonjana senkanyezi esibonisa ukuthi iresiphi iyintandokazi yini</string>
 	<string name="login">Ngena</string>
 	<string name="manage_accounts">Ukuphathwa kwama-akhawunti</string>
+	<string name="log_out">Phuma kule akhawunti</string>
+	<string name="log_out_confirm_title">Phuma ku-%1$s?</string>
+	<string name="log_out_confirm_message">I-KAT izoyikhohlwa le akhawunti kule foni futhi isuse izindlela zokupheka eziklayishiwe nezinkanyezi zayo. Akukho okususwa ku-Nextcloud yakho, futhi ungayengeza futhi i-akhawunti.</string>
+	<string name="log_out_confirm_positive">Phuma</string>
 	<string name="menu_all_categories">Zonke izigaba</string>
 	<string name="menu_categories">Izigaba</string>
 	<string name="menu_download_title">Landa</string>

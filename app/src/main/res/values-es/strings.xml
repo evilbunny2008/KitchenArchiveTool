@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">Icono de estrella que indica si la receta es favorita</string>
 	<string name="login">Iniciar sesión</string>
 	<string name="manage_accounts">Gestión de cuentas</string>
+	<string name="log_out">Cerrar sesión en esta cuenta</string>
+	<string name="log_out_confirm_title">¿Cerrar sesión en %1$s?</string>
+	<string name="log_out_confirm_message">KAT olvidará esta cuenta en este teléfono y quitará sus recetas descargadas y sus estrellas. No se borra nada de tu Nextcloud y puedes volver a añadir la cuenta.</string>
+	<string name="log_out_confirm_positive">Cerrar sesión</string>
 	<string name="menu_all_categories">Todas las categorías</string>
 	<string name="menu_categories">Categorías</string>
 	<string name="menu_download_title">Descargar</string>

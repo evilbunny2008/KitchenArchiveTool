@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">Ikonë ylli që tregon nëse receta është e preferuar</string>
 	<string name="login">Hyr</string>
 	<string name="manage_accounts">Menaxhimi i llogarive</string>
+	<string name="log_out">Dil nga kjo llogari</string>
+	<string name="log_out_confirm_title">Të dalësh nga %1$s?</string>
+	<string name="log_out_confirm_message">KAT do ta harrojë këtë llogari në këtë telefon dhe do t\'i heqë recetat e shkarkuara dhe yjet e saj. Asgjë nuk fshihet nga Nextcloud-i yt dhe mund ta shtosh sërish llogarinë.</string>
+	<string name="log_out_confirm_positive">Dil</string>
 	<string name="menu_all_categories">Të gjitha kategoritë</string>
 	<string name="menu_categories">Kategoritë</string>
 	<string name="menu_download_title">Shkarko</string>

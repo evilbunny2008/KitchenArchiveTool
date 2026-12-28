@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">Csillag ikon, amely jelzi, hogy a recept kedvenc-e</string>
 	<string name="login">Bejelentkezés</string>
 	<string name="manage_accounts">Fiókkezelés</string>
+	<string name="log_out">Kijelentkezés ebből a fiókból</string>
+	<string name="log_out_confirm_title">Kijelentkezel ebből: %1$s?</string>
+	<string name="log_out_confirm_message">A KAT elfelejti ezt a fiókot ezen a telefonon, és eltávolítja a letöltött receptjeit és csillagait. A Nextcloudodból semmi nem törlődik, és a fiókot újra hozzáadhatod.</string>
+	<string name="log_out_confirm_positive">Kijelentkezés</string>
 	<string name="menu_all_categories">Minden kategória</string>
 	<string name="menu_categories">Kategóriák</string>
 	<string name="menu_download_title">Letöltés</string>

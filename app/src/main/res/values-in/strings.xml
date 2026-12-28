@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">Ikon bintang yang menunjukkan apakah resep merupakan favorit</string>
 	<string name="login">Masuk</string>
 	<string name="manage_accounts">Pengelolaan akun</string>
+	<string name="log_out">Keluar dari akun ini</string>
+	<string name="log_out_confirm_title">Keluar dari %1$s?</string>
+	<string name="log_out_confirm_message">KAT akan melupakan akun ini di ponsel ini dan menghapus resep yang diunduh serta bintangnya. Tidak ada yang dihapus dari Nextcloud kamu, dan kamu bisa menambahkan akun ini lagi.</string>
+	<string name="log_out_confirm_positive">Keluar</string>
 	<string name="menu_all_categories">Semua kategori</string>
 	<string name="menu_categories">Kategori</string>
 	<string name="menu_download_title">Unduh</string>

@@ -51,6 +51,11 @@ object AvatarCache {
       }
    }
 
+   /** Removes this account's cached avatar, e.g. on logging out of it. */
+   fun delete(context: Context, accountName: String) {
+      cacheFile(context, accountName).delete()
+   }
+
    /** Best-effort: a failed write just means the next load re-fetches over the network instead. */
    fun write(context: Context, accountName: String, bytes: ByteArray) {
       try {

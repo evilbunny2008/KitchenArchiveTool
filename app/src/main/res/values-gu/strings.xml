@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">સ્ટાર આઇકન, જે બતાવે છે કે રેસિપી મનપસંદ છે કે નહીં</string>
 	<string name="login">સાઇન ઇન કરો</string>
 	<string name="manage_accounts">એકાઉન્ટ મેનેજમેન્ટ</string>
+	<string name="log_out">આ એકાઉન્ટમાંથી લૉગ આઉટ કરો</string>
+	<string name="log_out_confirm_title">%1$sમાંથી લૉગ આઉટ કરવું છે?</string>
+	<string name="log_out_confirm_message">KAT આ ફોન પર આ એકાઉન્ટ ભૂલી જશે અને તેની ડાઉનલોડ કરેલી વાનગીઓ અને સ્ટાર દૂર કરશે. તમારા Nextcloudમાંથી કંઈ કાઢી નખાતું નથી, અને તમે એકાઉન્ટ ફરી ઉમેરી શકો છો.</string>
+	<string name="log_out_confirm_positive">લૉગ આઉટ</string>
 	<string name="menu_all_categories">બધી કૅટેગરી</string>
 	<string name="menu_categories">કૅટેગરી</string>
 	<string name="menu_download_title">ડાઉનલોડ કરો</string>

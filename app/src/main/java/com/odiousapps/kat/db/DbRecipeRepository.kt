@@ -280,6 +280,17 @@ class DbRecipeRepository private constructor(application: Application) {
    }
 
    /**
+    * Removes every recipe row of one account (its recipe folder [recipeDir]), for
+    * logging out of it. Synchronous: the caller must be off the main thread.
+    */
+   fun deleteRecipesInDir(recipeDir: String) {
+      mRecipeDatabase.runInTransaction {
+         mRecipeDao.deleteRecipesInDir(likePrefix(recipeDir))
+         mRecipeDao.deleteUnusedKeywords()
+      }
+   }
+
+   /**
     * Removes duplicate recipe rows for the current account, keeping only
     * the most recently inserted row per duplicate name. Duplicates can
     * occur when a row inserted under an older insert/update matching rule

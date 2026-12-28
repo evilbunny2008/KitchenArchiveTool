@@ -59,6 +59,7 @@ import com.odiousapps.kat.db.DbRecipeRepository
 import com.odiousapps.kat.services.sync.SyncScheduler
 import com.odiousapps.kat.settings.PreferenceData
 import com.odiousapps.kat.ui.accountswitcher.AccountSwitcherBottomSheet
+import com.odiousapps.kat.nextcloudapi.AccountLogout
 import com.odiousapps.kat.ui.recipelist.RecipeSearchCallback
 import com.odiousapps.kat.util.Filesystem
 import kotlinx.coroutines.Dispatchers
@@ -630,6 +631,43 @@ class MainActivity : AppCompatActivity(), AccountSwitcherBottomSheet.AccountSwit
 
    override fun onAccountSwitched() {
       updateProfilePicture()
+   }
+
+   override fun onLogOutRequested() {
+      lifecycleScope.launch {
+         val account = withContext(Dispatchers.IO) { Accounts(this@MainActivity).getCurrentAccount() } ?: return@launch
+         if (isFinishing || isDestroyed) return@launch
+         AlertDialog.Builder(this@MainActivity)
+            .setTitle(getString(R.string.log_out_confirm_title, account.name))
+            .setMessage(R.string.log_out_confirm_message)
+            .setPositiveButton(R.string.log_out_confirm_positive) { _, _ -> logOut(account.name) }
+            .setNegativeButton(android.R.string.cancel, null)
+            .show()
+      }
+   }
+
+   /**
+    * Runs on a plain background thread rather than lifecycleScope, so rotating
+    * the screen part-way doesn't cancel it after the account is already gone.
+    */
+   private fun logOut(accountName: String) {
+      val appContext = applicationContext
+      val mainHandler = android.os.Handler(android.os.Looper.getMainLooper())
+      java.util.concurrent.Executors.newSingleThreadExecutor().submit {
+         val remaining = AccountLogout.logOut(appContext, accountName)
+         if (remaining.isNotEmpty()) {
+            AccountLogout.switchTo(appContext, remaining.first())
+            mainHandler.post { if (!isDestroyed) onAccountSwitched() }
+         } else {
+            LoginActivity.markLoggedOut(appContext)
+            mainHandler.post {
+               appContext.startActivity(
+                  Intent(appContext, LoginActivity::class.java)
+                     .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK)
+               )
+            }
+         }
+      }
    }
 
    private fun updateProfilePicture() {

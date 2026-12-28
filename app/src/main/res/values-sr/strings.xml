@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">Икона звездице која показује да ли је рецепт међу омиљенима</string>
 	<string name="login">Пријава</string>
 	<string name="manage_accounts">Управљање налозима</string>
+	<string name="log_out">Одјави се са овог налога</string>
+	<string name="log_out_confirm_title">Одјавити се са %1$s?</string>
+	<string name="log_out_confirm_message">KAT ће заборавити овај налог на овом телефону и уклонити његове преузете рецепте и звездице. Ништа се не брише са твог Nextcloud-а, а налог можеш поново да додаш.</string>
+	<string name="log_out_confirm_positive">Одјави се</string>
 	<string name="menu_all_categories">Све категорије</string>
 	<string name="menu_categories">Категорије</string>
 	<string name="menu_download_title">Преузми</string>

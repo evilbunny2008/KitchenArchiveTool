@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">പാചകക്കുറിപ്പ് പ്രിയപ്പെട്ടതാണോ എന്ന് കാണിക്കുന്ന നക്ഷത്ര ഐക്കൺ</string>
 	<string name="login">സൈൻ ഇൻ ചെയ്യുക</string>
 	<string name="manage_accounts">അക്കൗണ്ട് മാനേജ്മെന്റ്</string>
+	<string name="log_out">ഈ അക്കൗണ്ടിൽ നിന്ന് ലോഗ് ഔട്ട് ചെയ്യുക</string>
+	<string name="log_out_confirm_title">%1$s-ൽ നിന്ന് ലോഗ് ഔട്ട് ചെയ്യണോ?</string>
+	<string name="log_out_confirm_message">KAT ഈ ഫോണിൽ ഈ അക്കൗണ്ട് മറക്കുകയും അതിന്റെ ഡൗൺലോഡ് ചെയ്ത പാചകക്കുറിപ്പുകളും നക്ഷത്രങ്ങളും നീക്കം ചെയ്യുകയും ചെയ്യും. നിങ്ങളുടെ Nextcloud-ൽ നിന്ന് ഒന്നും ഇല്ലാതാക്കില്ല, അക്കൗണ്ട് വീണ്ടും ചേർക്കാം.</string>
+	<string name="log_out_confirm_positive">ലോഗ് ഔട്ട്</string>
 	<string name="menu_all_categories">എല്ലാ വിഭാഗങ്ങളും</string>
 	<string name="menu_categories">വിഭാഗങ്ങൾ</string>
 	<string name="menu_download_title">ഡൗൺലോഡ് ചെയ്യുക</string>

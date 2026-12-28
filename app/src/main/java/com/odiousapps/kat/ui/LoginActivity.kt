@@ -1,6 +1,7 @@
 package com.odiousapps.kat.ui
 
 import android.Manifest
+import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
 import android.os.Build
@@ -101,6 +102,12 @@ class LoginActivity : AppCompatActivity() {
       private const val LOGIN_COMPLETE_PREFERENCE = "cookbook_skip_login_preference_key"
       private const val LOGIN_COMPLETE_PREFERENCE_FILE = "cookbook_login_preference"
       private const val LOGIN_COMPLETE_DEFAULT = false
+
+      /** After logging out of the last account: the next launch shows the login screen. */
+      fun markLoggedOut(context: Context) {
+         context.getSharedPreferences(LOGIN_COMPLETE_PREFERENCE_FILE, MODE_PRIVATE)
+            .edit().putBoolean(LOGIN_COMPLETE_PREFERENCE, false).commit()
+      }
       private const val STATE_IS_SYNCING = "is_syncing"
       private const val STATE_ASKING_NOTIFICATIONS = "asking_notifications"
    }

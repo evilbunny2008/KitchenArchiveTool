@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">ಪಾಕವಿಧಾನ ಮೆಚ್ಚಿನದೇ ಎಂಬುದನ್ನು ತೋರಿಸುವ ನಕ್ಷತ್ರ ಐಕಾನ್</string>
 	<string name="login">ಸೈನ್ ಇನ್ ಮಾಡಿ</string>
 	<string name="manage_accounts">ಖಾತೆ ನಿರ್ವಹಣೆ</string>
+	<string name="log_out">ಈ ಖಾತೆಯಿಂದ ಲಾಗ್ ಔಟ್ ಮಾಡಿ</string>
+	<string name="log_out_confirm_title">%1$s ನಿಂದ ಲಾಗ್ ಔಟ್ ಮಾಡಬೇಕೇ?</string>
+	<string name="log_out_confirm_message">KAT ಈ ಫೋನ್‌ನಲ್ಲಿ ಈ ಖಾತೆಯನ್ನು ಮರೆತು, ಅದರ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿದ ಪಾಕವಿಧಾನಗಳು ಮತ್ತು ನಕ್ಷತ್ರಗಳನ್ನು ತೆಗೆದುಹಾಕುತ್ತದೆ. ನಿಮ್ಮ Nextcloud ನಿಂದ ಏನನ್ನೂ ಅಳಿಸಲಾಗುವುದಿಲ್ಲ, ಮತ್ತು ನೀವು ಖಾತೆಯನ್ನು ಮತ್ತೆ ಸೇರಿಸಬಹುದು.</string>
+	<string name="log_out_confirm_positive">ಲಾಗ್ ಔಟ್</string>
 	<string name="menu_all_categories">ಎಲ್ಲಾ ವರ್ಗಗಳು</string>
 	<string name="menu_categories">ವರ್ಗಗಳು</string>
 	<string name="menu_download_title">ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ</string>

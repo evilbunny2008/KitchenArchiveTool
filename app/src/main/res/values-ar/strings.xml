@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">أيقونة نجمة تشير إلى ما إذا كانت الوصفة مفضلة</string>
 	<string name="login">تسجيل الدخول</string>
 	<string name="manage_accounts">إدارة الحسابات</string>
+	<string name="log_out">تسجيل الخروج من هذا الحساب</string>
+	<string name="log_out_confirm_title">تسجيل الخروج من %1$s؟</string>
+	<string name="log_out_confirm_message">سينسى KAT هذا الحساب على هذا الهاتف ويزيل وصفاته التي نُزّلت ونجومها. لن يُحذف أي شيء من Nextcloud الخاص بك، ويمكنك إضافة الحساب مرة أخرى.</string>
+	<string name="log_out_confirm_positive">تسجيل الخروج</string>
 	<string name="menu_all_categories">كل الفئات</string>
 	<string name="menu_categories">الفئات</string>
 	<string name="menu_download_title">تنزيل</string>

@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">Значок зоркі, які паказвае, ці ёсць рэцэпт у абраным</string>
 	<string name="login">Увайсці</string>
 	<string name="manage_accounts">Кіраванне ўліковымі запісамі</string>
+	<string name="log_out">Выйсці з гэтага ўліковага запісу</string>
+	<string name="log_out_confirm_title">Выйсці з %1$s?</string>
+	<string name="log_out_confirm_message">KAT забудзе гэты ўліковы запіс на гэтым тэлефоне і выдаліць яго спампаваныя рэцэпты і зоркі. З твайго Nextcloud нічога не выдаляецца, і ты можаш дадаць уліковы запіс зноў.</string>
+	<string name="log_out_confirm_positive">Выйсці</string>
 	<string name="menu_all_categories">Усе катэгорыі</string>
 	<string name="menu_categories">Катэгорыі</string>
 	<string name="menu_download_title">Спампаваць</string>

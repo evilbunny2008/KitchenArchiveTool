@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">Значок звезды, показывающий, находится ли рецепт в избранном</string>
 	<string name="login">Войти</string>
 	<string name="manage_accounts">Управление аккаунтами</string>
+	<string name="log_out">Выйти из этого аккаунта</string>
+	<string name="log_out_confirm_title">Выйти из %1$s?</string>
+	<string name="log_out_confirm_message">KAT забудет этот аккаунт на этом телефоне и удалит его скачанные рецепты и звёздочки. Из твоего Nextcloud ничего не удаляется, и аккаунт можно добавить снова.</string>
+	<string name="log_out_confirm_positive">Выйти</string>
 	<string name="menu_all_categories">Все категории</string>
 	<string name="menu_categories">Категории</string>
 	<string name="menu_download_title">Скачать</string>

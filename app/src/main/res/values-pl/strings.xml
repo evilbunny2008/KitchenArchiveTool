@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">Ikona gwiazdki wskazująca, czy przepis jest ulubiony</string>
 	<string name="login">Zaloguj się</string>
 	<string name="manage_accounts">Zarządzanie kontami</string>
+	<string name="log_out">Wyloguj się z tego konta</string>
+	<string name="log_out_confirm_title">Wylogować się z %1$s?</string>
+	<string name="log_out_confirm_message">KAT zapomni to konto na tym telefonie i usunie jego pobrane przepisy oraz gwiazdki. Nic nie jest usuwane z twojego Nextcloud, a konto możesz dodać ponownie.</string>
+	<string name="log_out_confirm_positive">Wyloguj</string>
 	<string name="menu_all_categories">Wszystkie kategorie</string>
 	<string name="menu_categories">Kategorie</string>
 	<string name="menu_download_title">Pobierz</string>

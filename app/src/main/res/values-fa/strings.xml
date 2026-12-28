@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">نماد ستاره که نشان می‌دهد دستور پخت جزو موارد دلخواه است یا نه</string>
 	<string name="login">ورود</string>
 	<string name="manage_accounts">مدیریت حساب‌ها</string>
+	<string name="log_out">خروج از این حساب</string>
+	<string name="log_out_confirm_title">از %1$s خارج می‌شوی؟</string>
+	<string name="log_out_confirm_message">KAT این حساب را در این گوشی فراموش می‌کند و دستورهای آشپزی بارگیری‌شده و ستاره‌هایش را حذف می‌کند. چیزی از Nextcloud تو پاک نمی‌شود و می‌توانی حساب را دوباره اضافه کنی.</string>
+	<string name="log_out_confirm_positive">خروج</string>
 	<string name="menu_all_categories">همهٔ دسته‌ها</string>
 	<string name="menu_categories">دسته‌ها</string>
 	<string name="menu_download_title">بارگیری</string>

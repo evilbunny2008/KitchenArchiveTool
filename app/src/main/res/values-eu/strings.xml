@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">Errezeta gogokoa den adierazten duen izar-ikonoa</string>
 	<string name="login">Hasi saioa</string>
 	<string name="manage_accounts">Kontuen kudeaketa</string>
+	<string name="log_out">Amaitu kontu honetako saioa</string>
+	<string name="log_out_confirm_title">%1$s kontuko saioa amaitu?</string>
+	<string name="log_out_confirm_message">KATek telefono honetan kontu hau ahaztuko du eta deskargatutako errezetak eta izarrak kenduko ditu. Ez da ezer ezabatzen zure Nextcloudetik, eta kontua berriro gehi dezakezu.</string>
+	<string name="log_out_confirm_positive">Amaitu saioa</string>
 	<string name="menu_all_categories">Kategoria guztiak</string>
 	<string name="menu_categories">Kategoriak</string>
 	<string name="menu_download_title">Deskargatu</string>

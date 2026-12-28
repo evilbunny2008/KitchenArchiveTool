@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">レシピがお気に入りかどうかを示す星アイコン</string>
 	<string name="login">ログイン</string>
 	<string name="manage_accounts">アカウント管理</string>
+	<string name="log_out">このアカウントからログアウト</string>
+	<string name="log_out_confirm_title">%1$s からログアウトしますか？</string>
+	<string name="log_out_confirm_message">KAT はこの端末でこのアカウントを忘れ、ダウンロードしたレシピとスターを削除します。Nextcloud からは何も削除されず、アカウントはもう一度追加できます。</string>
+	<string name="log_out_confirm_positive">ログアウト</string>
 	<string name="menu_all_categories">すべてのカテゴリ</string>
 	<string name="menu_categories">カテゴリ</string>
 	<string name="menu_download_title">ダウンロード</string>

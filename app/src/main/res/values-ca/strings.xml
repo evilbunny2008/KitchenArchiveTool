@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">Icona d’estrella que indica si la recepta és preferida</string>
 	<string name="login">Inicia la sessió</string>
 	<string name="manage_accounts">Gestió de comptes</string>
+	<string name="log_out">Tanca la sessió d\'aquest compte</string>
+	<string name="log_out_confirm_title">Vols tancar la sessió de %1$s?</string>
+	<string name="log_out_confirm_message">KAT oblidarà aquest compte en aquest telèfon i eliminarà les receptes baixades i les estrelles. No s\'esborra res del teu Nextcloud i pots tornar a afegir el compte.</string>
+	<string name="log_out_confirm_positive">Tanca la sessió</string>
 	<string name="menu_all_categories">Totes les categories</string>
 	<string name="menu_categories">Categories</string>
 	<string name="menu_download_title">Baixa</string>

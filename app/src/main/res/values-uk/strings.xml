@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">Значок зірки, що показує, чи рецепт в обраному</string>
 	<string name="login">Увійти</string>
 	<string name="manage_accounts">Керування обліковими записами</string>
+	<string name="log_out">Вийти з цього облікового запису</string>
+	<string name="log_out_confirm_title">Вийти з %1$s?</string>
+	<string name="log_out_confirm_message">KAT забуде цей обліковий запис на цьому телефоні та вилучить його завантажені рецепти й зірочки. З твого Nextcloud нічого не видаляється, і обліковий запис можна додати знову.</string>
+	<string name="log_out_confirm_positive">Вийти</string>
 	<string name="menu_all_categories">Усі категорії</string>
 	<string name="menu_categories">Категорії</string>
 	<string name="menu_download_title">Завантажити</string>

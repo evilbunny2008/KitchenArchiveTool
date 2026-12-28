@@ -71,6 +71,10 @@
 	<string name="list_recipe_star_desc">Рецепттің таңдаулыда екенін көрсететін жұлдызша белгішесі</string>
 	<string name="login">Кіру</string>
 	<string name="manage_accounts">Аккаунттарды басқару</string>
+	<string name="log_out">Осы есептік жазбадан шығу</string>
+	<string name="log_out_confirm_title">%1$s жазбасынан шығасың ба?</string>
+	<string name="log_out_confirm_message">KAT осы телефонда бұл есептік жазбаны ұмытып, оның жүктелген рецепттері мен жұлдызшаларын жояды. Nextcloud-тан ештеңе жойылмайды, есептік жазбаны қайта қоса аласың.</string>
+	<string name="log_out_confirm_positive">Шығу</string>
 	<string name="menu_all_categories">Барлық санаттар</string>
 	<string name="menu_categories">Санаттар</string>
 	<string name="menu_download_title">Жүктеп алу</string>

@@ -1,0 +1,2 @@
+• Log out of an account from the account switcher. KAT removes that account's recipes and stars from your phone; nothing is deleted on your Nextcloud
+• Sharing ingredients to Nextcloud Notes no longer puts the recipe name in the note's title twice
