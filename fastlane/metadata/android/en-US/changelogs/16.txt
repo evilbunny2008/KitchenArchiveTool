@@ -1,0 +1,2 @@
+• A recipe renamed on the server no longer shows up twice. Deleting the old copy could delete the renamed recipe on the server
+• A renamed recipe keeps its star

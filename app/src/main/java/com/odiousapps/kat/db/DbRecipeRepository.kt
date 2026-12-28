@@ -45,6 +45,15 @@ class DbRecipeRepository private constructor(application: Application) {
       return "$escaped/%"
    }
 
+   /** Like [likePrefix], but matches any path ending in [suffix]. */
+   private fun likeSuffix(suffix: String): String {
+      val escaped = suffix
+         .replace("\\", "\\\\")
+         .replace("%", "\\%")
+         .replace("_", "\\_")
+      return "%$escaped"
+   }
+
    companion object {
       @Volatile
       private var INSTANCE: DbRecipeRepository? = null
@@ -236,6 +245,37 @@ class DbRecipeRepository private constructor(application: Application) {
    fun deleteRecipeByFilePath(filePath: String) {
       RecipeDatabase.databaseWriteExecutor.execute {
          mRecipeDao.findByFilePath(filePath).forEach { mRecipeDao.delete(it.recipeCore) }
+      }
+   }
+
+   /**
+    * A recipe renamed on the server is downloaded into a new folder named
+    * after it. Moves the old folder's row to the new name and path, so it
+    * keeps its DB id and its star, instead of the old row being deleted
+    * and the renamed recipe coming in as a new, unstarred row. If a row
+    * for the new path already exists (the list refreshed during the
+    * sync), the star is carried over to it and the old row is removed.
+    *
+    * Matches by the path's end ("<account>/<folder>/recipe.json"), since
+    * the stored path comes from the storage library and its prefix may be
+    * spelt differently to the sync's File path. Runs synchronously, so the
+    * caller must be off the main thread (sync always is).
+    */
+   fun moveRenamedRecipe(oldPathSuffix: String, newPathSuffix: String, newName: String) {
+      mRecipeDatabase.runInTransaction {
+         val old = mRecipeDao.findByFilePathSuffix(likeSuffix(oldPathSuffix))
+         if (old.isEmpty()) return@runInTransaction
+         val existing = mRecipeDao.findByFilePathSuffix(likeSuffix(newPathSuffix))
+         if (existing.isEmpty()) {
+            val keep = old.first().recipeCore
+            mRecipeDao.moveRecipe(keep.id, newName, keep.fileSystem.filePath.removeSuffix(oldPathSuffix) + newPathSuffix)
+            old.drop(1).forEach { mRecipeDao.delete(it.recipeCore) }
+         } else {
+            if (old.any { it.recipeCore.starred }) {
+               existing.forEach { mRecipeDao.updateStar(DbRecipeStar(it.recipeCore.id, true)) }
+            }
+            old.forEach { mRecipeDao.delete(it.recipeCore) }
+         }
       }
    }
 

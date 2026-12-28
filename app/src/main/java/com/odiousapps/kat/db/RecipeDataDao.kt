@@ -66,6 +66,13 @@ interface RecipeDataDao {
    fun findByFilePath(filePath: String): List<DbRecipe>
 
    @Transaction
+   @Query("SELECT * FROM recipes WHERE fs_filePath LIKE :pathSuffix ESCAPE '\\'")
+   fun findByFilePathSuffix(pathSuffix: String): List<DbRecipe>
+
+   @Query("UPDATE recipes SET name = :name, fs_filePath = :filePath WHERE id = :id")
+   fun moveRecipe(id: Long, name: String, filePath: String)
+
+   @Transaction
    @Query("SELECT * FROM recipes WHERE name = :n AND fs_filePath LIKE :dirPrefix ESCAPE '\\'")
    fun findByNameInDir(n: String, dirPrefix: String): DbRecipe?
 

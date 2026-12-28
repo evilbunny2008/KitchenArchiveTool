@@ -1,8 +1,10 @@
 package com.odiousapps.kat.nextcloudapi
 
+import android.app.Application
 import android.content.Context
 import android.util.Log
 import com.nextcloud.android.sso.api.NextcloudAPI
+import com.odiousapps.kat.db.DbRecipeRepository
 import com.odiousapps.kat.services.sync.SyncProgressIndicatorInterface
 import com.odiousapps.kat.util.Filesystem
 import org.json.JSONObject
@@ -13,6 +15,8 @@ import java.time.format.DateTimeParseException
 import java.util.concurrent.Executors
 
 class Sync(mContext: Context) {
+
+   private val mApplication = mContext.applicationContext as Application
 
    private val mAccounts: Accounts = Accounts(mContext.applicationContext)
    private val mAPI: NextcloudAPI = mAccounts.getApiToAccount()!!
@@ -111,7 +115,8 @@ class Sync(mContext: Context) {
       // before use (see SyncWorker.doWork()), so there was never a reason
       // to re-fetch here.
       val remoteList = mCookbookAPI.getRecipes()
-      val recipeIds = ArrayList<String>()
+      // recipe_id -> the folder its current name maps to, for spotting renames
+      val recipeFolders = HashMap<String, String>()
       var i = 1
       for (recipe in remoteList) {
          val recipeMetadata = JSONObject(recipe)
@@ -144,9 +149,9 @@ class Sync(mContext: Context) {
          } else {
             Log.d(TAG, "The Recipe is unchanged. Not syncing.")
          }
-         recipeIds.add(recipeId)
+         recipeFolders[recipeId] = folderNameFor(name)
       }
-      cleanOldRecipes(recipeIds)
+      cleanOldRecipes(recipeFolders)
       addNewRecipes()
       // Deliberately not closing the API connection here -- both real
       // callers (SyncWorker, LoginActivity) already call closeAPI()
@@ -220,7 +225,7 @@ class Sync(mContext: Context) {
     *
     * Todo: Think about moving the recipe to a different "DELETED" folder, to allow the user to restore it.
     */
-   private fun cleanOldRecipes(recipes: ArrayList<String>) {
+   private fun cleanOldRecipes(recipeFolders: Map<String, String>) {
       Log.d(TAG, "Clean old recipes")
       val username = mAccounts.getCurrentAccount()!!.name
       val externalDir = mFilesystem.getInternalStoragePath()
@@ -232,9 +237,12 @@ class Sync(mContext: Context) {
                val metadataContent = mFilesystem.readInternalFile(File(folder, METADATA))
                if (metadataContent.isNotEmpty()) {
                   val id = JSONObject(metadataContent).getString("recipe_id")
-                  if (!recipes.contains(id)) {
+                  val currentFolder = recipeFolders[id]
+                  if (currentFolder == null) {
                      Log.d(TAG, "This recipe is to be deleted: ${folder.absolutePath}")
                      mFilesystem.deleteRecursive(folder)
+                  } else if (folder.name != currentFolder) {
+                     removeRenamedFolder(folder, File(folders, currentFolder), username)
                   }
                } else {
                   Log.w(TAG, "Metadatafile empty while cleaning old recipes!")
@@ -242,6 +250,46 @@ class Sync(mContext: Context) {
             }
          }
       }
+   }
+
+   /**
+    * A recipe renamed on the server is downloaded into a folder named after
+    * its new name, while its old folder still holds the same recipe_id.
+    * Kept, the old folder showed as a second copy that could never go away,
+    * and deleting it deleted the renamed recipe on the server (deletes go
+    * by recipe_id). The old folder is only removed once the new one has
+    * downloaded; if that failed this sync, the old copy stays until the
+    * next one. Its DB row moves to the new folder first, so the star
+    * goes with it.
+    */
+   private fun removeRenamedFolder(oldFolder: File, newFolder: File, username: String) {
+      if (!File(newFolder, METADATA).exists() || !File(newFolder, RECIPE).exists()) {
+         Log.w(TAG, "Renamed recipe not downloaded yet, keeping ${oldFolder.name} for now")
+         return
+      }
+      // Shared storage can be case-insensitive: after a rename that only changes case, both
+      // names are the same directory, and deleting the "old" one would delete the recipe.
+      val sameDir = try {
+         java.nio.file.Files.isSameFile(oldFolder.toPath(), newFolder.toPath())
+      } catch (_: Exception) {
+         true
+      }
+      if (sameDir) return
+      val newName = try {
+         JSONObject(mFilesystem.readInternalFile(File(newFolder, RECIPE))).getString("name")
+      } catch (e: Exception) {
+         Log.w(TAG, "Could not read the renamed recipe, keeping ${oldFolder.name} for now: ${e.message}")
+         return
+      }
+      Log.d(TAG, "Recipe renamed: ${oldFolder.name} -> ${newFolder.name}")
+      try {
+         DbRecipeRepository.getInstance(mApplication).moveRenamedRecipe(
+            "/$username/${oldFolder.name}/$RECIPE", "/$username/${newFolder.name}/$RECIPE", newName)
+      } catch (e: Exception) {
+         // Only the star is at stake here; the folder still has to go.
+         Log.e(TAG, "Could not move the renamed recipe's DB row: ${e.message}")
+      }
+      mFilesystem.deleteRecursive(oldFolder)
    }
 
    /**
