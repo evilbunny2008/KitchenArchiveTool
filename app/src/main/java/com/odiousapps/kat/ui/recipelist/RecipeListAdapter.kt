@@ -29,8 +29,12 @@ class RecipeListAdapter(private val clickListener: RecipeListListener, private v
          override fun areItemsTheSame(oldItem: DbRecipePreview, newItem: DbRecipePreview): Boolean =
             oldItem.id == newItem.id
 
+         // Every field the row shows: comparing only the name missed a renamed recipe's
+         // thumbnail path being corrected by the scan after its row moved, so the row kept
+         // the dead path from the old folder and showed no picture. (equals() is id-only.)
          override fun areContentsTheSame(oldItem: DbRecipePreview, newItem: DbRecipePreview): Boolean =
-            oldItem.name == newItem.name
+            oldItem.name == newItem.name && oldItem.description == newItem.description &&
+               oldItem.thumbImageUrl == newItem.thumbImageUrl && oldItem.starred == newItem.starred
       }
    }
 

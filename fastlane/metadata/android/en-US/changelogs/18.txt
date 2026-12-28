@@ -1,0 +1,1 @@
+• A renamed recipe's thumbnail no longer goes blank in the list
